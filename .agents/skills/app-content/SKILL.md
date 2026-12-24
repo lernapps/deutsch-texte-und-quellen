@@ -20,6 +20,14 @@ Deutsch, Lernlandkarte Deutsch (lernapps.net/apps/map/deutsch/), Richtstufe 9/10
 
 ## Content structure
 
+Stand: 6 Kapitel, 22 Seiten, je Kapitel eine Selbsteinschätzung.
+- exzerpieren: frage-und-stellen, woertlich-oder-eigen
+- zusammenfassen: basissatz, kernaussagen, eigene-worte
+- zitieren: belegen, anpassen, fehler-finden
+- quellen: angabe-bauen, finden-und-ordnen
+- falschmeldungen: warnzeichen, querlesen-und-bild, falsch-meinung-unbestaetigt
+- algorithmen: feed, profil-und-werbung, folgen (endet mit der Abschlussaufgabe `alles-zusammen` über alle Kapitel)
+
 Kapitel: zuerst `das-brauchst-du.yaml` (recap, kurz, höchstens 2 Aufgaben), dann 2–3 Seiten. Seite: Ziel („Danach kannst du …“), Regel, Beispiel und Gegenbeispiel, Übungen von leicht nach schwer (mindestens eine Frage oder `generated` als Pflicht), letzte Seite des Kapitels mit `open-task` (Punkte und Musterlösung). Anrede „du“, einfache Sprache.
 
 ## Terminology
@@ -51,4 +59,9 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `chapters` von `src/ap
 
 ## Rules learned from mistakes
 
-None yet.
+- Jede Regel, nach der eine Aufgabe bewertet, steht auf der Seite (z. B. Urteil verlässlich / mit Vorsicht / nicht verlässlich). Kein Wort vor seiner Erklärung (vgl., f., Urheber, Abruf).
+- Schreibaufgaben mit Zeilenangabe zeigen den Ausschnitt als Tabelle mit Zeilennummern.
+- Zuordnungen haben eine Angabe mehr als Lagen. Richtig/Falsch mit Signalwörtern („sicher“, „immer“) vermeiden: lieber ein Schülersatz mit Fehler als Auswahlfrage.
+- Markieraufgaben: `share` so wählen, dass knapp und ganzer Satz gelten; bei zwei Stellen „einzeln markieren“ sagen.
+- Reihenfolgen nur dort, wo genau eine sinnvoll ist.
+- Zitierwerkstatt: `kern` umfasst die Bedingung, die die Aussage braucht; Satzzeichen zählen; [o]hne gilt, (…) nicht.
