@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -81,9 +81,10 @@ Kapitel und Seiten (Entwurf; je Kapitel zuerst eine Wiederholungsseite mit den g
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja zu beiden Punkten (K-11 Punkte 3-5 wie vorgeschlagen, Feed-Frage nur im FeedSimulator; Formen der Quellenangabe und Zeilenangabe so, mit Satz dass Schulen abweichen; eine Aufgabe mit zwei vollständigen Formen als richtig). Jugendschlaf: DGSM, KiGGS oder DAK mit Jahr. K-11-Erweiterungen mit Commit melden.
 
 ### Answers
 
@@ -110,15 +111,15 @@ Kapitel und Seiten (Entwurf; je Kapitel zuerst eine Wiederholungsseite mit den g
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -127,11 +128,22 @@ Kapitel und Seiten (Entwurf; je Kapitel zuerst eine Wiederholungsseite mit den g
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+Seiten (je Kapitel zuerst `das-brauchst-du` als Wiederholung; 22 Seiten):
+- K1 `exzerpieren`: frage-und-stellen (Sortieren: beantwortet die Frage ja/nein, Runden = Text × Frage, gleicher Text mit anderer Frage; MarkingExercise) · woertlich-oder-eigen (Sortieren wörtlich/sinngemäß/eigener Gedanke; offene Aufgabe Exzerpt mit Quellenkarte, Fahrplan mit „Deine Frage an den Text“).
+- K2 `zusammenfassen`: basissatz (Basissatz bauen/prüfen, erfundene Werkkarten) · kernaussagen (MarkingExercise; Sortieren Kernaussage/Beispiel/Einzelheit/Wertung) · eigene-worte (Frage zu Umformulierungen; Ordnen nach Aufbau; offene Zusammenfassung, Fahrplan).
+- K3 `zitieren`: belegen (Zitierwerkstatt: Stelle wählen, Zitat einbauen) · anpassen (Zitierwerkstatt: […], [Ergänzung], ‚…‘) · fehler-finden (Zitierwerkstatt: falsche Zitate; offener Absatz mit zwei Zitaten).
+- K4 `quellen`: angabe-bauen (QuellenCheck Modus `quellenangabe`: Buch, Internetseite) · finden-und-ordnen (Angaben auf der Seite finden, Liste ordnen, Lücken; offene Quellenliste; zwei vollständige Formen gelten beide).
+- K5 `falschmeldungen`: warnzeichen (QuellenCheck mit Meldungen) · querlesen-und-bild (Merkmale Bildherkunft, andere Quellen) · falsch-meinung-unbestaetigt (Sortieren; offenes Urteil).
+- K6 `algorithmen`: feed (FeedSimulator: Auftrag ausführen, vorhersagen, offene Regel) · profil-und-werbung (Signale; FeedSimulator Trefferlisten, Anzeigen erkennen) · folgen (abwägen, Filterblase umstritten; offene Aufgabe).
+Jede Seite: Ziel in Ich-Form, Einstiegsaufgabe, Regel, Beispiel, Gegenbeispiel, Übungen leicht → schwer, Pflichtfrage, am Kapitelende offene Aufgabe mit Checkliste und Musterlösung. Optionen wechseln die Stelle (Test/Vorschau).
+Daten: `src/texts/` (eigene Sachtexte Bienen, Schlaf; CC BY 4.0), `src/data/*.yaml`. Neue Kapitel: Ordner + `chapters` in app.yaml.
+Komponenten: Kopien QuellenCheck/QuelleAnzeige/Quellenbaukasten (recherche-referat-lesen work), Sortieren, Ordnen, Basissatz (+ Feld Quelle), Zufall (sachlich-schreiben), Schreibfahrplan/-Anzeige (maerchen + zusatz), TextReader/MarkingExercise (K-16, Plattform). Neu: Zitierwerkstatt (prüft Wortlaut, Kennzeichnung, Zeile; kein Freitext darüber hinaus), FeedSimulator (Gewicht je Thema, offene Regel; bildet echte Plattformen nicht ab). Die App prüft keine freien Texte.
+Entwurf der Oberflächen: `.vibe/sketches/`.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine erste Aufgabe an einer Recherchefrage des Kapitels (K1 Wie verständigen sich Bienen?, K2 Warum tanzen Bienen?, K3 Warum sind Jugendliche morgens müde?, K4 eigene Quellenliste zum Bienenreferat, K5 eine Meldung im Gruppenchat, K6 ein Feed am Abend); Wechsel lesen, tun, prüfen; Lohn: ein Stück eigener Text oder ein Urteil; das Kapitel endet mit offener Aufgabe und Rückblick. Keine erfundenen Kinder, sondern Fälle mit Material.
 
 ## Code
 
@@ -151,12 +163,20 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Muster: Seite zitieren/belegen mit Text, Zitierwerkstatt (waehlen, einbauen), Sachtext, Fragen und Recap; zeigt Aufbau aller Seiten
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] K3 übrige Seiten (anpassen, fehler-finden)
+- [ ] K1 Exzerpieren
+- [ ] K2 Zusammenfassen
+- [ ] K4 Quellenangaben mit QuellenCheck Modus quellenangabe
+- [ ] K5 Falschmeldungen
+- [ ] K6 Algorithmen mit FeedSimulator
+- [ ] Selbsteinschätzungen, Glossar, Prüfer Kind und Fach, Fable-Prüfer, Korrekturen
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
