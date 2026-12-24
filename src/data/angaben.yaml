@@ -1,0 +1,52 @@
+# Erfundene Quellen für den Modus „quellenangabe“. Adressen enden auf .example.
+- {
+    id: lind,
+    art: buch,
+    urheber: "Lind, Mara",
+    urheberQuelle: Mara Lind,
+    titel: Die heimliche Sprache der Kühlschränke,
+    ort: Musterstadt,
+    verlag: Wolkenverlag,
+    jahr: "2021",
+    seite: "34",
+  }
+- {
+    id: berg,
+    art: buch,
+    urheber: "Berg, Jonas",
+    urheberQuelle: Jonas Berg,
+    titel: Wie Bienen reden,
+    ort: Flussdorf,
+    verlag: Uferverlag,
+    jahr: "2019",
+    seite: "57",
+  }
+- {
+    id: demir,
+    art: buch,
+    urheber: "Demir, Leyla",
+    urheberQuelle: Leyla Demir,
+    titel: Schlaf und Schule,
+    ort: Hafenau,
+    verlag: Leuchtturm,
+    jahr: "2023",
+    seite: "12",
+  }
+- {
+    id: imkerei,
+    art: internet,
+    urheber: Imkerverein Flussdorf,
+    urheberQuelle: Imkerverein Flussdorf,
+    titel: So tanzen Bienen,
+    adresse: www.imkerverein-flussdorf.example/tanz,
+    abruf: "12.03.2026",
+  }
+- {
+    id: schlafseite,
+    art: internet,
+    urheber: Schlafberatung Hafenau,
+    urheberQuelle: Schlafberatung Hafenau,
+    titel: Wann werden Jugendliche müde,
+    adresse: www.schlaf-hafenau.example/jugend,
+    abruf: "02.05.2026",
+  }

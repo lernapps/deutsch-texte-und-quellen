@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Falschmeldungen erkennen
+summary: Du prüfst, ob eine Meldung stimmt, bevor du sie glaubst oder weiterleitest.
+pages: [das-brauchst-du, warnzeichen, querlesen-und-bild, falsch-meinung-unbestaetigt]

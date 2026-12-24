@@ -1,0 +1,147 @@
+# Texte der Komponenten (K-11, K-02). Kopie aus lernapps/deutsch-recherche-referat-lesen (work), angepasst an Meldungen. Platzhalter in {…}.
+- { id: chk.liste, text: "Die vier Fragen" }
+- { id: chk.neu, text: "neu" }
+- { id: chk.hinweis, text: "Woran erkenne ich das?" }
+- { id: q.suchfrage, text: "Die Frage:" }
+- { id: q.aufgabe, text: "Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle." }
+- { id: q.vergleich, text: "Zwei Quellen zur selben Frage. Welche ist verlässlicher?" }
+- { id: q.vergleichFrage, text: "Verlässlicher ist:" }
+- { id: q.zeigen, text: "Stelle zeigen" }
+- { id: q.tippen, text: "Tippe jetzt in der Quelle auf die Stelle." }
+- { id: q.stelle, text: "Stelle:" }
+- { id: q.keineStelle, text: "noch keine" }
+- { id: q.urteil, text: "Dein Urteil" }
+- { id: q.quelle, text: "Die Meldung" }
+- { id: q.quelleA, text: "Quelle A" }
+- { id: q.quelleB, text: "Quelle B" }
+- { id: q.adresse, text: "Adresse:" }
+- { id: q.kaufen, text: "In den Warenkorb" }
+- { id: q.werbung, text: "Anzeige" }
+- { id: frage.wer, text: "Wer?" }
+- { id: frage.wann, text: "Wann?" }
+- { id: frage.wozu, text: "Wozu?" }
+- { id: frage.belege, text: "Belege?" }
+- { id: wert.wer.fach, text: "Name mit Fachbezug" }
+- { id: wert.wer.ohne, text: "Name ohne Fachbezug" }
+- { id: wert.wer.unbekannt, text: "unbekannt" }
+- { id: wert.wann.passt, text: "passt zum Thema" }
+- { id: wert.wann.alt, text: "zu alt für das Thema" }
+- { id: wert.wann.kein, text: "kein Datum" }
+- { id: wert.wozu.informieren, text: "informieren" }
+- { id: wert.wozu.unterhalten, text: "unterhalten" }
+- { id: wert.wozu.verkaufen, text: "verkaufen" }
+- { id: wert.wozu.ueberzeugen, text: "überzeugen" }
+- { id: wert.belege.genannt, text: "Quellen genannt" }
+- { id: wert.belege.vage, text: "nur „Fachleute sagen“ oder Ähnliches" }
+- { id: wert.belege.keine, text: "keine" }
+- { id: urteil.verlaesslich, text: "verlässlich" }
+- { id: urteil.vorsicht, text: "mit Vorsicht" }
+- { id: urteil.nicht, text: "nicht verlässlich" }
+- { id: fueller.datum, text: "Teilen · Drucken" }
+- { id: fueller.beleg, text: "Mehr zum Thema: viele Fotos" }
+- { id: fueller.rand, text: "Weitere Meldungen: Wetter · Sport · Termine" }
+- { id: datum.neu, text: "vor 2 Wochen" }
+- { id: datum.alt, text: "vor 6 Jahren" }
+- { id: datum.neu.1, text: "vor 3 Tagen" }
+- { id: datum.neu.2, text: "letzten Monat" }
+- { id: datum.alt.1, text: "vor 9 Jahren" }
+- { id: datum.alt.2, text: "vor 4 Jahren" }
+- { id: vage.1, text: "Das hört man oft." }
+- { id: vage.2, text: "Das sagen viele." }
+# Rückmeldungen: nennen, was nicht passt und wo man nachschaut, nie die Lösung.
+- {
+    id: r.wer.fach,
+    text: "Wer? Du sagst: Name mit Fachbezug. Schau bei „{sAutor}“ nach: Steht dort ein Name? Und was arbeitet die Person – hat das mit der Frage zu tun?",
+  }
+- {
+    id: r.wer.ohne,
+    text: "Wer? Du sagst: Name ohne Fachbezug. Schau bei „{sAutor}“ nach: Steht dort wirklich ein Name? Und hat der Beruf vielleicht doch mit der Frage zu tun?",
+  }
+- {
+    id: r.wer.unbekannt,
+    text: "Wer? Du sagst: unbekannt. Schau bei „{sAutor}“ nach, bei einer Internetseite auch im Impressum: Steht dort wirklich nirgends ein Name?",
+  }
+- {
+    id: r.wann.passt,
+    text: "Wann? Du sagst: passt. Such zuerst das Datum bei „{sDatum}“. Ist es da? Und ändert sich die Antwort auf die Frage mit der Zeit?",
+  }
+- {
+    id: r.wann.alt,
+    text: "Wann? Du sagst: zu alt. Such das Datum bei „{sDatum}“. Frag dich: Kann sich die Antwort auf die Frage in dieser Zeit geändert haben?",
+  }
+- {
+    id: r.wann.kein,
+    text: "Wann? Du sagst: kein Datum. Schau bei „{sDatum}“ und am Anfang und Ende der Quelle noch einmal nach.",
+  }
+- {
+    id: r.wozu.informieren,
+    text: "Wozu? Du sagst: informieren. Lies „{sText}“ und „{sRand}“ noch einmal. Gibt es Kaufknöpfe, Witze oder Sätze wie „Jeder muss …“?",
+  }
+- {
+    id: r.wozu.unterhalten,
+    text: "Wozu? Du sagst: unterhalten. Ist das wirklich ein Witz oder Spaß? Achte auf „{sRand}“ und auf Meinungssätze.",
+  }
+- {
+    id: r.wozu.verkaufen,
+    text: "Wozu? Du sagst: verkaufen. Gibt es wirklich einen Preis, eine Werbung oder einen Kaufknopf?",
+  }
+- {
+    id: r.wozu.ueberzeugen,
+    text: "Wozu? Du sagst: überzeugen. Steht da eine Meinung, die du übernehmen sollst, zum Beispiel „Ich finde …“ oder „Alle müssen …“?",
+  }
+- {
+    id: r.belege.genannt,
+    text: "Belege? Du sagst: Quellen genannt. Schau bei „{sBeleg}“ nach: Steht dort, woher das Wissen kommt – ein Buch, ein Museum, eine Liste?",
+  }
+- {
+    id: r.belege.vage,
+    text: "Belege? Du sagst: nur „Fachleute sagen“. Schau bei „{sBeleg}“ nach: Wird dort eine genaue Quelle genannt, oder gar keine?",
+  }
+- {
+    id: r.belege.keine,
+    text: "Belege? Du sagst: keine. Schau bei „{sBeleg}“ nach: Steht dort wirklich nichts darüber, woher das Wissen kommt?",
+  }
+- {
+    id: r.stelle,
+    text: "{frage} Die Antwort stimmt, aber die Stelle nicht. Zeig die Stelle, an der man das sieht oder wo man danach suchen muss.",
+  }
+- {
+    id: r.urteil.zuGut,
+    text: "Deine Antworten stimmen, das Urteil ist zu gut. „Verlässlich“ braucht alle vier: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt. Schau noch einmal auf {fragen}.",
+  }
+- {
+    id: r.urteil.zuStreng,
+    text: "Deine Antworten stimmen, das Urteil ist zu streng. „Nicht verlässlich“ braucht mehr: drei schlechte Antworten, oder kein Beleg und dazu niemand bekannt oder ein Verkauf.",
+  }
+- {
+    id: r.urteil.mitte,
+    text: "Deine Antworten stimmen, das Urteil noch nicht. Zähl noch einmal: Sind wirklich alle vier gut, oder fehlt Wichtiges?",
+  }
+- {
+    id: r.vergleich.eine,
+    text: "Diese Quellen unterscheiden sich nur in einer Antwort. Stell an beide nacheinander: Wer? Wann? Wozu? Belege?",
+  }
+- {
+    id: r.vergleich.mehr,
+    text: "Vergleich die Quellen Frage für Frage. Besonders schwer wiegt es, wenn Belege fehlen und dazu niemand bekannt ist oder die Seite verkauft.",
+  }
+- { id: r.unbeantwortet, text: "Beantworte jede Frage, zeig die Stelle und urteile." }
+- { id: r.unbeantwortetOhne, text: "Beantworte jede Frage und zeig die Stelle." }
+- { id: r.unbeantwortetVergleich, text: "Wähle Quelle A oder Quelle B." }
+- { id: g.unbekannt, text: "Es steht nirgends ein Name einer Person." }
+- { id: l.urteil, text: "Urteil" }
+- { id: l.stelle, text: "Stelle" }
+- {
+    id: r.urteil.nochSchlechter,
+    text: "Deine Antworten stimmen, das Urteil ist zu gut. Zähl nach: Fallen drei Antworten schlecht aus? Fehlt ein Beleg, und dazu ist niemand bekannt, oder die Quelle verkauft?",
+  }
+- { id: wert.belege.messung, text: "Messung oder Nachschlagen" }
+- { id: wert.belege.erfahrung, text: "eigene Erfahrung" }
+- {
+    id: r.belege.messung,
+    text: "Belege? Du sagst: Messung oder Nachschlagen. Schau bei „{sBeleg}“ nach: Hat die Person selbst gezählt, gemessen oder nachgelesen?",
+  }
+- {
+    id: r.belege.erfahrung,
+    text: "Belege? Du sagst: eigene Erfahrung. Schau bei „{sBeleg}“ nach: Erzählt die Person etwas, das sie selbst erlebt hat?",
+  }

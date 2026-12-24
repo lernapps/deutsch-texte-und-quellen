@@ -1,0 +1,90 @@
+# Erfundene Meldungen (alle Personen, Orte und Adressen ausgedacht). Einige Überschriften sind reißerisch und
+# trotzdem wahr: Am Ton allein erkennt man eine Falschmeldung nicht.
+- id: schulfrei
+  frage: Fällt am Freitag in Musterstadt der Unterricht aus?
+  zeitkritisch: true
+  adresse: musterstadt-nachrichten.example/schule
+  titelInfo: "Hitzefrei in Musterstadt: Am Freitag früher Schluss"
+  titelSpass: "Freitag: Die Sonne macht Ferien"
+  titelVerkauf: "Jetzt Ventilator sichern: Schulfrei kommt!"
+  titelMeinung: "Schule bei Hitze? Das muss aufhören!"
+  info: "Wegen der Hitze endet der Unterricht an den Schulen von Musterstadt am Freitag um 12 Uhr."
+  spass: "Die Hefte schwitzen, die Kreide schmilzt, und am Freitag ist um 12 Uhr Schluss."
+  meinung: "Ich finde, bei solcher Hitze sollte niemand in die Schule müssen. Alle sollten das fordern!"
+  werbung: "Nie wieder schwitzen: Der Ventilator Kühli für nur 29 €."
+  beleg: "Quelle: Schreiben des Schulamts vom Dienstag, auch das Lokalradio berichtet"
+  vage: "Das haben alle schon gehört."
+  fachName: Kira Holm
+  fachName2: Sami Beck
+  fachRolle: Sprecherin beim Schulamt
+  ohneName: Ben Kluge
+  ohneName2: Ida Fröhlich
+  ohneRolle: verkauft Ventilatoren
+  fachGrund: "Wer beim Schulamt spricht, weiß, was die Schulen beschlossen haben."
+  ohneGrund: "Wer Ventilatoren verkauft, weiß nichts über den Stundenplan."
+- id: wels
+  frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen?
+  zeitkritisch: false
+  adresse: seeblatt.example/fisch
+  titelInfo: "UNFASSBAR: Monsterfisch im Stadtsee!"
+  titelSpass: "Der Fisch, der gern Bade-Ente spielt"
+  titelVerkauf: "Fang auch du den Riesen: Unsere Angel!"
+  titelMeinung: "Der Riesenfisch muss sofort raus!"
+  info: "Angler haben im Stadtsee einen Wels gefangen, 1,60 Meter lang. Er wurde vermessen und zurückgesetzt."
+  spass: "1,60 Meter Fisch im Stadtsee. Die Enten haben ab heute Schwimmflügel."
+  meinung: "Ich meine, so ein Fisch gehört nicht in einen Badesee. Jeder sollte jetzt Alarm schlagen!"
+  werbung: "Angelset Riesenfang, heute nur 49 €."
+  beleg: "Quelle: Fangprotokoll des Angelvereins mit Foto vom Maßband"
+  vage: "Angler sagen das."
+  fachName: Mira Sauer
+  fachName2: Theo Lang
+  fachRolle: Gewässerwartin im Angelverein
+  ohneName: Jonas Pohl
+  ohneName2: Lea Stern
+  ohneRolle: Betreiber einer Eisdiele am See
+  fachGrund: "Wer die Gewässer des Vereins betreut, kennt die Fänge und misst nach."
+  ohneGrund: "Eine Eisdiele am See macht niemanden zum Fachmann für Fische."
+- id: socken
+  frage: Macht es schlauer, Socken links herum zu tragen?
+  zeitkritisch: false
+  adresse: wissensblitz.example/socken
+  titelInfo: "Socken links herum: Test findet keinen Unterschied"
+  titelSpass: "Links herum gewinnt die Waschmaschine"
+  titelVerkauf: "Schlau-Socken: Mehr Köpfchen für 9,99 €"
+  titelMeinung: "Alle sollten Socken links herum tragen!"
+  info: "In einem Test lösten 200 Erwachsene Aufgaben mit Socken richtig herum und links herum. Es gab keinen Unterschied."
+  spass: "Wir haben alles versucht: Die Socken links herum, und der Kopf blieb trotzdem, wo er war."
+  meinung: "Ich finde, links herum fühlt man sich einfach schlauer. Alle sollten es machen und weitersagen!"
+  werbung: "Schlau-Socken im Dreierpack, jetzt bestellen."
+  beleg: "Quelle: Bericht der Lernwerkstatt Musterstadt mit allen Zahlen"
+  vage: "Forscher haben das herausgefunden."
+  fachName: Dr. Ayla Kurt
+  fachName2: Dr. Felix Roth
+  fachRolle: forscht über Lernen und Gedächtnis
+  ohneName: Nico Wald
+  ohneName2: Pia Winter
+  ohneRolle: macht Videos über lustige Tricks
+  fachGrund: "Wer über Lernen forscht, weiß, wie man so etwas prüft."
+  ohneGrund: "Lustige Videos zu machen ist keine Prüfung."
+- id: bus
+  frage: Fährt ab nächster Woche ein Nachtbus in Flussdorf?
+  zeitkritisch: true
+  adresse: flussdorf-aktuell.example/bus
+  titelInfo: "Ab Montag: Nachtbus in Flussdorf"
+  titelSpass: "Der Bus, der auch nachts wach bleibt"
+  titelVerkauf: "Nachtbus-Ticket: Jetzt Sparabo sichern"
+  titelMeinung: "Flussdorf braucht den Nachtbus sofort!"
+  info: "Ab Montag fährt freitags und samstags bis 1 Uhr ein Nachtbus zwischen Bahnhof und Uferweg."
+  spass: "Endlich ein Bus, der länger wach bleibt als du."
+  meinung: "Ich finde, ohne Nachtbus geht gar nichts. Jeder muss beim Rathaus Druck machen!"
+  werbung: "Sparabo für den Nachtbus, nur 5 € im Monat."
+  beleg: "Quelle: Fahrplan der Verkehrsbetriebe vom März"
+  vage: "Viele sagen das im Chat."
+  fachName: Deniz Arik
+  fachName2: Hanna Vogt
+  fachRolle: Planerin bei den Verkehrsbetrieben
+  ohneName: Mats Krüger
+  ohneName2: Ella Frost
+  ohneRolle: führt einen Fahrradladen
+  fachGrund: "Wer die Fahrpläne plant, weiß, wann der Bus fährt."
+  ohneGrund: "Ein Fahrradladen plant keine Buslinien."

@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Wiederholung vor dem Prüfen von Meldungen.
+recap: [deutsch/quellen-pruefen, deutsch/nachricht-und-kommentar]
+scope: |
+  Wiederholung: Vier Fragen an jede Quelle (Wer, Wann, Wozu, Belege). Eine Nachricht berichtet, ein Kommentar
+  bewertet.
+blocks:
+  - type: text
+    text: |
+      **Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und du kannst eine **Nachricht**, die berichtet,
+      von einem **Kommentar** unterscheiden, der bewertet.
+  - type: self-test
+    question: "„Ich finde, der Nachtbus ist eine tolle Idee.“ Was ist das?"
+    options:
+      - text: Eine Meinung, wie sie in einem Kommentar steht.
+        correct: true
+        info: „Ich finde … toll“ bewertet.
+      - text: Eine Nachricht, weil es um eine Buslinie geht.
+        correct: false
+        info: Das Thema macht noch keine Nachricht.
+      - text: Ein Beleg, weil jemand etwas dazu sagt.
+        correct: false
+        info: Eine Meinung belegt nichts.

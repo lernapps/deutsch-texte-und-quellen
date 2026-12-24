@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Wiederholung vor dem Angeben von Quellen.
+recap: deutsch/recherchieren
+scope: |
+  Wiederholung: Beim Recherchieren merkt man sich, wo eine Information steht, bevor man weiterliest.
+blocks:
+  - type: text
+    text: |
+      **Recherchieren** kennst du schon. Ein Tipp von dort brauchst du gleich: Notiere sofort, wo du etwas gefunden
+      hast, nicht erst am Ende.
+  - type: self-test
+    question: "Du hast eine gute Seite gefunden. Was notierst du zuerst?"
+    options:
+      - text: Wer die Seite gemacht hat, den Titel, die Adresse und das Datum.
+        correct: true
+        info: Damit findest du sie wieder und kannst sie angeben.
+      - text: Nur, dass du es im Internet gesehen hast.
+        correct: false
+        info: Damit findet niemand die Stelle.
+      - text: Nichts, du merkst es dir bestimmt.
+        correct: false
+        info: Nach ein paar Seiten weißt du es meistens nicht mehr.

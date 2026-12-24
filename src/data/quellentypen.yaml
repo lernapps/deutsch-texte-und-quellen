@@ -1,0 +1,18 @@
+# Quellentyp für Meldungen (K-11).
+- id: beitrag
+  name: Beitrag
+  adresse: true
+  datumWort: "Gepostet:"
+  impressumWort: "Verantwortlich:"
+  anschrift: "Marktplatz 2, Musterstadt"
+  autorLeer: "Weitergeleitet, ohne Namen"
+  fussLeer: "Teilen · Antworten"
+  belegLeer: "Ein Bild ohne Angabe, woher es stammt"
+  stellen:
+    - { rolle: kopf, name: Überschrift }
+    - { rolle: autor, name: Von }
+    - { rolle: datum, name: Datum }
+    - { rolle: text, name: Meldung }
+    - { rolle: beleg, name: Nachweis }
+    - { rolle: rand, name: Rand }
+    - { rolle: fuss, name: Unten auf der Seite }

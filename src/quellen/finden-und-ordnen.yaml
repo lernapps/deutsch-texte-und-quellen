@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Liste führen und prüfen
+description: Fehlende Angaben finden, die Liste ordnen und zwei Formen erkennen.
+competencies: [quellen-angeben]
+scope: |
+  Am Ende eines Textes steht die Quellenliste, alphabetisch nach dem Namen. Jede Angabe ist vollständig. Kleine
+  Abweichungen in der Form sind erlaubt, solange alles da ist und man bei einer Form bleibt.
+blocks:
+  - type: text
+    text: |
+      Dein Bienenreferat braucht am Ende eine Liste aller Quellen. Danach kannst du prüfen, ob sie vollständig und
+      ordentlich ist.
+  - type: section
+    id: regel
+    title: Die Quellenliste
+    blocks:
+      - type: table
+        caption: Worauf du achtest
+        header: [Frage, Regel]
+        rows:
+          - [Sortierung?, nach dem Nachnamen oder dem Namen der Einrichtung von A bis Z]
+          - [Vollständig?, jede Angabe nennt alles aus der Form]
+          - [Einheitlich?, alle Angaben in derselben Form]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: single-choice
+        id: was-fehlt
+        text: |
+          „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag, S. 57.“ Was fehlt?
+        options:
+          - text: das Erscheinungsjahr
+            correct: true
+            info: Nach dem Verlag steht in der Form das Jahr.
+          - text: der Name des Autors
+            correct: false
+            info: Er steht am Anfang.
+          - text: die Seitenzahl
+            correct: false
+            info: Sie steht am Ende.
+          - text: der Titel des Buches
+            correct: false
+            info: Er steht nach dem Doppelpunkt.
+        explanation: Ohne Jahr weiß man nicht, welche Ausgabe gemeint ist.
+      - type: ordering
+        id: liste-ordnen
+        text: Ordne die Angaben der Liste von A bis Z (nach dem ersten Wort).
+        items:
+          - "Berg, Jonas: Wie Bienen reden. …"
+          - "Demir, Leyla: Schlaf und Schule. …"
+          - "Imkerverein Flussdorf: So tanzen Bienen. …"
+          - "Lind, Mara: Die heimliche Sprache der Kühlschränke. …"
+          - "Schlafberatung Hafenau: Wann werden Jugendliche müde. …"
+        explanation: B vor D vor I vor L vor S.
+      - type: multiple-choice
+        id: zwei-formen
+        text: |
+          Welche Angaben sind vollständig und richtig? Es geht um dasselbe Buch.
+        options:
+          - text: "Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm 2023, S. 12."
+            correct: true
+            info: Die Form dieser App, alles ist da.
+          - text: "Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12."
+            correct: true
+            info: Das Jahr steht in Klammern. Auch so ist alles da; diese Form nutzen manche Schulen.
+          - text: "Leyla Demir, Schlaf und Schule, S. 12."
+            correct: false
+            info: Ort, Verlag und Jahr fehlen.
+          - text: "Demir, Leyla: Schlaf und Schule. Ein sehr gutes Buch, S. 12."
+            correct: false
+            info: Verlag, Ort und Jahr fehlen, eine Meinung gehört nicht hinein.
+        explanation: Zwei Formen können richtig sein. Du wählst eine und bleibst dabei.
+      - type: open-task
+        id: liste-schreiben
+        task: |
+          Du hast zwei Quellen benutzt: ein Buch (Karte A) und eine Internetseite (Karte B). Schreib die Quellenliste
+          für das Referat.
+        material:
+          - type: table
+            caption: Zwei Quellen
+            header: [Karte A, Karte B]
+            rows:
+              - ["Buch: „Wie Bienen reden“", "Seite: „So tanzen Bienen“"]
+              - ["von Jonas Berg", "Imkerverein Flussdorf"]
+              - [
+                  "Flussdorf, Uferverlag, 2019, Seite 57",
+                  "www.imkerverein-flussdorf.example/tanz, gelesen am 12.03.2026",
+                ]
+        points:
+          - text: Beide Angaben nennen alles aus der Form.
+            source: /quellen/angabe-bauen/#regel
+          - text: Die Angaben stehen in alphabetischer Reihenfolge.
+            source: /quellen/finden-und-ordnen/#regel
+          - { text: Beide Angaben haben dieselbe Zeichensetzung wie die Form., kind: form }
+        solution: |
+          Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57.
+
+          Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026).

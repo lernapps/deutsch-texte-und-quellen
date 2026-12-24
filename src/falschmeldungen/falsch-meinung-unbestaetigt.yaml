@@ -1,0 +1,82 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Falsch, Meinung oder unbestätigt
+description: Ein faires Urteil, das zu den Belegen passt.
+competencies: [falschmeldungen-erkennen]
+scope: |
+  Eine Behauptung kann falsch sein (Belege sprechen dagegen), eine Meinung (bewertet, nicht prüfbar) oder
+  unbestätigt (noch keine ausreichenden Belege). „Unbestätigt“ heißt nicht „falsch“.
+blocks:
+  - type: text
+    text: |
+      Nicht alles, was man nicht glaubt, ist falsch. Danach kannst du sagen, ob etwas falsch ist, eine Meinung oder
+      noch offen.
+  - type: section
+    id: regel
+    title: Drei Urteile
+    blocks:
+      - type: table
+        caption: Was bedeutet das Urteil?
+        header: [Urteil, Bedeutet]
+        rows:
+          - [falsch, "Zuverlässige Belege zeigen, dass es nicht stimmt."]
+          - [Meinung, "Jemand bewertet; das kann man nicht messen."]
+          - [unbestätigt, "Es gibt noch keine guten Belege, dafür oder dagegen."]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: urteile-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-urteil }
+          anzahl: 6
+          texte:
+            karte: "Welches Urteil passt?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "schule": "falsch",
+                    "laden": "offen",
+                    "fisch": "offen",
+                    "socken": "falsch",
+                    "eis": "meinung",
+                    "bus": "meinung",
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: true-false
+        id: unbestaetigt-falsch
+        text: Wenn ich für eine Meldung noch keinen Beleg gefunden habe, darf ich sie „falsch“ nennen.
+        answer: false
+        explanation: Ohne Beleg ist sie unbestätigt. „Falsch“ braucht einen Beleg, der dagegen spricht.
+      - type: open-task
+        id: urteil-schreiben
+        task: |
+          Prüf die Meldung. Schreib in drei bis fünf Sätzen dein Urteil und was du als Nächstes tun würdest.
+        material:
+          - type: quote
+            text: |
+              „UNFASSBAR!!! Ab morgen gibt es an unserer Schule keine Hausaufgaben mehr! Sofort weiterleiten, bevor es
+              gelöscht wird!“ (ohne Absender, ohne Datum)
+            origin: { author: ausgedachte Chatnachricht, work: "Übungsmaterial dieser App", year: 2026 }
+            source: ausgedacht für diese App
+            licence: CC-BY-4.0
+        points:
+          - text: Ich nenne, was auffällt (Ton, Aufforderung zum Teilen, kein Absender, kein Datum).
+            source: /falschmeldungen/warnzeichen/#regel
+          - text: Ich sage, ob die Meldung falsch oder unbestätigt ist, und begründe das.
+            source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
+          - text: Ich nenne eine Stelle, bei der ich nachsehen kann.
+            source: /falschmeldungen/querlesen-und-bild/#regel
+        solution: |
+          Die Meldung ist unbestätigt: Sie hat keinen Absender und kein Datum, und sie drängt zum Weiterleiten. Das
+          macht mich misstrauisch, beweist aber noch nicht, dass sie falsch ist. Ich frage im Schulbüro nach und schaue
+          auf die Schulseite, bevor ich sie weitergebe.

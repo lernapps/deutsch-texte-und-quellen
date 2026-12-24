@@ -1,0 +1,117 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: So baust du eine Quellenangabe
+description: Die Teile einer Angabe in der richtigen Reihenfolge.
+competencies: [quellen-angeben]
+scope: |
+  Eine Quellenangabe nennt, was man braucht, um die Quelle wiederzufinden. Buch: „Name, Vorname: Titel. Ort: Verlag
+  Jahr, S. x.“ Internetseite: „Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ).“ Schulen nutzen leicht abweichende
+  Formen; wichtig sind Vollständigkeit und Einheitlichkeit.
+blocks:
+  - type: text
+    text: |
+      „Das habe ich aus dem Internet.“ Damit kann niemand etwas anfangen. Danach kannst du eine Quelle so angeben,
+      dass jede Person genau dieselbe Stelle findet.
+  - type: section
+    id: regel
+    title: Die Form
+    blocks:
+      - type: table
+        caption: Zwei Formen in dieser App
+        header: [Quelle, Angabe]
+        rows:
+          - [Buch, "Name, Vorname: Titel. Ort: Verlag Jahr, S. x."]
+          - [Internetseite, "Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ)."]
+      - type: note
+        title: Andere Formen
+        blocks:
+          - type: text
+            text: |
+              Schulen nutzen leicht abweichende Formen, etwa mit dem Jahr in Klammern. Wichtig ist: Alles Nötige steht
+              drin, und du machst es überall gleich.
+  - type: section
+    id: beispiel
+    title: Beispiel
+    blocks:
+      - type: example
+        title: Ein Buch
+        blocks:
+          - type: text
+            text: |
+              Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34.
+      - type: note
+        title: So nicht
+        blocks:
+          - type: text
+            text: |
+              „Kühlschrankbuch, Seite 34“: Wer, wo, wann fehlen. So findet niemand das Buch.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: matching
+        id: teile-zuordnen
+        text: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.
+        pairs:
+          - { left: "Lind, Mara", right: "sagt, wer es geschrieben hat" }
+          - { left: "Musterstadt: Wolkenverlag 2021", right: "sagt, wo und wann es erschienen ist" }
+          - { left: "S. 34", right: "sagt, wo im Buch die Stelle steht" }
+          - { left: "(Abruf: 12.03.2026)", right: "sagt, wann du die Seite gesehen hast" }
+        distractors: ["sagt, wie gut das Buch ist"]
+        explanation: Jeder Teil hilft beim Wiederfinden.
+      - type: vue-component
+        id: angabe-bauen
+        component: QuellenCheck
+        props:
+          modus: quellenangabe
+          angaben: { data: angaben }
+          angabetexte:
+            aufgabeBuch: "Setze die Angabe zu diesem Buch zusammen. Tippe die Teile in der richtigen Reihenfolge an."
+            aufgabeInternet: "Setze die Angabe zu dieser Internetseite zusammen. Tippe die Teile in der richtigen Reihenfolge an."
+            quelle: Die Quelle
+            buch: Buch
+            internet: Internetseite
+            umschlag: Titel
+            autor: Von
+            impressum: Verlag, Ort, Jahr
+            stelle: Deine Stelle
+            stelleText: "Die Information steht auf Seite {seite}."
+            adresse: Adresse
+            abrufName: Abruf
+            abrufText: "Du hast die Seite am {datum} gelesen."
+            deine: Deine Angabe
+            vorrat: Bausteine
+            leer: Noch nichts gewählt.
+            falsch: "Schau auf die Form: An dieser Stelle gehört {art}."
+            fremd: "„{teil}“ gehört nicht in die Angabe. Was steht in der Form?"
+            fehlt: "Es fehlt noch {art}."
+            unbeantwortet: Setze erst eine Angabe zusammen.
+            artUrheber: "der Name, zuerst der Nachname"
+            artTitel: "der Titel"
+            artOrt: "der Ort"
+            artVerlag: "der Verlag"
+            artJahr: "das Jahr"
+            artSeite: "die Seite"
+            artAdresse: "die Adresse"
+            artAbruf: "das Abrufdatum"
+        examples:
+          accepted:
+            - { seed: 1, answer: { "teile": ["urheber", "titel", "ort", "verlag", "jahr", "seite"] } }
+          rejected:
+            - { seed: 1, answer: { teile: [titel] } }
+      - type: single-choice
+        id: seite-noetig
+        text: Du zitierst aus einem Buch mit 200 Seiten. Warum gehört die Seitenzahl in die Angabe?
+        options:
+          - text: Damit man die Stelle im Buch findet und nachprüfen kann.
+            correct: true
+            info: Ohne Seite müsste man das ganze Buch lesen.
+          - text: Damit man sieht, wie viel du gelesen hast.
+            correct: false
+            info: Die Angabe zeigt nichts über deinen Fleiß.
+          - text: Damit der Verlag weiß, welche Seite beliebt ist.
+            correct: false
+            info: Die Angabe ist für deine Leserinnen und Leser.
+          - text: Damit die Liste länger und wichtiger aussieht.
+            correct: false
+            info: Länge macht eine Angabe nicht besser.
+        explanation: Eine Angabe dient dazu, die Stelle wiederzufinden.

@@ -1,0 +1,83 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die vier Fragen an eine Meldung
+description: Warum ein lauter Ton allein nichts beweist.
+competencies: [falschmeldungen-erkennen]
+scope: |
+  Eine Meldung prüft man mit vier Fragen: Wer steht dahinter, wann ist sie entstanden, wozu (informieren,
+  unterhalten, verkaufen, überzeugen), welche Belege gibt es? Großschreibung, Ausrufezeichen und „Sofort teilen!“
+  sind Warnzeichen, aber kein Beweis: Auch reißerische Meldungen können wahr sein, ruhige können falsch sein.
+blocks:
+  - type: text
+    text: |
+      Im Klassenchat kommt an: **„EILMELDUNG!!! Forscher beweisen: Wer Socken links herum trägt, wird schlauer. Sofort
+      teilen!“** Danach kannst du prüfen, was hinter so etwas steckt, und kennst die Falle: Auch Wahres kann laut
+      klingen.
+  - type: section
+    id: regel
+    title: Warnzeichen und Fragen
+    blocks:
+      - type: table
+        caption: Was auffällt und was du dann tust
+        header: [Das fällt auf, Frage dazu]
+        rows:
+          - ["„EILMELDUNG!!!“, „Sofort teilen!“", "Wozu will jemand, dass ich es schnell weitergebe?"]
+          - ["„Forscher beweisen“ ohne Namen", "Wer genau, und wo steht es nach? (Belege)"]
+          - ["ein Kaufknopf neben der Meldung", "Verdient jemand daran? (Wozu)"]
+          - ["kein Datum", "Ist das noch aktuell? (Wann)"]
+      - type: note
+        title: Ton ist kein Beweis
+        blocks:
+          - type: text
+            text: |
+              Eine Meldung mit „UNFASSBAR!“ kann trotzdem wahr sein, eine ruhige kann falsch sein. Der Ton ist ein
+              Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: single-choice
+        id: ton-beweis
+        text: |
+          Eine Meldung beginnt mit „UNFASSBAR: Monsterfisch im Stadtsee!“ Sie nennt ein Fangprotokoll mit Foto vom
+          Maßband. Was folgt daraus?
+        options:
+          - text: Der Ton ist kein Urteil; ich prüfe Absender, Datum und Beleg.
+            correct: true
+            info: Ein lauter Ton kann zu einer wahren Meldung gehören.
+          - text: Weil sie reißerisch klingt, ist sie sicher falsch und erledigt.
+            correct: false
+            info: Am Ton allein sieht man das nicht.
+          - text: Ein Foto gehört dazu, also ist sie ganz sicher wahr und fertig.
+            correct: false
+            info: Ein Foto kann alt oder aus einem anderen Zusammenhang sein.
+          - text: Sie steht im Internet, also braucht man sie nicht zu prüfen.
+            correct: false
+            info: Auch im Internet muss man prüfen.
+        explanation: Der Ton sagt, dass man hinsehen soll, nicht was wahr ist.
+      - type: vue-component
+        id: meldung-pruefen
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 1
+          aktiv: "wer,wann,wozu,belege"
+          typen: beitrag
+          urteil: true
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "wer": { "wert": "ohne", "stelle": "autor" },
+                    "wann": { "wert": "alt", "stelle": "datum" },
+                    "wozu": { "wert": "informieren", "stelle": "text" },
+                    "belege": { "wert": "vage", "stelle": "beleg" },
+                    "urteil": "nicht",
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
