@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Wiederholung vor dem Exzerpieren.
+recap: deutsch/markieren-und-gliedern
+scope: |
+  Wiederholung: Beim Markieren hebt man nur Wichtiges hervor, keine ganzen Absätze. Ein Absatz hat meist einen
+  Kerngedanken.
+blocks:
+  - type: text
+    text: |
+      **Markieren und gliedern** kennst du schon: Du hebst nur das Wichtige hervor und gibst jedem Absatz einen
+      Kerngedanken. Beim Exzerpieren schreibst du das Wichtige jetzt heraus.
+  - type: self-test
+    question: "Ein Absatz beginnt mit einem Beispiel und endet mit dem Satz, für den das Beispiel steht. Was markierst du?"
+    options:
+      - text: "Den ersten Satz, denn er eröffnet den Absatz"
+        correct: false
+        info: "Die Stelle im Absatz sagt nicht, was wichtig ist."
+      - text: "Den Satz, für den das Beispiel steht"
+        correct: true
+        info: "Er trägt den Gedanken, das Beispiel zeigt ihn nur."
+      - text: "Das Beispiel, weil es am anschaulichsten ist"
+        correct: false
+        info: "Anschaulich heißt nicht wichtig."
+      - text: "Alle Wörter, die du nicht sofort verstehst"
+        correct: false
+        info: "Die kannst du nachschlagen, sie sind nicht der Gedanke."

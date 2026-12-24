@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Wiederholung vor dem Blick in den Feed.
+recap: [deutsch/privatsphaere-im-netz, deutsch/recherchieren]
+scope: |
+  Wiederholung: Wer etwas im Netz tut, hinterlässt Spuren. Ein Treffer weit oben ist nicht automatisch der beste.
+blocks:
+  - type: text
+    text: |
+      Zu **Privatsphäre im Netz** weißt du schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
+      nicht automatisch der beste.
+  - type: self-test
+    question: "Zwei Personen suchen dasselbe Wort und sehen oben verschiedene Treffer. Was erklärt das am besten?"
+    options:
+      - text: "Eine der beiden hat sich beim Suchen vertippt"
+        correct: false
+        info: "Es wurde dasselbe Wort gesucht."
+      - text: "Die Reihenfolge wird nach Regeln und Signalen berechnet"
+        correct: true
+        info: "Zum Beispiel Ort oder frühere Suchen."
+      - text: "Eine Suchmaschine würfelt die Reihenfolge jedes Mal"
+        correct: false
+        info: "Sie folgt Regeln, die du nicht kennst."
+      - text: "Die Treffer oben sind für jede Person die wahrsten"
+        correct: false
+        info: "Die Position prüft keinen Inhalt."

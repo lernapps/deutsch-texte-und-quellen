@@ -1,0 +1,118 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Falsch, Meinung oder unbestätigt
+description: Ein faires Urteil, das zu den Belegen passt.
+competencies: [falschmeldungen-erkennen]
+scope: |
+  Eine Behauptung kann falsch sein (Belege sprechen dagegen), eine Meinung (bewertet, nicht prüfbar) oder
+  unbestätigt (noch keine ausreichenden Belege). „Unbestätigt“ heißt nicht „falsch“.
+blocks:
+  - type: text
+    text: |
+      Nicht alles, was man nicht glaubt, ist falsch. Danach kannst du sagen, ob etwas falsch ist, eine Meinung oder
+      noch offen.
+  - type: section
+    id: regel
+    title: Drei Urteile
+    blocks:
+      - type: table
+        caption: Was bedeutet das Urteil?
+        header: [Urteil, Bedeutet]
+        rows:
+          - [falsch, "Zuverlässige Belege zeigen, dass es nicht stimmt."]
+          - [Meinung, "Jemand bewertet; das kann man nicht messen."]
+          - [unbestätigt, "Es gibt noch keine guten Belege, dafür oder dagegen."]
+      - type: note
+        title: Quelle und Behauptung
+        blocks:
+          - type: text
+            text: |
+              „Verlässlich“ oder „nicht verlässlich“ sagst du über eine **Quelle**. „Falsch“, „Meinung“ oder
+              „unbestätigt“ sagst du über eine **Behauptung**. Eine wenig verlässliche Quelle kann trotzdem recht haben.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: urteile-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-urteil }
+          anzahl: 6
+          texte:
+            karte: "Welches Urteil passt?"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "socken": "falsch",
+                    "eis": "meinung",
+                    "laden": "offen",
+                    "bus": "meinung",
+                    "plan": "meinung",
+                    "witz": "offen",
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: single-choice
+        id: unbestaetigt-falsch
+        text: "Im Chat steht: „Das Freibad bleibt diesen Sommer zu.“ Du findest dazu nirgends etwas, weder dafür noch dagegen. Was schreibst du zurück?"
+        options:
+          - text: "Das ist unbestätigt, ich frage beim Freibad nach"
+            correct: true
+            info: "Ohne Beleg ist die Sache offen."
+          - text: "Das ist falsch, denn ich habe nichts gefunden"
+            correct: false
+            info: "„Falsch“ braucht einen Beleg, der dagegen spricht."
+          - text: "Das stimmt wohl, denn niemand widerspricht"
+            correct: false
+            info: "Fehlender Widerspruch ist kein Beleg."
+          - text: "Das ist eine Meinung, da kann man nichts prüfen"
+            correct: false
+            info: "Ob ein Bad öffnet, lässt sich prüfen."
+        explanation: "Unbestätigt heißt nicht falsch."
+      - type: single-choice
+        id: urteil-zuordnen
+        text: "Ein Konto ohne Namen, das sonst Witze postet, schreibt: „Morgen fällt die erste Stunde aus.“ Auf der Schulseite steht dasselbe. Was stimmt?"
+        options:
+          - text: "Die Behauptung ist falsch, weil das Konto nicht verlässlich ist"
+            correct: false
+            info: "Eine schwache Quelle kann recht haben."
+          - text: "Die Quelle ist wenig verlässlich, die Behauptung stimmt trotzdem"
+            correct: true
+            info: "Die Schulseite belegt die Behauptung, nicht die Quelle."
+          - text: "Die Quelle ist verlässlich, weil die Behauptung stimmt"
+            correct: false
+            info: "Ein Treffer macht ein Konto nicht verlässlich."
+          - text: "Es ist eine Meinung, weil das Konto sonst Witze macht"
+            correct: false
+            info: "Ob eine Stunde ausfällt, lässt sich prüfen."
+        explanation: "Urteile über die Quelle und über die Behauptung sind zwei Dinge."
+      - type: open-task
+        id: urteil-schreiben
+        task: |
+          Prüf die Meldung. Schreib in drei bis fünf Sätzen dein Urteil und was du als Nächstes tun würdest.
+        material:
+          - type: quote
+            text: |
+              „UNFASSBAR!!! Ab morgen gibt es an unserer Schule keine Hausaufgaben mehr! Sofort weiterleiten, bevor es
+              gelöscht wird!“ (ohne Absender, ohne Datum)
+            origin: { author: ausgedachte Chatnachricht, work: "Übungsmaterial dieser App", year: 2026 }
+            source: ausgedacht für diese App
+            licence: CC-BY-4.0
+        points:
+          - text: Ich nenne, was auffällt (Ton, Aufforderung zum Teilen, kein Absender, kein Datum).
+            source: /falschmeldungen/warnzeichen/#regel
+          - text: Ich sage, ob die Meldung falsch oder unbestätigt ist, und begründe das.
+            source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
+          - text: Ich nenne eine Stelle, bei der ich nachsehen kann.
+            source: /falschmeldungen/querlesen-und-bild/#regel
+        solution: |
+          Die Meldung ist unbestätigt: Sie hat keinen Absender und kein Datum, und sie drängt zum Weiterleiten. Das
+          macht mich misstrauisch, beweist aber noch nicht, dass sie falsch ist. Ich frage im Schulbüro nach und schaue
+          auf die Schulseite, bevor ich sie weitergebe.

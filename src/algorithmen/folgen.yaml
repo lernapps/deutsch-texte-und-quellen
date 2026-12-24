@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Folgen abwägen
+description: Was der Feed mit dir macht und was du selbst tun kannst.
+competencies: [algorithmen-und-soziale-medien]
+scope: |
+  Personalisierung kann praktisch sein, sie kann aber auch die Zeit am Bildschirm verlängern und das Bild der Welt
+  verengen. Ob es „Filterblasen“ in starker Form gibt, ist in der Forschung umstritten. Man kann selbst
+  gegensteuern: andere Quellen aufsuchen, Einstellungen ansehen, Pausen machen.
+blocks:
+  - type: text
+    text: |
+      Mal ehrlich: Manchmal will man nur kurz schauen, und eine halbe Stunde ist weg. Danach kannst du Vor- und
+      Nachteile abwägen und eine eigene Strategie nennen.
+  - type: section
+    id: regel
+    title: Zwei Seiten
+    blocks:
+      - type: table
+        caption: Was für und was gegen Personalisierung spricht
+        header: [Das kann helfen, Das kann schaden]
+        rows:
+          - [passende Treffer schneller finden, immer mehr vom Gleichen]
+          - ["neue Dinge entdecken, die zu dir passen", man bleibt länger als geplant]
+          - [weniger Unpassendes, andere Sichtweisen kommen seltener vor]
+      - type: note
+        title: Das kannst du tun
+        blocks:
+          - type: text
+            text: |
+              Selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine Zeitgrenze setzen.
+      - type: definition
+        term: Personalisierung
+        explanation: |
+          Der Feed wird auf eine Person zugeschnitten: Aus ihren Reaktionen wird ausgewählt, was sie als Nächstes sieht.
+      - type: note
+        title: „Filterblase“
+        blocks:
+          - type: text
+            text: |
+              Der Begriff meint: Man sieht nur noch, was zur eigenen Meinung passt. Ob das in großem Umfang so ist, ist
+              in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Meinungen.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: single-choice
+        id: vor-nachteil
+        text: "Lenas Feed zeigt seit Wochen nur Beiträge gegen Windräder. Sie schreibt ein Referat über Windkraft. Was ist das Problem, und was hilft?"
+        options:
+          - text: "Kein Problem, denn der Feed zeigt das Wichtigste"
+            correct: false
+            info: "Er zeigt, worauf Lena reagiert hat."
+          - text: "Andere Sichten fehlen: Sie sucht selbst eine zweite Quelle"
+            correct: true
+            info: "So kommt sie an andere Argumente."
+          - text: "Der Feed lügt, deshalb löscht sie am besten die App"
+            correct: false
+            info: "Einseitig heißt nicht gelogen."
+          - text: "Sie likt noch viel mehr Beiträge, dann wird die Auswahl ausgewogener"
+            correct: false
+            info: "Damit verstärkt sie das, was schon kommt."
+        explanation: "Was der Feed auswählt, ist nicht alles, was es gibt."
+      - type: single-choice
+        id: gegensteuern
+        text: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
+        options:
+          - text: Selbst gezielt eine andere, verlässliche Quelle aufsuchen.
+            correct: true
+            info: Du entscheidest dann selbst, was du liest.
+          - text: Den Feed neu laden und alles noch einmal in Ruhe durchsehen.
+            correct: false
+            info: Die Punkte bleiben gleich, also auch die Auswahl.
+          - text: Nur noch ansehen, was Freunde mit dir teilen.
+            correct: false
+            info: Freunde sehen die Dinge oft ähnlich.
+          - text: Die App löschen und gar nichts mehr dazu lesen.
+            correct: false
+            info: Dein Bild wird dadurch nicht breiter.
+        explanation: Wer selbst sucht, verlässt die Auswahl des Feeds.
+      - type: single-choice
+        id: blase-bewiesen
+        text: "Kim behauptet: „Ich sehe nur noch Skatevideos. Also ist bewiesen, dass alle in einer Filterblase leben.“ Was ist daran falsch?"
+        options:
+          - text: "Ein einzelner Feed belegt nichts über alle Menschen"
+            correct: true
+            info: "Aus einem Fall folgt nichts Allgemeines, und die Forschung ist sich uneinig."
+          - text: "Ein Feed kann gar nicht einseitig werden"
+            correct: false
+            info: "Doch, das kann passieren."
+          - text: "Skatevideos zählen nicht als Meinung, also stimmt alles"
+            correct: false
+            info: "Der Fehler liegt im Schluss auf alle."
+          - text: "Richtig ist, dass niemand in einer Filterblase lebt"
+            correct: false
+            info: "Auch das ist nicht belegt."
+        explanation: "Starke Behauptungen brauchen mehr als eine eigene Beobachtung."
+      - type: open-task
+        id: erklaeren-und-abwaegen
+        task: |
+          Mara gibt oft Tiervideos ein Like, Jonas hört Musikvideos bis zum Ende. Erkläre in vier bis sechs Sätzen, warum
+          ihre Feeds verschieden aussehen. Nenne einen Vorteil, einen Nachteil und was du selbst tun kannst.
+        points:
+          - text: Ich erkläre, dass Reaktionen Signale sind, aus denen der Feed Themen auswählt.
+            source: /algorithmen/feed/#regel
+          - text: Ich nenne je einen Vorteil und einen Nachteil.
+            source: /algorithmen/folgen/#regel
+          - text: Ich sage, was ich selbst tun kann.
+            source: /algorithmen/folgen/#regel
+          - { text: "Ich behaupte nicht, dass etwas bewiesen ist, was umstritten ist.", kind: form }
+        solution: |
+          Ein Feed nutzt Signale wie Likes und wie lange man etwas ansieht. Mara gibt Tieren Likes, deshalb bekommt sie
+          mehr Tierbeiträge; Jonas mag Musik und sieht mehr davon. Das kann praktisch sein, weil man Passendes findet,
+          es kann aber dazu führen, dass man länger bleibt und anderes selten sieht. Ich kann gezielt andere Quellen
+          aufsuchen und mir eine Zeitgrenze setzen.
+      - type: open-task
+        id: alles-zusammen
+        task: |
+          Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist
+          bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit
+          Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed
+          solche Beiträge öfter zeigen kann. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“,
+          Adresse lernapps.net/deutsch-texte-und-quellen.
+        material:
+          - type: table
+            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)"
+            header: [Zeile, Text]
+            rows:
+              - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
+              - ["12", "Eine Gruppe von Fachleuten aus der"]
+              - ["13", "Schlafmedizin empfiehlt für das Alter von 13"]
+              - ["14", "bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."]
+              - ["15", "Wer an Schultagen zu wenig schläft, holt den"]
+              - ["16", "Schlaf oft am Wochenende nach."]
+              - ["17", "Dann liegen die Schlafzeiten an freien Tagen"]
+              - ["18", "ganz anders als an Schultagen. Fachleute"]
+              - ["19", "nennen das „sozialen Jetlag“: Der Körper lebt"]
+              - ["20", "gewissermaßen in zwei Zeitzonen. Bei"]
+        points:
+          - text: Meine Frage passt zur Behauptung, und jede Stelle hat eine Zeile.
+            source: /exzerpieren/woertlich-oder-eigen/#regel
+          - text: Mein Zitat steht im Wortlaut, in Anführungszeichen und mit Zeile.
+            source: /zitieren/belegen/#regel
+          - text: Die Quellenangabe nennt, was man zum Finden braucht.
+            source: /quellen/angabe-bauen/#regel
+          - text: Mein Urteil passt zu den Belegen.
+            source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
+          - text: Ich erkläre, dass Reaktionen auf solche Beiträge ihnen Punkte geben.
+            source: /algorithmen/feed/#regel
+        solution: |
+          Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis
+          10 Stunden (vgl. Z. 12–14). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“
+          (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen
+          (Abruf: Tag, an dem du liest). Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche
+          Beiträge ansieht oder likt, gibt dem Thema Punkte.

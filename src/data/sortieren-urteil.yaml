@@ -1,0 +1,60 @@
+- id: urteile
+  auftrag: "Was ist mit diesen Aussagen?"
+  faecher:
+    - { id: falsch, name: falsch }
+    - { id: meinung, name: Meinung }
+    - { id: offen, name: unbestätigt }
+  karten:
+    - {
+        id: schule,
+        text: "Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer.",
+        fach: falsch,
+        hinweis: "Gibt es einen Beleg dagegen?",
+      }
+    - {
+        id: socken,
+        text: "Socken links herum machen schlauer. Mehrere große Tests mit zusammen 2000 Erwachsenen fanden keinen Unterschied.",
+        fach: falsch,
+        hinweis: "Spricht ein Test dagegen?",
+      }
+    - { id: eis, text: "Vanilleeis ist das beste Eis der Welt.", fach: meinung, hinweis: "Kann man das messen?" }
+    - {
+        id: bus,
+        text: "Ein Nachtbus ist viel zu teuer für so eine kleine Stadt.",
+        fach: meinung,
+        hinweis: "Steht da ein Maßstab, was „zu teuer“ ist?",
+        grenzfall: "Ein Preis ließe sich prüfen, „zu teuer“ ist aber eine Bewertung.",
+      }
+    - {
+        id: fisch,
+        text: "Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu.",
+        fach: offen,
+        hinweis: "Gibt es schon Belege dafür oder dagegen?",
+      }
+    - {
+        id: laden,
+        text: "Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat.",
+        fach: offen,
+        hinweis: "Gibt es schon Belege?",
+        grenzfall: "Ein Gerücht kann stimmen. Solange kein Beleg da ist, ist es offen.",
+      }
+    - {
+        id: mensa,
+        text: "Das Essen kostet ab Montag 5 €. Der Aushang der Mensa nennt 4,20 €.",
+        fach: falsch,
+        hinweis: "Gibt es einen Beleg dagegen?",
+      }
+    - {
+        id: buecherei,
+        text: "Angeblich zieht die Bücherei um. Auf Nachfrage hat sie noch nicht geantwortet.",
+        fach: offen,
+        hinweis: "Gibt es schon einen Beleg?",
+      }
+    - {
+        id: witz,
+        text: "Ein Witzkonto meldet den Rücktritt des Bürgermeisters. Sonst steht nirgends etwas.",
+        fach: offen,
+        hinweis: "Spricht etwas dagegen, oder fehlt nur ein Beleg?",
+        grenzfall: "Eine schlechte Quelle heißt noch nicht falsch.",
+      }
+    - { id: plan, text: "Der neue Stundenplan ist ungerecht.", fach: meinung, hinweis: "Kann man das messen?" }

@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Querlesen und Bilder prüfen
+description: Woanders nachsehen und fragen, woher ein Bild stammt.
+competencies: [falschmeldungen-erkennen]
+scope: |
+  Querlesen heißt: die Meldung verlassen und bei anderen, unabhängigen Stellen nachsehen. Ein Bild beweist nichts,
+  solange man nicht weiß, woher es stammt und was es zeigt; ein echtes Foto kann aus einem anderen Zusammenhang
+  stammen.
+blocks:
+  - type: text
+    text: |
+      Ein Foto von einer überfluteten Straße wird geteilt: „Heute in Flussdorf!“ Danach kannst du prüfen, ob das Foto
+      wirklich von heute und von dort stammt.
+  - type: section
+    id: regel
+    title: Zwei Schritte
+    blocks:
+      - type: table
+        caption: So gehst du vor
+        header: [Schritt, So geht es]
+        rows:
+          - [Querlesen, "die Meldung verlassen und bei anderen Stellen suchen, die nicht voneinander abschreiben"]
+          - [Bild prüfen, "Woher stammt es? Wann wurde es gemacht? Zeigt es, was die Meldung behauptet?"]
+      - type: note
+        title: Vorsicht
+        blocks:
+          - type: text
+            text: |
+              Viele Beiträge, die **dasselbe weiterleiten**, sind keine zweite Quelle. Ein echtes Foto kann
+              jahrealt sein oder aus einem anderen Land stammen.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: ordering
+        id: bild-schritte
+        text: Du siehst ein Foto mit „Heute in Flussdorf!“. In welcher Reihenfolge gehst du vor?
+        items:
+          - "stutzen und nicht sofort weiterleiten"
+          - "bei anderen Stellen und zur Herkunft des Fotos suchen"
+          - "vergleichen, ob Ort, Zeit und Inhalt zur Meldung passen"
+          - "erst dann urteilen und entscheiden, ob ich es teile"
+        explanation: Erst innehalten, dann suchen, vergleichen und zuletzt urteilen.
+      - type: vue-component
+        id: was-bestaetigt
+        component: Sortieren
+        props:
+          runden: { data: sortieren-pruefen }
+          anzahl: 6
+          texte:
+            karte: "Bestätigt das die Meldung?"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
+            unbeantwortet: "Ordne jede Karte zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "alt": "nein", "weiter": "nein", "anruf": "ja", "zeitung": "ja", "konto": "nein", "laut": "nein" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: single-choice
+        id: bild-pruefen
+        text: |
+          Das Foto von der Straße ist echt. Eine Suche zeigt: Es wurde schon vor vier Jahren in einer anderen Stadt
+          veröffentlicht. Was gilt für „Heute in Flussdorf!“?
+        options:
+          - text: Das Foto belegt die Meldung nicht, denn es zeigt etwas anderes.
+            correct: true
+            info: Echt heißt nicht passend. Ort und Zeit stimmen nicht.
+          - text: Die Meldung ist damit sicher bewiesen, weil das Foto echt ist.
+            correct: false
+            info: Das Foto stammt aus anderer Zeit und von anderem Ort.
+          - text: In Flussdorf ist damit garantiert nichts überflutet worden.
+            correct: false
+            info: Das falsche Foto sagt nichts darüber, ob heute Wasser auf den Straßen steht.
+          - text: Ein altes Foto ist bei Wetterereignissen immer in Ordnung.
+            correct: false
+            info: Gerade beim Wetter kommt es auf den Tag an.
+        explanation: Ein Bild belegt nur, was es wirklich zeigt und wann.
+      - type: vue-component
+        id: meldung-knapp
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 4
+          aktiv: "wer,wann,wozu,belege"
+          typen: beitrag
+          urteil: true
+          knapp: true
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "wer": { "wert": "fach", "stelle": "autor" },
+                    "wann": { "wert": "passt", "stelle": "datum" },
+                    "wozu": { "wert": "verkaufen", "stelle": "rand" },
+                    "belege": { "wert": "keine", "stelle": "beleg" },
+                    "urteil": "nicht",
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: {} }

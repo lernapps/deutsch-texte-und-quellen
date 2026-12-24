@@ -1,0 +1,22 @@
+- id: exzerpt
+  name: Exzerpt
+  checkliste:
+    - Stehen Frage und Quelle oben?
+    - Hat jede Stelle eine Seiten- oder Zeilenangabe?
+    - Sind Wörtliches und eigene Gedanken getrennt?
+  auftraege:
+    - {
+        id: referat,
+        anlass: "Du sammelst Stellen für ein Referat.",
+        adressat: "du selbst beim Schreiben",
+        schreibform: Exzerpt,
+      }
+  karten:
+    - { id: frage, text: "Ich formuliere eine Frage an den Text.", stationen: [1, 2] }
+    - { id: ziel, text: "Ich überlege, wofür ich die Stellen brauche.", stationen: [1] }
+    - { id: ueber, text: "Ich lese den Text einmal ganz und markiere wenige Stellen.", stationen: [2] }
+    - { id: ordnen, text: "Ich überlege, in welcher Reihenfolge ich die Stellen notiere.", stationen: [2] }
+    - { id: quelle, text: "Ich notiere die Quelle oben auf dem Blatt.", stationen: [3] }
+    - { id: eintrag, text: "Ich schreibe jede Stelle mit Zeile auf.", stationen: [3] }
+    - { id: trennen, text: "Ich prüfe, ob Zitate Anführungszeichen haben.", stationen: [4] }
+    - { id: frage2, text: "Ich streiche Stellen, die nicht zur Frage passen.", stationen: [4] }

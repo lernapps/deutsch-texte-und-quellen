@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Texte und Quellen
+intro: |
+  Du hast eine Frage und viele Texte, Treffer und Beiträge vor dir. Hier lernst du, woher eine Information kommt: Du
+  schreibst sie heraus, fasst sie zusammen, zitierst und belegst sie, prüfst, ob sie stimmt, und erkennst, warum sie
+  dir angezeigt wird. Bei jeder Information helfen dir vier Fragen: **Wer? Wann? Wozu? Belege?**
+languages: [de]
+chapters: [exzerpieren, zusammenfassen, zitieren, quellen, falschmeldungen, algorithmen]
+scope:
+  text: |
+    Die App zeigt, wie man mit Texten und Quellen arbeitet: zu einer eigenen Frage Stellen aus einem Sachtext
+    herausschreiben und Wörtliches von Eigenem trennen; einen Sachtext in eigenen Worten knapp zusammenfassen;
+    wörtlich zitieren mit Anführungszeichen, Zeilenangabe, gekennzeichneter Auslassung und Ergänzung; Quellen
+    vollständig angeben; an Wer, Wann, Wozu und Belege prüfen, ob eine Meldung stimmt; verstehen, warum ein Feed
+    gerade diese Beiträge zeigt.
+  out:
+    - Gedichte und literarische Texte deuten
+    - eine ganze Facharbeit planen oder gliedern
+    - Zitierstile von Hochschulen
+    - bestimmte Plattformen, ihre Einstellungen oder ihre geheimen Regeln

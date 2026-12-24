@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Falschmeldungen erkennen
+summary: Du prüfst, ob eine Meldung stimmt, bevor du sie glaubst oder weiterleitest.
+pages: [das-brauchst-du, warnzeichen, querlesen-und-bild, falsch-meinung-unbestaetigt]
+selfAssessment:
+  pages:
+    - exercises:
+        - /falschmeldungen/warnzeichen/#meldung-pruefen
+        - /falschmeldungen/warnzeichen/#ton-beweis
+    - exercises:
+        - /falschmeldungen/falsch-meinung-unbestaetigt/#urteile-sortieren
+        - /falschmeldungen/falsch-meinung-unbestaetigt/#urteil-zuordnen

@@ -1,0 +1,51 @@
+# Was beim Prüfen einer Meldung wirklich hilft.
+- id: bestaetigung
+  auftrag: "Die Meldung: „Heute in Flussdorf: Die Uferstraße ist überflutet.“"
+  faecher:
+    - { id: ja, name: bestätigt die Meldung }
+    - { id: nein, name: bestätigt sie nicht }
+  karten:
+    - {
+        id: amt,
+        text: "Die Stadt Flussdorf meldet auf ihrer Seite heute eine Sperrung der Uferstraße.",
+        fach: ja,
+        hinweis: "Wer meldet das, und wann?",
+      }
+    - {
+        id: zeitung,
+        text: "Die Lokalzeitung hat heute eine eigene Reporterin vor Ort und zeigt ihr Foto.",
+        fach: ja,
+        hinweis: "Ist das eine unabhängige Stelle mit eigenem Beleg?",
+      }
+    - {
+        id: weiter,
+        text: "Zwanzig Leute haben dieselbe Nachricht in ihren Gruppen weitergeleitet.",
+        fach: nein,
+        hinweis: "Sind das eigene Beobachtungen oder Kopien?",
+        grenzfall: "Viele Kopien sind eine einzige Quelle.",
+      }
+    - {
+        id: alt,
+        text: "Ein Foto derselben Straße aus dem Frühling vor vier Jahren.",
+        fach: nein,
+        hinweis: "Von wann ist das Foto?",
+      }
+    - {
+        id: konto,
+        text: "Ein Konto ohne Namen schreibt: „Ich habe es gesehen, glaubt mir!“",
+        fach: nein,
+        hinweis: "Wer ist das, und gibt es einen Beleg?",
+      }
+    - {
+        id: anruf,
+        text: "Eine Anwohnerin erzählt heute am Telefon: „Ich sehe das Wasser vor meinem Haus.“",
+        fach: ja,
+        hinweis: "Ist das eine eigene Beobachtung von heute?",
+        grenzfall: "Eine eigene Beobachtung zählt, auch wenn sie allein noch schwach ist.",
+      }
+    - {
+        id: laut,
+        text: "Die Nachricht steht in Großbuchstaben mit drei Ausrufezeichen.",
+        fach: nein,
+        hinweis: "Sagt der Ton etwas über die Straße?",
+      }

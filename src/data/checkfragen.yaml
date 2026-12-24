@@ -1,0 +1,29 @@
+# Die vier Fragen des Quellen-Checks (K-11) als Merkhilfe in QuellenCheck (K-02, nur Anzeige).
+- {
+    id: wer,
+    nr: 1,
+    kapitel: 1,
+    text: "Wer? Weiß ich, wer dahintersteht, und kennt er sich aus?",
+    hinweis: "Bei einer Website auch unter „Über uns“ und im Impressum nachsehen.",
+  }
+- {
+    id: wann,
+    nr: 2,
+    kapitel: 1,
+    text: "Wann? Ist die Quelle für das Thema aktuell genug?",
+    hinweis: "Suche ein Datum. Frag dich: Ändert sich die Antwort mit der Zeit?",
+  }
+- {
+    id: wozu,
+    nr: 3,
+    kapitel: 1,
+    text: "Wozu? Informieren, unterhalten, verkaufen oder überzeugen?",
+    hinweis: "Achte auf Werbung, Kaufknöpfe, Witze und Sätze wie „Alle müssen …“.",
+  }
+- {
+    id: belege,
+    nr: 4,
+    kapitel: 1,
+    text: "Belege? Steht da, woher das Wissen kommt?",
+    hinweis: "Eine Quellenangabe nennt, woher das Wissen kommt. „Fachleute sagen“ ist keine.",
+  }

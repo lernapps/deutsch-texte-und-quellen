@@ -1,0 +1,29 @@
+# Erfundene Personen. Aus der Beschreibung folgt je Thema die Reaktion.
+- id: mara
+  name: Mara
+  beschreibung: "Mara liebt Tiere und gibt ihnen Likes. Sport sieht sie bis zum Ende an. Kochen und Musik überspringt sie."
+  tiere: like
+  sport: ansehen
+  kochen: ueberspringen
+  musik: ueberspringen
+- id: jonas
+  name: Jonas
+  beschreibung: "Jonas gibt Musik Likes. Tiere sieht er bis zum Ende an. Sport und Kochen überspringt er."
+  tiere: ansehen
+  sport: ueberspringen
+  kochen: ueberspringen
+  musik: like
+- id: leyla
+  name: Leyla
+  beschreibung: "Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie."
+  tiere: ueberspringen
+  sport: ansehen
+  kochen: like
+  musik: ansehen
+- id: tim
+  name: Tim
+  beschreibung: "Tim gibt Sport Likes. Kochen sieht er bis zum Ende an. Tiere und Musik überspringt er."
+  tiere: ueberspringen
+  sport: like
+  kochen: ansehen
+  musik: ueberspringen

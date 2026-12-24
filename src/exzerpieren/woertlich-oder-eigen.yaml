@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wörtlich, sinngemäß oder dein Gedanke
+description: Im Exzerpt sieht man, was aus dem Text stammt und was von dir ist.
+competencies: [exzerpt]
+scope: |
+  Im Exzerpt stehen oben die eigene Frage und die Quelle. Wörtliches steht in Anführungszeichen, Sinngemäßes in
+  eigenen Worten ohne Anführungszeichen, beides mit Zeile. Eigene Gedanken werden sichtbar getrennt, etwa mit
+  „Mein Gedanke:“. So verwechselt man später nicht, was von wem stammt.
+blocks:
+  - type: text
+    text: |
+      Du hast Stellen ausgewählt. Wenn du in zwei Wochen dein Referat schreibst: Weißt du dann noch, welcher Satz aus
+      dem Text stammt und welcher dein eigener Einfall war? Danach kannst du ein Exzerpt führen, das du später noch
+      verstehst.
+  - type: section
+    id: regel
+    title: So führst du ein Exzerpt
+    blocks:
+      - type: table
+        caption: Drei Arten von Einträgen
+        header: [Eintrag, So sieht er aus]
+        rows:
+          - [wörtlich, "„…“ (Z. 8 f.)"]
+          - [sinngemäß, "deine Worte (vgl. Z. 8 f.), ohne Anführungszeichen"]
+          - [dein Gedanke, "Mein Gedanke: …"]
+      - type: note
+        title: Zwei Abkürzungen
+        blocks:
+          - type: text
+            text: |
+              **Z. 7 f.** heißt: Zeile 7 und die folgende. **vgl.** (vergleiche) zeigt: nicht wörtlich übernommen.
+      - type: note
+        title: Oben auf das Blatt
+        blocks:
+          - type: text
+            text: |
+              Deine **Frage**, die **Quelle** (Titel, Verfasser, Jahr) und das Datum. Ohne Quelle weißt du später
+              nicht mehr, woher etwas stammt.
+  - type: section
+    id: beispiel
+    title: Beispiel
+    blocks:
+      - type: example
+        title: Ein kurzes Exzerpt
+        blocks:
+          - type: text
+            text: |
+              **Frage:** Warum sind Jugendliche morgens müde?
+              **Quelle:** „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
+              „Im Jugendalter geht sie am spätesten“ (Z. 7).
+              Die innere Uhr lässt Jugendliche also erst spät müde werden (vgl. Z. 7 f.).
+              Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: single-choice
+        id: was-gehoert-oben
+        text: "Zwei Wochen später findest du im Heft nur: „8 bis 10 Stunden“ (Z. 14). Was kannst du damit nicht mehr?"
+        options:
+          - text: "die Zahl in deinem Referat nennen"
+            correct: false
+            info: "Die Zahl hast du ja notiert."
+          - text: "erkennen, dass es wörtlich übernommen ist"
+            correct: false
+            info: "Das zeigen die Anführungszeichen."
+          - text: "sagen, aus welchem Text es stammt, und es belegen"
+            correct: true
+            info: "Dafür fehlt die Quelle oben auf dem Blatt."
+          - text: "die Zeile wiederfinden, wenn du den Text noch hast"
+            correct: false
+            info: "Die Zeile steht dabei."
+        explanation: "Frage, Quelle und Datum stehen oben, darunter die Stellen mit Zeile."
+      - type: vue-component
+        id: notizen-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-notiz }
+          anzahl: 6
+          texte:
+            karte: "Was für ein Eintrag ist das?"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
+            unbeantwortet: "Ordne jeden Eintrag zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "c": "sinn", "e": "eigen", "g": "sinn", "b": "woertlich", "f": "eigen", "d": "sinn" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: multiple-choice
+        id: eintraege-pruefen
+        text: "Ein Exzerpt zur Frage „Warum sind Jugendliche morgens müde?“. Welche Einträge sind falsch geführt?"
+        material:
+          - type: table
+            caption: "Der Text in Zeilen 7 bis 20"
+            header: [Zeile, Text]
+            rows:
+              - ["7", "Im Jugendalter geht sie am spätesten: Viele"]
+              - ["8", "werden erst spät am Abend müde. Der Wecker"]
+              - ["9", "klingelt aber weiterhin früh, weil die Schule"]
+              - ["10", "früh beginnt."]
+              - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
+              - ["12", "Eine Gruppe von Fachleuten aus der"]
+              - ["13", "Schlafmedizin empfiehlt für das Alter von 13"]
+              - ["14", "bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."]
+              - ["15", "Wer an Schultagen zu wenig schläft, holt den"]
+              - ["16", "Schlaf oft am Wochenende nach."]
+              - ["17", "Dann liegen die Schlafzeiten an freien Tagen"]
+              - ["18", "ganz anders als an Schultagen. Fachleute"]
+              - ["19", "nennen das „sozialen Jetlag“: Der Körper lebt"]
+              - ["20", "gewissermaßen in zwei Zeitzonen. Bei"]
+        options:
+          - text: "„Jugendliche brauchen sehr viel Schlaf“ (Z. 11)"
+            correct: true
+            info: "Falsch: In Anführungszeichen steht nicht der Wortlaut des Textes."
+          - text: "Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.)"
+            correct: true
+            info: "Falsch: Ein eigener Gedanke wird als Textstelle ausgegeben."
+          - text: "„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)"
+            correct: false
+            info: "Richtig: Wortlaut, Zeichen und Zeile stimmen."
+          - text: "Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)"
+            correct: true
+            info: "Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen."
+        explanation: "Vergleiche jeden Eintrag mit dem Text."
+      - type: table
+        caption: Den Schreibfahrplan kennst du vom Schreiben, er hat vier Stationen
+        header: [Station, Die Frage dort]
+        rows:
+          - [1 Ziel und Adressat, "Für wen schreibe ich, und wozu?"]
+          - [2 Plan, "Was suche ich, und in welcher Reihenfolge gehe ich vor?"]
+          - [3 Schreiben, "Was schreibe ich auf?"]
+          - [4 Überarbeiten, "Erfüllt mein Exzerpt die Checkliste (Frage, Quelle, Zeilen, Zeichen)?"]
+      - type: vue-component
+        id: fahrplan-exzerpt
+        component: Schreibfahrplan
+        props:
+          schreibformen: { data: schreibformen-exzerpt }
+          anzahl: 5
+          texte:
+            aufgabe: "An welche Station gehört jede Karte?"
+            anlass: Anlass
+            adressat: Adressat
+            schreibform: Schreibform
+            stationen:
+              - { nr: 1, name: Ziel und Adressat, frage: "Für wen schreibe ich, und wozu?" }
+              - { nr: 2, name: Plan, frage: "Was suche ich, und in welcher Reihenfolge gehe ich vor?" }
+              - { nr: 3, name: Schreiben, frage: "Was schreibe ich auf?" }
+              - { nr: 4, name: Überarbeiten, frage: "Erfüllt mein Exzerpt die Checkliste?" }
+            vorrat: Schritte
+            station: "Station {nr}, {name}, Karten: {n}"
+            leer: hier ablegen
+            gelegt: "„{karte}“ liegt an Station {ziel}"
+            zurueck: "„{karte}“ liegt wieder unten"
+            falsch: "„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?"
+            unbeantwortet: Leg jede Karte an eine Station.
+        examples:
+          accepted:
+            - { seed: 1, answer: { "frage2": 4, "ordnen": 2, "frage": 1, "ziel": 1, "eintrag": 3 } }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: open-task
+        id: exzerpt-schreiben
+        task: |
+          Schreib ein kurzes Exzerpt zur Frage **„Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu
+          wenig?“** Mindestens ein wörtlicher, ein sinngemäßer Eintrag und ein eigener Gedanke.
+        material:
+          - type: table
+            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)"
+            header: [Zeile, Text]
+            rows:
+              - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
+              - ["12", "Eine Gruppe von Fachleuten aus der"]
+              - ["13", "Schlafmedizin empfiehlt für das Alter von 13"]
+              - ["14", "bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."]
+              - ["15", "Wer an Schultagen zu wenig schläft, holt den"]
+              - ["16", "Schlaf oft am Wochenende nach."]
+              - ["17", "Dann liegen die Schlafzeiten an freien Tagen"]
+              - ["18", "ganz anders als an Schultagen. Fachleute"]
+              - ["19", "nennen das „sozialen Jetlag“: Der Körper lebt"]
+              - ["20", "gewissermaßen in zwei Zeitzonen. Bei"]
+        points:
+          - text: Oben stehen meine Frage und die Quelle.
+            source: /exzerpieren/woertlich-oder-eigen/#regel
+          - text: Nur Stellen, die die Frage beantworten, stehen darin.
+            source: /exzerpieren/frage-und-stellen/#regel
+          - text: Wörtliches steht in Anführungszeichen, Eigenes ist davon getrennt, jede Stelle hat eine Zeile.
+            source: /exzerpieren/woertlich-oder-eigen/#regel
+        solution: |
+          Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?
+          Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
+          „8 bis 10 Stunden in 24 Stunden“ (Z. 14) gilt als Empfehlung für 13- bis 18-Jährige.
+          Wer in der Schulwoche zu kurz schläft, holt das oft am Wochenende auf (vgl. Z. 15 f.).
+          Mein Gedanke: Deshalb schlafe ich am Samstag so lange.

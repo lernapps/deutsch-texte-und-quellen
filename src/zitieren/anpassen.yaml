@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zitate anpassen
+description: Ein Zitat kürzen, ergänzen und ein Zitat im Zitat richtig kennzeichnen.
+competencies: [zitieren]
+scope: |
+  Ein Zitat darf man anpassen, wenn man die Änderung sichtbar macht und der Sinn gleich bleibt. Weggelassene Wörter
+  ersetzt […]. Eine eigene Ergänzung steht in eckigen Klammern. Ein Zitat im Zitat bekommt halbe Anführungszeichen
+  ‚…‘, außen stehen die doppelten „…“.
+blocks:
+  - type: text
+    text: |
+      Danach kannst du ein Zitat so anpassen, dass es in deinen Satz passt und trotzdem ehrlich bleibt. Im Original
+      steht: „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“
+      Du brauchst nur den Preis und das Jahr. Darfst du den Rest einfach streichen?
+  - type: section
+    id: regel
+    title: So passt du an
+    blocks:
+      - type: table
+        caption: Drei Änderungen, die man sehen muss
+        header: [Du willst, Du schreibst]
+        rows:
+          - [Wörter weglassen, "[…] an der Stelle"]
+          - [etwas ergänzen, "[deine Wörter] in eckigen Klammern"]
+          - ["ein Zitat im Zitat zeigen", "innen ‚…‘, außen „…“"]
+      - type: text
+        text: |
+          Der Sinn muss gleich bleiben: Lässt du „nicht“ oder einen wichtigen Teil weg, sagt das Zitat etwas anderes
+          als der Text.
+  - type: section
+    id: beispiel
+    title: Richtig und falsch
+    blocks:
+      - type: example
+        title: So ist es richtig
+        blocks:
+          - type: text
+            text: |
+              Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“
+              Angepasst: „Ohne Bestäubung wachsen […] weniger Früchte“ (Z. 26 f.).
+              Mit Ergänzung: „Ohne Bestäubung wachsen an den Bäumen [der Obstbauern] weniger Früchte“ (Z. 26 f.).
+      - type: example
+        title: Zitat im Zitat und Auslassung
+        blocks:
+          - type: text
+            text: |
+              „Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
+              Und ja, du darfst kürzen, mit […]: „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22).
+      - type: note
+        title: So nicht
+        blocks:
+          - type: text
+            text: |
+              „Ohne Bestäubung wachsen an den Bäumen Früchte“ (Z. 26 f.). Das Wort „weniger“ fehlt ohne Kennzeichnung,
+              und der Satz sagt nun etwas anderes.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: matching
+        id: zeichen-zuordnen
+        text: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
+        pairs:
+          - { left: "Du lässt mitten im Zitat drei Wörter weg", right: "[…]" }
+          - { left: "Du erklärst, wer mit „er“ gemeint ist", right: "[Frisch] direkt nach „er“" }
+          - { left: "Im zitierten Satz stehen selbst Anführungszeichen", right: "‚…‘ innen" }
+        distractors: ["(Frisch) direkt nach „er“"]
+        explanation: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
+      - type: single-choice
+        id: sinn-aendern
+        text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?"
+        options:
+          - text: "Der Sinn ist verändert, denn die Bedingung fehlt"
+            correct: true
+            info: "Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger."
+          - text: "Alles ist gut, denn jede Lücke ist gekennzeichnet"
+            correct: false
+            info: "Kennzeichnen reicht nicht, der Sinn muss gleich bleiben."
+          - text: "Nur die eckigen Klammern müssten rund sein"
+            correct: false
+            info: "Eigene Änderungen stehen in eckigen Klammern."
+          - text: "Ein Zitat darf man überhaupt nicht kürzen"
+            correct: false
+            info: "Kürzen ist erlaubt, wenn der Sinn bleibt."
+        explanation: "Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern."
+      - type: single-choice
+        id: sinn-waehlen
+        text: "Original (Z. 13 f.): „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“ Welche Kürzung ist ehrlich?"
+        options:
+          - text: "„Läuft die Biene auf der Wabe […], heißt das: Fliegt in Richtung der Sonne“"
+            correct: false
+            info: "Die Bedingung „senkrecht nach oben“ fehlt. Jetzt gilt es für jeden Lauf."
+          - text: "„Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“"
+            correct: true
+            info: "Nur „auf der Wabe“ fehlt, gekennzeichnet, der Sinn bleibt."
+          - text: "„Läuft die Biene senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“"
+            correct: false
+            info: "Die Auslassung ist nicht gekennzeichnet."
+          - text: "„Läuft die Biene nach oben, [fliegt sie] in Richtung der Sonne“"
+            correct: false
+            info: "Wörter wurden ersetzt und fehlen ohne […]. Außerdem fliegt nicht diese Biene."
+        explanation: "Eine Kürzung ist nur in Ordnung, wenn man das Gleiche versteht wie beim Original."
+      - type: vue-component
+        component: Zitierwerkstatt
+        id: zitat-anpassen
+        props:
+          text: { file: bienen }
+          credit: { file: bienen, as: credit }
+          aufgaben: { data: zitate-bienen }
+          modus: anpassen
+          texte: { data: zitat-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: "„Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen […]“ (Z. 4 f.)" }
+          rejected:
+            - { answer: "Rundtanz (Z. 6)" }

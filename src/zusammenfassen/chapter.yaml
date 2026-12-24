@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zusammenfassen
+summary: Du gibst einen Sachtext knapp und in eigenen Worten wieder.
+pages: [das-brauchst-du, basissatz, kernaussagen, eigene-worte]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zusammenfassen/basissatz/#thema-waehlen
+        - /zusammenfassen/basissatz/#basissatz-bauen
+    - exercises:
+        - /zusammenfassen/kernaussagen/#saetze-sortieren
+        - /zusammenfassen/kernaussagen/#fassung-vergleich

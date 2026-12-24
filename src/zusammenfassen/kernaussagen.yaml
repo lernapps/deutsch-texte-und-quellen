@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kernaussagen finden
+description: Beispiele, Einzelheiten und Meinungen weglassen.
+competencies: [sachtext-zusammenfassen]
+scope: |
+  Eine Kernaussage sagt, worum es im Absatz geht. In die Zusammenfassung gehören die Kernaussagen, nicht die
+  Beispiele, Einzelheiten und eigenen Wertungen. Prüffrage: Versteht man den Text noch, wenn dieser Satz fehlt?
+blocks:
+  - type: text
+    text: |
+      Der Text „Wie Bienen den Weg beschreiben“ (unten in der ersten Markieraufgabe) ist lang, deine Zusammenfassung soll
+      kurz sein. Danach kannst du sagen, was bleibt und was
+      wegfallen darf.
+  - type: section
+    id: regel
+    title: Die Weglassfrage
+    blocks:
+      - type: table
+        caption: Was bleibt, was fällt weg
+        header: [Art, Gehört hinein?]
+        rows:
+          - [Kernaussage, "ja: ohne sie versteht man den Text nicht"]
+          - [Beispiel, "meist nein: es zeigt nur eine Aussage"]
+          - [Einzelheit, "nein: Zahlen, Namen und genaue Beschreibungen, die der Kern nicht braucht"]
+          - [eigene Wertung, "nein: sie steht nicht im Text"]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: single-choice
+        id: weglassen
+        text: "Vier Stellen aus dem Bienentext. Welche kannst du streichen, und man versteht den Code trotzdem?"
+        options:
+          - text: "„Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“"
+            correct: false
+            info: "Das ist die Regel für die Richtung."
+          - text: "„Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“"
+            correct: true
+            info: "Das ist ein Beispiel für den Satz davor."
+          - text: "„Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“"
+            correct: false
+            info: "Das ist die Regel für die Entfernung."
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz. […] Bei weiteren Zielen tanzt sie den Schwänzeltanz.“"
+            correct: false
+            info: "Das sagt, wann welcher Tanz kommt, also gehört es hinein."
+        explanation: "Beispiele zeigen eine Regel nur. Die Regel bleibt."
+      - type: vue-component
+        id: saetze-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-kern }
+          anzahl: 6
+          texte:
+            karte: "Was ist das für ein Satz?"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
+            unbeantwortet: "Ordne jeden Satz zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "g": "kern", "e": "wertung", "f": "wertung", "c": "detail", "b": "kern", "d": "detail" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: vue-component
+        id: kern-markieren
+        component: MarkingExercise
+        props:
+          text: { file: bienen }
+          credit: { file: bienen, as: credit }
+          tasks:
+            - task: "Dritter Absatz: Was verrät der Tanz über das Ziel? Markiere die zwei Angaben einzeln."
+              category: Kernaussage
+              share: 0.5
+              passages:
+                - "Die Richtung des geraden Laufs steht für die Richtung zum Ziel"
+                - "Je weiter das Ziel ist, desto länger dauert das Wackeln"
+            - task: "Wann tanzt die Biene welchen Tanz? Markiere zwei Stellen einzeln, je eine für jeden Tanz."
+              category: Kernaussage
+              share: 0.5
+              passages:
+                - "Liegt das Futter nah, tanzt sie einen Rundtanz"
+                - "Bei weiteren Zielen tanzt sie den Schwänzeltanz"
+        examples:
+          accepted:
+            - seed: 1
+              answer:
+                [
+                  { quote: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel" },
+                  { quote: "Je weiter das Ziel ist, desto länger dauert das Wackeln" },
+                ]
+          rejected:
+            - seed: 1
+              answer: [{ quote: "Honigbienen sammeln Nektar und Pollen." }]
+      - type: single-choice
+        id: fassung-vergleich
+        text: "Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?"
+        options:
+          - text: "noch mehr Namen und Jahreszahlen"
+            correct: false
+            info: "B hat schon zu viele Einzelheiten."
+          - text: "die Kernaussage, was der Tanz bedeutet"
+            correct: true
+            info: "Ohne sie weiß man nicht, wozu die Bienen tanzen."
+          - text: "eine eigene Meinung zum Tanz"
+            correct: false
+            info: "Meinung gehört nicht hinein."
+          - text: "eine wörtliche Stelle aus dem Text"
+            correct: false
+            info: "Eine Zusammenfassung steht in eigenen Worten."
+        explanation: "Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes."

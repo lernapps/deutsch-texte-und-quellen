@@ -1,0 +1,58 @@
+# Erfundene Suchtreffer.
+- id: turnschuhe
+  auftrag: "Du suchst: Turnschuhe."
+  faecher:
+    - { id: anzeige, name: Anzeige }
+    - { id: treffer, name: kein Werbeplatz }
+  karten:
+    - {
+        id: a,
+        text: "Sneaker Flitz – jetzt 30 % günstiger · Anzeige",
+        fach: anzeige,
+        hinweis: "Ist es als bezahlt gekennzeichnet, auch klein am Ende?",
+      }
+    - {
+        id: b,
+        text: "Die besten Laufschuhe für dich (gesponsert)",
+        fach: anzeige,
+        hinweis: "Was bedeutet „gesponsert“?",
+        grenzfall: "„Gesponsert“ heißt: Dafür wurde bezahlt, auch wenn das Wort „Anzeige“ fehlt.",
+      }
+    - {
+        id: c,
+        text: "Turnschuhe richtig waschen – Anleitung vom Verbraucherrat",
+        fach: treffer,
+        hinweis: "Ist hier etwas als bezahlt gekennzeichnet?",
+      }
+    - {
+        id: d,
+        text: "Wikipedia: Sportschuh – Aufbau und Geschichte",
+        fach: treffer,
+        hinweis: "Wirbt jemand für ein Produkt?",
+      }
+    - {
+        id: e,
+        text: "Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)",
+        fach: treffer,
+        hinweis: "Ist das als bezahlt gekennzeichnet?",
+        grenzfall: "Ein Test ist kein Werbeplatz. Ob er unabhängig ist, prüfst du mit Wer und Wozu.",
+      }
+    - {
+        id: f,
+        text: "Schuhwelt am Markt: heute Sonderverkauf · Gesponsert",
+        fach: anzeige,
+        hinweis: "Lies bis zum Ende.",
+      }
+    - {
+        id: g,
+        text: "Fragenforum: Welche Schuhe tragt ihr beim Sport?",
+        fach: treffer,
+        hinweis: "Steht „Anzeige“ dabei?",
+      }
+    - {
+        id: h,
+        text: "Schuhwelt am Markt: Sonderverkauf – schuhwelt.example",
+        fach: treffer,
+        hinweis: "Ist es als bezahlt gekennzeichnet?",
+        grenzfall: "Es will verkaufen, ist aber nicht als bezahlt gekennzeichnet. Das prüfst du mit Wozu.",
+      }

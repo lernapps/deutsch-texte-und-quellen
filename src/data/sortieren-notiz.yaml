@@ -1,0 +1,52 @@
+# Einträge eines Exzerpts: wörtlich, sinngemäß oder eigener Gedanke (Zeilen aus src/texts/schlaf.md).
+- id: eintraege
+  auftrag: "Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde?"
+  faecher:
+    - { id: woertlich, name: wörtlich }
+    - { id: sinn, name: sinngemäß }
+    - { id: eigen, name: dein Gedanke }
+  karten:
+    - {
+        id: a,
+        text: "„Im Jugendalter geht sie am spätesten“ (Z. 7)",
+        fach: woertlich,
+        hinweis: "Stehen Anführungszeichen um den Wortlaut?",
+      }
+    - {
+        id: b,
+        text: "„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)",
+        fach: woertlich,
+        hinweis: "Stammt der Wortlaut genau aus dem Text?",
+      }
+    - {
+        id: c,
+        text: "Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10).",
+        fach: sinn,
+        hinweis: "Ist der Inhalt aus dem Text, aber anders formuliert?",
+      }
+    - {
+        id: d,
+        text: "Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.).",
+        fach: sinn,
+        hinweis: "Woher stammt der Inhalt?",
+      }
+    - {
+        id: e,
+        text: "Vielleicht könnte unsere Schule eine halbe Stunde später anfangen.",
+        fach: eigen,
+        hinweis: "Steht das so im Text, oder kommt es von dir?",
+        grenzfall: "Der Text erwähnt späteren Schulbeginn, aber „unsere Schule“ ist dein eigener Vorschlag.",
+      }
+    - {
+        id: f,
+        text: "Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt.",
+        fach: eigen,
+        hinweis: "Steht davon etwas im Text?",
+      }
+    - {
+        id: g,
+        text: "Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14).",
+        fach: sinn,
+        hinweis: "Sind das die Wörter aus dem Text?",
+        grenzfall: "Die Zahlen sind gleich, aber der Satz ist neu formuliert: also sinngemäß, ohne Anführungszeichen.",
+      }

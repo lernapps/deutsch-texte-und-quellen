@@ -1,0 +1,72 @@
+- id: tanzen
+  zitat: "Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe."
+  aussage: "Die Sammlerin teilt den Fundort durch Bewegung mit."
+  kern: "Sie tanzt vor den anderen"
+  aehnlich: "richtung,oben,rundtanz"
+  art: auslassen
+  woran: "auf der senkrechten Wabe"
+  alt: "anderen"
+  neu: "Bienen"
+  stumm: "senkrechten"
+- id: rundtanz
+  zitat: "Liegt das Futter nah, tanzt sie einen Rundtanz."
+  aussage: "Für nahe Ziele nutzt die Biene eine eigene Tanzform."
+  kern: "Liegt das Futter nah, tanzt sie einen Rundtanz"
+  art: ergaenzen
+  woran: "sie"
+  einsatz: "die Sammlerin"
+  alt: "nah"
+  neu: "fern"
+  stumm: "einen"
+- id: richtung
+  zitat: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne."
+  aussage: "Aus dem Tanz erfährt man die Richtung zum Ziel im Verhältnis zur Sonne."
+  aehnlich: "oben"
+  kern: "Richtung zum Ziel, bezogen auf die Sonne"
+  alt: "Sonne"
+  neu: "Erde"
+  stumm: "geraden"
+- id: dauer
+  zitat: "Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie."
+  aussage: "Die Bienen erfahren auch, wie weit sie fliegen müssen."
+  kern: "Je weiter das Ziel ist, desto länger dauert das Wackeln"
+  art: ergaenzen
+  woran: "sie"
+  einsatz: "die Biene"
+  alt: "länger"
+  neu: "kürzer"
+  stumm: "öfter"
+- id: preis
+  zitat: "Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis."
+  aussage: "Die Forschung zum Tanz wurde hoch ausgezeichnet."
+  kern: "erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis"
+  art: auslassen
+  woran: "gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen"
+  alt: "Arbeit"
+  neu: "Forschung"
+  stumm: "gemeinsam"
+- id: obst
+  zitat: "Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume."
+  aussage: "Die Tiere bringen beim Sammeln Blütenstaub auf Obstbäume."
+  kern: "bestäuben so viele Obstbäume"
+  art: auslassen
+  woran: "von Blüte zu Blüte"
+  alt: "viele"
+  neu: "alle"
+  stumm: "so"
+- id: beobachtung
+  zitat: "Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“."
+  aussage: "Frisch hielt die Entdeckung für sehr bedeutend."
+  kern: "folgenreichste Beobachtung"
+  art: innen
+  alt: "folgenreichste"
+  neu: "schönste"
+  stumm: "wohl"
+- id: oben
+  zitat: "Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne."
+  aussage: "Wie die Biene auf der Wabe läuft, sagt den anderen, ob sie zum Licht hin fliegen sollen."
+  aehnlich: "richtung"
+  kern: "Fliegt in Richtung der Sonne"
+  alt: "oben"
+  neu: "unten"
+  stumm: "senkrecht"

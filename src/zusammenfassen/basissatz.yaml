@@ -1,0 +1,136 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Basissatz
+description: Der erste Satz sagt, worum es im ganzen Text geht.
+competencies: [sachtext-zusammenfassen]
+scope: |
+  Eine Zusammenfassung beginnt mit einem Basissatz: Textsorte, Titel, Verfasser, Jahr und Thema. Das Thema beschreibt
+  den ganzen Text, nicht eine Einzelheit oder ein Beispiel.
+blocks:
+  - type: text
+    text: |
+      Jemand hat keine Zeit, deinen Text zu lesen, und fragt: „Worum geht es?“ Danach kannst du das in einem Satz
+      beantworten, mit allem, was man zum Finden braucht.
+  - type: section
+    id: regel
+    title: Fünf Angaben
+    blocks:
+      - type: table
+        caption: Die fünf Angaben am Beispiel
+        header: [Angabe, Beispiel]
+        rows:
+          - [Textsorte, Sachtext]
+          - [Titel, Schatten für die Stadt]
+          - [Verfasser, Jana Berg]
+          - [Jahr, "2023"]
+          - [Thema, wie Bäume Städte kühlen]
+      - type: definition
+        term: Basissatz
+        explanation: |
+          Der erste Satz einer Zusammenfassung. Er nennt **Textsorte, Titel, Verfasser, Jahr** und das **Thema**.
+      - type: example
+        title: So sieht er aus
+        blocks:
+          - type: text
+            text: |
+              In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume
+              Städte kühlen.
+      - type: note
+        title: So nicht
+        blocks:
+          - type: text
+            text: |
+              … geht es um eine Kastanie vor dem Rathaus. Das ist ein Beispiel aus dem Text, nicht sein Thema. „um Bäume“ ist dagegen zu weit.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: matching
+        id: angaben-finden
+        text: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
+        pairs:
+          - { left: "Bericht", right: "Textsorte" }
+          - { left: "‚Ein Jahr mit Bienen‘", right: "Titel" }
+          - { left: "Noah Lang", right: "Verfasser" }
+          - { left: "2020", right: "Jahr" }
+          - { left: "die Arbeit einer Imkerin", right: "Thema" }
+        distractors: ["Meinung"]
+        explanation: Zum Basissatz gehören fünf Angaben, auch der Titel.
+      - type: single-choice
+        id: thema-waehlen
+        text: "„Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?"
+        options:
+          - text: "um Lärmmessungen an einer Hauptstraße"
+            correct: false
+            info: "Das ist eine Einzelheit."
+          - text: "um die Gründe für Tempo 30 in Städten"
+            correct: true
+            info: "Das beschreibt den ganzen Text."
+          - text: "um den Verkehr in Städten"
+            correct: false
+            info: "Zu weit: Das passt auf hundert Texte."
+          - text: "um die Frage, ob Tempo 30 gerecht ist"
+            correct: false
+            info: "Der Text erklärt, er streitet nicht darüber."
+        explanation: "Das Thema ist so genau wie möglich und umfasst doch den ganzen Text."
+      - type: vue-component
+        id: basissatz-pruefen
+        component: Basissatz
+        props:
+          werke: { data: werkkarten }
+          modus: pruefen
+          texte: &bs
+            auftragBauen: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte.
+            auftragPruefen: Was stimmt an diesem Basissatz nicht?
+            werkkarte: Textkarte (erfunden)
+            textsorte: Textsorte
+            titel: Titel
+            autor: Verfasser
+            jahr: Jahr
+            thema: Thema
+            kurz: Darum geht es im Text
+            satz: Der Satz
+            waehlen: "– wählen –"
+            satzIn: In
+            von: von
+            ausDemJahr: aus dem Jahr
+            gehtEs: geht es
+            satzPruefen: Dein Befund
+            befundTextsorte: Die Textsorte fehlt.
+            befundTitel: Der Titel fehlt.
+            befundAutor: Der Verfasser fehlt.
+            befundJahr: Das Jahr fehlt.
+            befundHandlung: Statt des Themas steht nur eine Einzelheit da.
+            befundNichts: Alle fünf Angaben stimmen.
+            unbeantwortet: Fülle alle Lücken oder wähle einen Befund.
+            falschAngabe: "Noch nicht richtig bei „{teil}“: Vergleiche diese Lücke mit der Textkarte."
+            falschDetail: "Noch nicht richtig beim Thema: Das ist eine Einzelheit. Was beschreibt den ganzen Text?"
+            falschThema: "Noch nicht richtig beim Thema: Ist es genau genug? Ein zu weites Thema passt auf viele Texte."
+            falschBefund: "Noch nicht richtig. Prüfe Textsorte, Titel, Verfasser, Jahr. Steht am Ende ein Thema oder nur eine Einzelheit?"
+            falschDa: "Noch nicht richtig: „{teil}“ steht im Satz. Such die Angabe noch einmal."
+        examples:
+          accepted:
+            - { seed: 1, answer: "handlung" }
+          rejected:
+            - { seed: 1, answer: "nichts" }
+      - type: vue-component
+        id: basissatz-bauen
+        component: Basissatz
+        props:
+          werke: { data: werkkarten }
+          modus: bauen
+          texte: *bs
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "textsorte": "dem Bericht",
+                    "titel": "Ein Jahr mit Bienen",
+                    "autor": "Noah Lang",
+                    "jahr": "2020",
+                    "thema": "um die Arbeit einer Imkerin im Jahr",
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: {} }

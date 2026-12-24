@@ -1,0 +1,52 @@
+# Sätze zum Bienentext: Kernaussage, Beispiel/Einzelheit oder eigene Wertung.
+- id: bienen
+  auftrag: "Sortiere die Sätze zum Bienentext."
+  faecher:
+    - { id: kern, name: Kernaussage }
+    - { id: detail, name: Beispiel oder Einzelheit }
+    - { id: wertung, name: eigene Wertung }
+  karten:
+    - {
+        id: a,
+        text: "Bienen teilen durch Tanzen mit, wo Futter liegt.",
+        fach: kern,
+        hinweis: "Versteht man den Text ohne diesen Satz?",
+      }
+    - {
+        id: b,
+        text: "Die Art des Tanzes zeigt, ob das Futter nah oder weit ist.",
+        fach: kern,
+        hinweis: "Gehört das zum Grundgedanken?",
+      }
+    - {
+        id: c,
+        text: "Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen.",
+        fach: detail,
+        hinweis: "Braucht man die Namen für den Kern?",
+      }
+    - {
+        id: d,
+        text: "Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib.",
+        fach: detail,
+        hinweis: "Ist das der Kern oder eine genaue Beschreibung?",
+        grenzfall: "Das klingt wichtig, beschreibt aber nur, wie der Tanz aussieht. Der Kern ist, was er bedeutet.",
+      }
+    - {
+        id: e,
+        text: "Es ist beeindruckend, wie klug Bienen sind.",
+        fach: wertung,
+        hinweis: "Steht das im Text, oder urteilst du?",
+      }
+    - {
+        id: f,
+        text: "Zum Glück sorgen Bienen dafür, dass wir Obst haben.",
+        fach: wertung,
+        hinweis: "Achte auf „zum Glück“.",
+        grenzfall: "Bestäubung steht im Text, aber „zum Glück“ ist eine Wertung.",
+      }
+    - {
+        id: g,
+        text: "Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben.",
+        fach: kern,
+        hinweis: "Ist das ein eigener Absatz mit eigenem Gedanken?",
+      }

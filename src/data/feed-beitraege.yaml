@@ -1,0 +1,10 @@
+# Erfundene Beiträge.
+- { id: t1, thema: tiere, titel: "Ein Lama trägt eine Sonnenbrille und spielt Gitarre." }
+- { id: t2, thema: tiere, titel: "Junge Biber bauen ihren ersten Damm." }
+- { id: t3, thema: tiere, titel: "So erkennst du eine Honigbiene." }
+- { id: s1, thema: sport, titel: "Trickschuss vom Dach in den Korb." }
+- { id: s2, thema: sport, titel: "Die besten Dehnübungen vor dem Lauf." }
+- { id: k1, thema: kochen, titel: "Pfannkuchen in drei Zutaten." }
+- { id: k2, thema: kochen, titel: "Nudelsoße aus dem Vorrat." }
+- { id: m1, thema: musik, titel: "Gitarre lernen: die ersten drei Griffe." }
+- { id: m2, thema: musik, titel: "Schulband probt im Keller." }

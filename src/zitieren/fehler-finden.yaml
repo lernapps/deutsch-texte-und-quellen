@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fehler im Zitat finden
+description: Fremde und eigene Zitate am Original prüfen und einen Absatz mit Zitaten schreiben.
+competencies: [zitieren]
+scope: |
+  Ein Zitat prüft man Wort für Wort am Original: Stimmen Wortlaut, Anführungszeichen, Zeilenangabe und sind
+  Auslassungen und Ergänzungen gekennzeichnet? In einem eigenen Absatz führt man jedes Zitat mit eigenen Worten ein
+  und erklärt, was es belegt.
+blocks:
+  - type: text
+    text: |
+      Danach kannst du Fehler in Zitaten finden, auch in deinen eigenen. Deine Mitschülerin gibt dir ihr
+      Bienenreferat zum Gegenlesen. Ein Zitat klingt gut. Stimmt es auch?
+  - type: section
+    id: regel
+    title: So prüfst du
+    blocks:
+      - type: table
+        caption: Vier Fragen an jedes Zitat
+        header: [Frage, Typischer Fehler]
+        rows:
+          - [Stimmt jedes Wort?, "ein Wort ist ausgetauscht"]
+          - [Fehlt etwas?, "ein Wort fehlt ohne […]"]
+          - [Sind die Anführungszeichen da?, "es sieht aus wie eigener Text"]
+          - [Stimmt die Zeile?, "die Stelle ist nicht zu finden"]
+  - type: section
+    id: beispiel
+    title: Ein Absatz mit Zitaten
+    blocks:
+      - type: example
+        title: So ist es richtig
+        blocks:
+          - type: text
+            text: |
+              Bienen sind auch für den Obstbau wichtig. Der Text erklärt das so: „Beim Sammeln tragen sie Pollen von
+              Blüte zu Blüte“ (Z. 24 f.). Fehlt das, leidet die Ernte, denn „[o]hne Bestäubung wachsen an den Bäumen
+              weniger Früchte“ (Z. 26 f.).
+          - type: text
+            text: |
+              Jedes Zitat wird eingeführt und erklärt. Das [o] zeigt: Im Original steht ein großes „O“, hier geht der
+              eigene Satz weiter.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: matching
+        id: fehler-zuordnen
+        text: "Welcher Fehler steckt drin? Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“"
+        pairs:
+          - { left: "„Ohne Bestäubung wachsen an den Bäumen weniger Äpfel“", right: "ein Wort ist ausgetauscht" }
+          - { left: "„Ohne Bestäubung wachsen an Bäumen weniger Früchte“", right: "ein Wort fehlt ohne Kennzeichnung" }
+          - {
+              left: "Ohne Bestäubung wachsen an den Bäumen weniger Früchte (Z. 26 f.).",
+              right: "die Anführungszeichen fehlen",
+            }
+        distractors: ["alles ist richtig"]
+        explanation: Vergleiche Wort für Wort.
+      - type: single-choice
+        id: eigene-worte
+        text: "Mia schreibt: Die Biene „zeigt mit ihrem Tanz, wo Futter ist“ (Z. 4 f.). Im Text steht dieser Satz nicht. Wie verbessert sie das?"
+        options:
+          - text: "Ohne Anführungszeichen und mit „vgl.“ vor der Zeile"
+            correct: true
+            info: "Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an."
+          - text: "Mit Anführungszeichen, aber ohne Zeilenangabe"
+            correct: false
+            info: "Der Wortlaut stimmt trotzdem nicht."
+          - text: "Mit halben Anführungszeichen um dieselben Wörter"
+            correct: false
+            info: "Halbe Zeichen stehen für ein Zitat im Zitat."
+          - text: "Mit […] am Anfang und am Ende des Satzes"
+            correct: false
+            info: "[…] kennzeichnet Auslassungen aus einem echten Zitat."
+        explanation: "Anführungszeichen versprechen den Wortlaut."
+      - type: vue-component
+        component: Zitierwerkstatt
+        id: zitat-pruefen
+        props:
+          text: { file: bienen }
+          credit: { file: bienen, as: credit }
+          aufgaben: { data: zitate-bienen }
+          modus: pruefen
+          texte: { data: zitat-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: wortlaut }
+          rejected:
+            - { answer: unbekannt }
+      - type: multiple-choice
+        id: mias-absatz
+        text: "Mia schreibt einen Absatz mit vier Zitaten. Welche sind fehlerhaft?"
+        material:
+          - type: table
+            caption: "Der Text in Zeilen 6 bis 16"
+            header: [Zeile, Text]
+            rows:
+              - ["6", "Liegt das Futter nah, tanzt sie einen"]
+              - ["7", "Rundtanz. Er zeigt: Es gibt in der Nähe"]
+              - ["8", "etwas zu holen. Bei weiteren Zielen tanzt"]
+              - ["9", "sie den Schwänzeltanz. Dabei läuft sie ein"]
+              - ["10", "gerades Stück und wackelt mit dem Hinterleib."]
+              - ["11", "Die Richtung des geraden Laufs steht für die"]
+              - ["12", "Richtung zum Ziel, bezogen auf die Sonne."]
+              - ["13", "Läuft die Biene auf der Wabe senkrecht nach"]
+              - ["14", "oben, heißt das: Fliegt in Richtung der Sonne."]
+              - ["15", "Je weiter das Ziel ist, desto länger dauert"]
+              - ["16", "das Wackeln und desto öfter wackelt sie."]
+        options:
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz“ (Z. 6 f.)"
+            correct: false
+            info: "Richtig."
+          - text: "„Bei weiten Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.)"
+            correct: true
+            info: "Im Text steht „weiteren“."
+          - text: "„Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 11 f.)"
+            correct: true
+            info: "Die Zeilenangabe ist falsch."
+          - text: "Sie „wackelt [dabei] mit dem Hinterleib“ (Z. 10)."
+            correct: false
+            info: "Richtig: Die Ergänzung ist gekennzeichnet."
+        explanation: "Prüfe Wortlaut, Zeichen und Zeile."
+      - type: open-task
+        id: absatz-schreiben
+        task: |
+          Schreib drei bis fünf Sätze für das Bienenreferat: Wie teilt eine Sammlerin den anderen mit, wo Futter ist?
+          Nutze zwei wörtliche Zitate aus dem Text, eines davon angepasst.
+        material:
+          - type: table
+            caption: "Ausschnitt aus „Wie Bienen den Weg beschreiben“ (Text für diese App, 2026)"
+            header: [Zeile, Text]
+            rows:
+              - ["6", "Liegt das Futter nah, tanzt sie einen"]
+              - ["7", "Rundtanz. Er zeigt: Es gibt in der Nähe"]
+              - ["8", "etwas zu holen. Bei weiteren Zielen tanzt"]
+              - ["9", "sie den Schwänzeltanz. Dabei läuft sie ein"]
+              - ["10", "gerades Stück und wackelt mit dem Hinterleib."]
+              - ["11", "Die Richtung des geraden Laufs steht für die"]
+              - ["12", "Richtung zum Ziel, bezogen auf die Sonne."]
+              - ["13", "Läuft die Biene auf der Wabe senkrecht nach"]
+              - ["14", "oben, heißt das: Fliegt in Richtung der Sonne."]
+              - ["15", "Je weiter das Ziel ist, desto länger dauert"]
+              - ["16", "das Wackeln und desto öfter wackelt sie."]
+        points:
+          - text: Jedes Zitat steht im Wortlaut und in Anführungszeichen.
+            source: /zitieren/belegen/#regel
+          - text: Änderungen sind mit […] oder eckigen Klammern gekennzeichnet, der Sinn bleibt gleich.
+            source: /zitieren/anpassen/#regel
+          - text: Hinter jedem Zitat steht die Zeilenangabe.
+            source: /zitieren/belegen/#regel
+          - { text: Jedes Zitat ist mit eigenen Worten eingeführt oder erklärt., kind: form }
+        solution: |
+          Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen
+          Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum
+          Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.). So wissen die
+          anderen, wohin und wie weit sie fliegen müssen.

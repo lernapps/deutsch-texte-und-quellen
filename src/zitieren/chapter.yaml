@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zitieren
+summary: Du übernimmst Stellen wörtlich und zeigst, wo sie stehen.
+pages: [das-brauchst-du, belegen, anpassen, fehler-finden]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zitieren/belegen/#zitat-schreiben
+        - /zitieren/belegen/#form-waehlen
+    - exercises:
+        - /zitieren/anpassen/#zitat-anpassen
+        - /zitieren/anpassen/#sinn-waehlen
