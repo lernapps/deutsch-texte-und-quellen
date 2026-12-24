@@ -2,3 +2,14 @@
 title: Falschmeldungen erkennen
 summary: Du prüfst, ob eine Meldung stimmt, bevor du sie glaubst oder weiterleitest.
 pages: [das-brauchst-du, warnzeichen, querlesen-und-bild, falsch-meinung-unbestaetigt]
+selfAssessment:
+  pages:
+    - exercises:
+        - /falschmeldungen/warnzeichen/#meldung-pruefen
+        - /falschmeldungen/warnzeichen/#zeichen-frage
+    - exercises:
+        - /falschmeldungen/querlesen-und-bild/#was-bestaetigt
+        - /falschmeldungen/querlesen-und-bild/#bild-pruefen
+    - exercises:
+        - /falschmeldungen/falsch-meinung-unbestaetigt/#urteile-sortieren
+        - /falschmeldungen/falsch-meinung-unbestaetigt/#urteil-zuordnen

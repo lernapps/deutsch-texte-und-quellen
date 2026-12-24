@@ -2,3 +2,12 @@
 title: Quellen angeben
 summary: Du sagst vollständig und einheitlich, woher eine Information stammt.
 pages: [das-brauchst-du, angabe-bauen, finden-und-ordnen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /quellen/angabe-bauen/#angabe-bauen
+        - /quellen/angabe-bauen/#teile-zuordnen
+    - exercises:
+        - /quellen/finden-und-ordnen/#was-fehlt
+        - /quellen/finden-und-ordnen/#zwei-formen
+        - /quellen/finden-und-ordnen/#liste-ordnen

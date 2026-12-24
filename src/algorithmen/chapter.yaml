@@ -2,3 +2,14 @@
 title: Algorithmen und soziale Medien
 summary: Du erklärst, warum dir gerade diese Beiträge und Treffer angezeigt werden.
 pages: [das-brauchst-du, feed, profil-und-werbung, folgen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /algorithmen/feed/#feed-steuern
+        - /algorithmen/feed/#punkte-rechnen
+    - exercises:
+        - /algorithmen/profil-und-werbung/#treffer-sortieren
+        - /algorithmen/profil-und-werbung/#signale-waehlen
+    - exercises:
+        - /algorithmen/folgen/#vor-nachteil
+        - /algorithmen/folgen/#gegensteuern

@@ -2,3 +2,14 @@
 title: Zusammenfassen
 summary: Du gibst einen Sachtext knapp und in eigenen Worten wieder.
 pages: [das-brauchst-du, basissatz, kernaussagen, eigene-worte]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zusammenfassen/basissatz/#basissatz-pruefen
+        - /zusammenfassen/basissatz/#basissatz-bauen
+    - exercises:
+        - /zusammenfassen/kernaussagen/#saetze-sortieren
+        - /zusammenfassen/kernaussagen/#weglassen
+    - exercises:
+        - /zusammenfassen/eigene-worte/#umformulieren
+        - /zusammenfassen/eigene-worte/#saetze-ordnen

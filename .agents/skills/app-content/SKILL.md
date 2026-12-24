@@ -47,7 +47,7 @@ Keine Bilder; die Komponenten zeigen Texte, Karten und Balken. Kein Häkchen als
 
 ## Adding a chapter or round
 
-Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `chapters` von `src/app.yaml` eintragen; Kompetenz der Karte nennen; Muster oben nutzen; `npx --no -- lernapps check`.
+Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `chapters` von `src/app.yaml` eintragen; Kompetenz der Karte nennen; Muster oben nutzen; `npx --no -- lernapps check`. 1 bis 3 der Übungen in `selfAssessment` des Kapitels aufnehmen (Skill `lernapps-explainer-self-assessment`).
 
 ## Rules learned from mistakes
 
