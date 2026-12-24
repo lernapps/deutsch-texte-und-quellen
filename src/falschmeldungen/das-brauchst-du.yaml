@@ -8,8 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      **Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und du kannst eine **Nachricht**, die berichtet,
-      von einem **Kommentar** unterscheiden, der bewertet.
+      **Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und bei **Nachricht und Kommentar** weißt du:
+      Die Nachricht berichtet, der Kommentar bewertet.
   - type: self-test
     question: "„Ich finde, der Nachtbus ist eine tolle Idee.“ Was ist das?"
     options:

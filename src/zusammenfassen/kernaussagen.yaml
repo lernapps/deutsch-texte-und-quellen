@@ -26,6 +26,11 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: true-false
+        id: weglassfrage
+        text: Wenn man den Text auch ohne einen Satz noch versteht, gehört dieser Satz eher nicht in die Zusammenfassung.
+        answer: true
+        explanation: Genau das prüft die Weglassfrage.
       - type: vue-component
         id: kern-markieren
         component: MarkingExercise

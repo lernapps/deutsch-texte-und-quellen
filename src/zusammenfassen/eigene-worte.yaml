@@ -31,6 +31,11 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: true-false
+        id: praesens
+        text: Eine Zusammenfassung steht im Präteritum, weil der Text schon geschrieben ist.
+        answer: false
+        explanation: "Zusammenfassungen stehen im Präsens: „Der Text erklärt …“."
       - type: single-choice
         id: umformulieren
         text: |

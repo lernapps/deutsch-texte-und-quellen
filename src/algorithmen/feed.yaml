@@ -30,6 +30,15 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: ordering
+        id: ablauf-ordnen
+        text: So entsteht der nächste Feed. Ordne die Schritte.
+        items:
+          - "Du reagierst auf Beiträge."
+          - "Jede Reaktion gibt oder nimmt Punkte."
+          - "Aus den Punkten je Thema entsteht ein Gewicht."
+          - "Die nächsten Beiträge werden nach dem Gewicht ausgewählt."
+        explanation: Aus Reaktionen werden Punkte, aus Punkten wird die Auswahl.
       - type: vue-component
         id: feed-steuern
         component: FeedSimulator

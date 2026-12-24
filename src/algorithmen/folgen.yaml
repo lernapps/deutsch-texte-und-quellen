@@ -33,6 +33,15 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: matching
+        id: vor-nachteil
+        text: Ordne jedem Beispiel zu, was es ist.
+        pairs:
+          - { left: "Ich finde schneller Videos zu meinem Hobby", right: "ein Vorteil" }
+          - { left: "Ich sehe fast nur noch eine Meinung", right: "ein Nachteil" }
+          - { left: "Ich suche selbst eine zweite Quelle", right: "etwas, das ich tun kann" }
+        distractors: ["ein Beweis für die Filterblase"]
+        explanation: Vorteil, Nachteil und eigenes Handeln gehören zum Abwägen dazu.
       - type: true-false
         id: blase-bewiesen
         text: Es ist eindeutig bewiesen, dass alle Menschen online in einer Filterblase sitzen.

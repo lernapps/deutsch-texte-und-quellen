@@ -31,6 +31,20 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: true-false
+        id: vermutung-sicher
+        text: Ein Nutzerprofil weiß sicher, was du magst.
+        answer: false
+        explanation: Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.
+      - type: matching
+        id: signal-schluss
+        text: Was könnte ein Dienst aus diesem Signal vermuten?
+        pairs:
+          - { left: "Du suchst oft nach Wanderwegen", right: "Du interessierst dich für Ausflüge in die Natur" }
+          - { left: "Du bleibst lange bei Kochvideos", right: "Kochen fesselt dich gerade" }
+          - { left: "Du öffnest die App nachts um zwei", right: "Du bist zu dieser Zeit wach" }
+        distractors: ["Du kannst sicher nicht kochen"]
+        explanation: Es sind Vermutungen, sie können falsch sein.
       - type: vue-component
         id: treffer-sortieren
         component: Sortieren

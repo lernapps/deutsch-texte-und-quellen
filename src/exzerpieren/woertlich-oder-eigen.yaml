@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Wörtlich, sinngemäß oder dein Gedanke
 description: Im Exzerpt sieht man, was aus dem Text stammt und was von dir ist.
-competencies: [exzerpieren]
+competencies: [exzerpt]
 scope: |
   Im Exzerpt stehen oben die eigene Frage und die Quelle. Wörtliches steht in Anführungszeichen, Sinngemäßes in
   eigenen Worten ohne Anführungszeichen, beides mit Zeile. Eigene Gedanken werden sichtbar getrennt, etwa mit

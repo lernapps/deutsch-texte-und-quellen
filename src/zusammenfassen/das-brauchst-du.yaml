@@ -9,7 +9,7 @@ blocks:
   - type: text
     text: |
       Eine **Inhaltsangabe** kennst du schon: im Präsens, ohne wörtliche Rede und ohne Meinung. Und ein **Sachtext**
-      hat einen Aufbau, etwa Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
+      hat einen **Aufbau von Sachtexten**: Überschrift, Absätze, oft Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
   - type: self-test
     question: "Welcher Satz passt in eine sachliche Wiedergabe?"
     options:

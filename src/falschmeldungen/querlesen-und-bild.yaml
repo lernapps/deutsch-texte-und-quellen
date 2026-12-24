@@ -32,6 +32,15 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: ordering
+        id: bild-schritte
+        text: Du siehst ein Foto mit „Heute in Flussdorf!“. In welcher Reihenfolge gehst du vor?
+        items:
+          - "stutzen und nicht sofort weiterleiten"
+          - "suchen, wann und wo das Foto zuerst auftauchte"
+          - "bei einer zweiten, unabhängigen Stelle nachsehen"
+          - "erst dann urteilen und entscheiden, ob ich es teile"
+        explanation: Erst innehalten, dann prüfen, dann handeln.
       - type: vue-component
         id: was-bestaetigt
         component: Sortieren

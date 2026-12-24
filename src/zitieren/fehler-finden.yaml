@@ -43,6 +43,18 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: matching
+        id: fehler-zuordnen
+        text: "Welcher Fehler steckt drin? Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“"
+        pairs:
+          - { left: "„Ohne Bestäubung wachsen an den Bäumen weniger Äpfel“", right: "ein Wort ist ausgetauscht" }
+          - { left: "„Ohne Bestäubung wachsen an Bäumen weniger Früchte“", right: "ein Wort fehlt ohne Kennzeichnung" }
+          - {
+              left: "Ohne Bestäubung wachsen an den Bäumen weniger Früchte (Z. 26 f.).",
+              right: "die Anführungszeichen fehlen",
+            }
+        distractors: ["alles ist richtig"]
+        explanation: Vergleiche Wort für Wort.
       - type: vue-component
         component: Zitierwerkstatt
         id: zitat-pruefen

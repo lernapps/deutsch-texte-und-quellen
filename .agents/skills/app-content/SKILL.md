@@ -11,7 +11,7 @@ Deutsch, Lernlandkarte Deutsch (lernapps.net/apps/map/deutsch/), Richtstufe 9/10
 
 ## Competencies
 
-- K1 `exzerpieren`: exzerpt — „Ich kann aus einem Text die für meine Frage wichtigen Stellen herausschreiben (exzerpieren).“
+- K1 `exzerpieren` (Ordner), Baustein `exzerpt` — „Ich kann aus einem Text die für meine Frage wichtigen Stellen herausschreiben (exzerpieren).“
 - K2 `zusammenfassen`: sachtext-zusammenfassen — „Ich kann den Inhalt eines längeren Sachtextes knapp und mit eigenen Worten zusammenfassen.“
 - K3 `zitieren`: zitieren — „Ich kann Textstellen wörtlich zitieren und mit Anführungszeichen und Zeilenangabe richtig in meinen Text einbauen.“
 - K4 `quellen`: quellen-angeben — „Ich kann angeben, aus welchen Büchern und Internetseiten meine Informationen stammen.“

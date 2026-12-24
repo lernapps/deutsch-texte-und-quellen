@@ -50,6 +50,11 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: true-false
+        id: sinn-aendern
+        text: Ein Zitat darf man so kürzen, dass es etwas anderes sagt, wenn man […] setzt.
+        answer: false
+        explanation: Auch mit Kennzeichnung muss der Sinn gleich bleiben.
       - type: matching
         id: zeichen-zuordnen
         text: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.

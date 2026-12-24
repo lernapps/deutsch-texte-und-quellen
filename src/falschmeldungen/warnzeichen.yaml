@@ -35,6 +35,21 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: true-false
+        id: ruhig-wahr
+        text: Eine Meldung in ruhigem Ton und ohne Ausrufezeichen ist sicher wahr.
+        answer: false
+        explanation: Auch ruhige Meldungen können falsch sein. Entscheidend sind Absender, Datum, Zweck und Belege.
+      - type: matching
+        id: zeichen-frage
+        text: Welche Frage passt zu dem Warnzeichen?
+        pairs:
+          - { left: "Kein Name des Absenders", right: "Wer?" }
+          - { left: "Kein Datum", right: "Wann?" }
+          - { left: "Kaufknopf neben der Meldung", right: "Wozu?" }
+          - { left: "„Forscher sagen“ ohne Angabe", right: "Belege?" }
+        distractors: ["Wie laut?"]
+        explanation: Jedes Warnzeichen führt zu einer der vier Fragen.
       - type: single-choice
         id: ton-beweis
         text: |

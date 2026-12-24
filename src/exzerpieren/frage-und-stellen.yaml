@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Erst die Frage, dann die Stellen
 description: Nur herausschreiben, was deine Frage beantwortet.
-competencies: [exzerpieren]
+competencies: [exzerpt]
 scope: |
   Ein Exzerpt beginnt mit einer eigenen Frage an den Text. Herausgeschrieben werden nur die Stellen, die zur Antwort
   beitragen. Derselbe Text liefert bei einer anderen Frage andere Stellen. Interessant allein reicht nicht.
@@ -28,6 +28,15 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: ordering
+        id: schritte-exzerpt
+        text: Du beginnst ein Exzerpt. Ordne die Schritte.
+        items:
+          - "eine Frage an den Text formulieren"
+          - "den Text lesen und passende Stellen markieren"
+          - "die Stellen mit Quelle und Zeile herausschreiben"
+          - "prüfen, ob jede Stelle die Frage beantwortet"
+        explanation: Die Frage kommt zuerst, sonst weißt du nicht, was passt.
       - type: vue-component
         id: passt-zur-frage
         component: Sortieren

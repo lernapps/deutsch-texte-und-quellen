@@ -14,6 +14,14 @@ blocks:
     id: regel
     title: Fünf Angaben
     blocks:
+      - type: table
+        caption: Die fünf Angaben am Beispiel
+        header: [Angabe, Beispiel]
+        rows:
+          - [Textsorte, Sachtext]
+          - [Titel, Schatten für die Stadt]
+          - [Verfasser und Jahr, "Jana Berg, 2023"]
+          - [Thema, wie Bäume Städte kühlen]
       - type: definition
         term: Basissatz
         explanation: |
@@ -35,6 +43,16 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: matching
+        id: angaben-finden
+        text: Welche Angabe ist was? „In dem Bericht „Ein Jahr mit Bienen“ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
+        pairs:
+          - { left: "Bericht", right: "Textsorte" }
+          - { left: "Noah Lang", right: "Verfasser" }
+          - { left: "2020", right: "Jahr" }
+          - { left: "die Arbeit einer Imkerin", right: "Thema" }
+        distractors: ["Meinung"]
+        explanation: Zum Basissatz gehören fünf Angaben, auch der Titel.
       - type: vue-component
         id: basissatz-pruefen
         component: Basissatz

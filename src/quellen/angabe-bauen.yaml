@@ -48,6 +48,11 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: true-false
+        id: adresse-reicht
+        text: Bei einer Internetseite reicht die Adresse als Quellenangabe.
+        answer: false
+        explanation: Es gehören auch Urheber, Titel und Abrufdatum dazu.
       - type: matching
         id: teile-zuordnen
         text: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.

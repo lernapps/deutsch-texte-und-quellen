@@ -25,6 +25,15 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: matching
+        id: urteil-zuordnen
+        text: Ordne jeder Lage das Urteil zu.
+        pairs:
+          - { left: "Die Schulseite sagt das Gegenteil", right: "falsch" }
+          - { left: "„Das neue Logo ist hässlich“", right: "Meinung" }
+          - { left: "Nur ein Gerücht, noch kein Beleg", right: "unbestätigt" }
+        distractors: ["bewiesen wahr"]
+        explanation: Das Urteil hängt davon ab, was die Belege zeigen.
       - type: vue-component
         id: urteile-sortieren
         component: Sortieren
