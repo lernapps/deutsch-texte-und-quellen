@@ -70,9 +70,11 @@ eigene Satz weiter.
 
 - Aufgabe `fehler-zuordnen` (unten)
 
+- Aufgabe `eigene-worte` (unten)
+
 - Aufgabe `zitat-pruefen` (unten)
 
-- Aufgabe `eigene-worte` (unten)
+- Aufgabe `mias-absatz` (unten)
 
 - Aufgabe `absatz-schreiben` (unten)
 
@@ -83,6 +85,19 @@ eigene Satz weiter.
 - Lösung: „Ohne Bestäubung wachsen an den Bäumen weniger Äpfel“ – ein Wort ist ausgetauscht; „Ohne Bestäubung wachsen an Bäumen weniger Früchte“ – ein Wort fehlt ohne Kennzeichnung; Ohne Bestäubung wachsen an den Bäumen weniger Früchte (Z. 26 f.). – die Anführungszeichen fehlen
 - Erklärung: Vergleiche Wort für Wort.
 - Link: [../?via=tutor#fehler-zuordnen](../?via=tutor#fehler-zuordnen)
+
+### Aufgabe eigene-worte
+
+- Aufgabe: Mia schreibt: Die Biene „zeigt mit ihrem Tanz, wo Futter ist“ (Z. 4 f.). Im Text steht dieser Satz nicht. Wie verbessert sie das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ohne Anführungszeichen und mit „vgl.“ vor der Zeile – Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an.
+  - ✗ Mit Anführungszeichen, aber ohne Zeilenangabe – Der Wortlaut stimmt trotzdem nicht.
+  - ✗ Mit halben Anführungszeichen um dieselben Wörter – Halbe Zeichen stehen für ein Zitat im Zitat.
+  - ✗ Mit […] am Anfang und am Ende des Satzes – […] kennzeichnet Auslassungen aus einem echten Zitat.
+- Lösung: Ohne Anführungszeichen und mit „vgl.“ vor der Zeile
+- Erklärung: Anführungszeichen versprechen den Wortlaut.
+- Link: [../?via=tutor#eigene-worte](../?via=tutor#eigene-worte)
 
 ### Aufgabe zitat-pruefen
 
@@ -136,18 +151,18 @@ eigene Satz weiter.
   - Nr. 39: Prüfe dieses Zitat am Text. Was stimmt? Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne (Z. 11 f.) - Alles richtig - Ein Wort ist ausgetauscht - Die Zeilenangabe ist falsch - Die Anführungszeichen fehlen - Ein Wort fehlt ohne Kennzeichnung → Lösung: Die Anführungszeichen fehlen
   - Nr. 40: Prüfe dieses Zitat am Text. Was stimmt? „Für seine Arbeit erhielt er 1973 mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis“ (Z. 20–22) - Alles richtig - Ein Wort ist ausgetauscht - Die Zeilenangabe ist falsch - Die Anführungszeichen fehlen - Ein Wort fehlt ohne Kennzeichnung → Lösung: Ein Wort fehlt ohne Kennzeichnung
 
-### Aufgabe eigene-worte
+### Aufgabe mias-absatz
 
-- Aufgabe: Mia schreibt: Die Biene „zeigt mit ihrem Tanz, wo Futter ist“ (Z. 4 f.). Im Text steht dieser Satz nicht. Wie verbessert sie das?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Mia schreibt einen Absatz mit vier Zitaten. Welche sind fehlerhaft?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ohne Anführungszeichen und mit „vgl.“ vor der Zeile – Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an.
-  - ✗ Mit Anführungszeichen, aber ohne Zeilenangabe – Der Wortlaut stimmt trotzdem nicht.
-  - ✗ Mit halben Anführungszeichen um dieselben Wörter – Halbe Zeichen stehen für ein Zitat im Zitat.
-  - ✗ Mit […] am Anfang und am Ende des Satzes – […] kennzeichnet Auslassungen aus einem echten Zitat.
-- Lösung: Ohne Anführungszeichen und mit „vgl.“ vor der Zeile
-- Erklärung: Anführungszeichen versprechen den Wortlaut.
-- Link: [../?via=tutor#eigene-worte](../?via=tutor#eigene-worte)
+  - ✗ „Liegt das Futter nah, tanzt sie einen Rundtanz“ (Z. 6 f.) – Richtig.
+  - ✓ „Bei weiten Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.) – Im Text steht „weiteren“.
+  - ✓ „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 11 f.) – Die Zeilenangabe ist falsch.
+  - ✗ Sie „wackelt [dabei] mit dem Hinterleib“ (Z. 10). – Richtig: Die Ergänzung ist gekennzeichnet.
+- Lösung: „Bei weiten Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.); „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 11 f.)
+- Erklärung: Prüfe Wortlaut, Zeichen und Zeile.
+- Link: [../?via=tutor#mias-absatz](../?via=tutor#mias-absatz)
 
 ### Aufgabe absatz-schreiben
 
@@ -172,6 +187,6 @@ eigene Satz weiter.
   - P2 (Inhalt) Änderungen sind mit […] oder eckigen Klammern gekennzeichnet, der Sinn bleibt gleich. Quelle: [/zitieren/anpassen/#regel](../../../zitieren/anpassen/#regel)
   - P3 (Inhalt) Hinter jedem Zitat steht die Zeilenangabe. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
   - P4 (Form) Jedes Zitat ist mit eigenen Worten eingeführt oder erklärt.
-- Musterantwort: Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 14 f.). So wissen die anderen, wohin und wie weit sie fliegen müssen.
+- Musterantwort: Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.). So wissen die anderen, wohin und wie weit sie fliegen müssen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#absatz-schreiben](../?via=tutor#absatz-schreiben)

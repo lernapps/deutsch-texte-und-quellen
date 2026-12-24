@@ -46,7 +46,8 @@ Wiederholung vor dem Angeben von Quellen.
 **Recherchieren** kennst du schon. Ein Tipp von dort brauchst du gleich: Notiere sofort, wo du etwas gefunden
 hast, nicht erst am Ende.
 
-Kurztest: Du hast eine gute Seite gefunden. Was notierst du zuerst?
-- Wer die Seite gemacht hat, den Titel, die Adresse und das Datum. ✓: Damit findest du sie wieder und kannst sie angeben.
-- Nur, dass du es im Internet gesehen hast.: Damit findet niemand die Stelle.
-- Nichts, du merkst es dir bestimmt.: Nach ein paar Seiten weißt du es meistens nicht mehr.
+Kurztest: Du willst eine Zahl von einer Internetseite ins Referat übernehmen. Was notierst du sofort?
+- Die Adresse der Seite, denn darin steht alles: Urheber und Titel fehlen oft in der Adresse.
+- Urheber, Titel, Adresse und den Tag, an dem du sie liest ✓: Seiten ändern sich, darum auch der Tag.
+- Den Namen der Suchmaschine und die Suchwörter: Die führen nicht sicher zur selben Seite.
+- Titel und Zahl, den Rest suchst du am Schluss: Später findest du die Seite oft nicht wieder.

@@ -46,7 +46,8 @@ Wiederholung vor dem Exzerpieren.
 **Markieren und gliedern** kennst du schon: Du hebst nur das Wichtige hervor und gibst jedem Absatz einen
 Kerngedanken. Beim Exzerpieren schreibst du das Wichtige jetzt heraus.
 
-Kurztest: Du markierst einen Sachtext. Was hilft dir später am meisten?
-- Wenige Schlüsselwörter und ein Stichwort zu jedem Absatz. ✓: So siehst du auf einen Blick, worum es geht.
-- Jeden Satz in einer anderen Farbe anstreichen.: Dann sticht nichts mehr heraus.
-- Alle Absätze, die du spannend findest, komplett anstreichen.: Spannend heißt nicht wichtig für deine Aufgabe.
+Kurztest: Ein Absatz beginnt mit einem Beispiel und endet mit dem Satz, für den das Beispiel steht. Was markierst du?
+- Den ersten Satz, denn er eröffnet den Absatz: Die Stelle im Absatz sagt nicht, was wichtig ist.
+- Den Satz, für den das Beispiel steht ✓: Er trägt den Gedanken, das Beispiel zeigt ihn nur.
+- Das Beispiel, weil es am anschaulichsten ist: Anschaulich heißt nicht wichtig.
+- Alle Wörter, die du nicht sofort verstehst: Die kannst du nachschlagen, sie sind nicht der Gedanke.

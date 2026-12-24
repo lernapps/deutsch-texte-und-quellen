@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧exzerpieren/woertlich-oder-eigen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"woertlich-oder-eigen","title":"Wörtlich, sinngemäß oder dein Gedanke","exercises":[{"id":"notizen-sortieren","section":"uebung","numbered":true},{"id":"was-gehoert-oben","section":"uebung","numbered":false},{"id":"fahrplan-exzerpt","section":"uebung","numbered":true},{"id":"exzerpt-schreiben","section":"uebung","numbered":false}],"sections":["regel","beispiel","uebung"]},"tutor":"exzerpieren/woertlich-oder-eigen/tutor/","markdown":"exzerpieren/woertlich-oder-eigen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧exzerpieren/woertlich-oder-eigen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"woertlich-oder-eigen","title":"Wörtlich, sinngemäß oder dein Gedanke","exercises":[{"id":"was-gehoert-oben","section":"uebung","numbered":false},{"id":"notizen-sortieren","section":"uebung","numbered":true},{"id":"eintraege-pruefen","section":"uebung","numbered":false},{"id":"fahrplan-exzerpt","section":"uebung","numbered":true},{"id":"exzerpt-schreiben","section":"uebung","numbered":false}],"sections":["regel","beispiel","uebung"]},"tutor":"exzerpieren/woertlich-oder-eigen/tutor/","markdown":"exzerpieren/woertlich-oder-eigen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -94,97 +94,134 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="44830a3b" data-block-type="vue-component" data-block-order="9">
+<div class="explainer-block" data-block="uebung/1" data-block-id="c667a52c" data-block-type="single-choice" data-block-order="9">
+<div class="explainer-exercise explainer-question" id="was-gehoert-oben">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-was-gehoert-oben" data-id="was-gehoert-oben" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Zwei Wochen später findest du im Heft nur: „8 bis 10 Stunden“ (Z. 14). Was kannst du damit nicht mehr?</legend>
+<label class="question-option"><input type="radio" name="frage-was-gehoert-oben" value="2"> <span>sagen, aus welchem Text es stammt, und es belegen</span></label>
+<label class="question-option"><input type="radio" name="frage-was-gehoert-oben" value="3"> <span>die Zeile wiederfinden, wenn du den Text noch hast</span></label>
+<label class="question-option"><input type="radio" name="frage-was-gehoert-oben" value="1"> <span>erkennen, dass es wörtlich übernommen ist</span></label>
+<label class="question-option"><input type="radio" name="frage-was-gehoert-oben" value="0"> <span>die Zahl in deinem Referat nennen</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>sagen, aus welchem Text es stammt, und es belegen</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Dafür fehlt die Quelle oben auf dem Blatt.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>die Zeile wiederfinden, wenn du den Text noch hast</strong></p><p>Die Zeile steht dabei.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>erkennen, dass es wörtlich übernommen ist</strong></p><p>Das zeigen die Anführungszeichen.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>die Zahl in deinem Referat nennen</strong></p><p>Die Zahl hast du ja notiert.</p></li>
+</ul>
+<p class="question-explanation">Frage, Quelle und Datum stehen oben, darunter die Stellen mit Zeile.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="2"><p class="question-info-head"><strong>sagen, aus welchem Text es stammt, und es belegen</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Dafür fehlt die Quelle oben auf dem Blatt.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>die Zeile wiederfinden, wenn du den Text noch hast</strong></p><p>Die Zeile steht dabei.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>erkennen, dass es wörtlich übernommen ist</strong></p><p>Das zeigen die Anführungszeichen.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>die Zahl in deinem Referat nennen</strong></p><p>Die Zahl hast du ja notiert.</p></li>
+</ul>
+<p class="question-explanation">Frage, Quelle und Datum stehen oben, darunter die Stellen mit Zeile.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-gehoert-oben","text":"Zwei Wochen später findest du im Heft nur: „8 bis 10 Stunden“ (Z. 14). Was kannst du damit nicht mehr?","explanation":"Frage, Quelle und Datum stehen oben, darunter die Stellen mit Zeile.","links":[],"type":"single-choice","options":[{"text":"die Zahl in deinem Referat nennen","correct":false,"info":"Die Zahl hast du ja notiert."},{"text":"erkennen, dass es wörtlich übernommen ist","correct":false,"info":"Das zeigen die Anführungszeichen."},{"text":"sagen, aus welchem Text es stammt, und es belegen","correct":true,"info":"Dafür fehlt die Quelle oben auf dem Blatt."},{"text":"die Zeile wiederfinden, wenn du den Text noch hast","correct":false,"info":"Die Zeile steht dabei."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="468b68ad" data-block-type="vue-component" data-block-order="10">
 <div class="explainer-component" id="notizen-sortieren" data-component="Sortieren" data-island="notizen-sortieren-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
-<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="sortieren" data-v-a0498e38><p class="so-auftrag" data-v-a0498e38>Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde?</p><p class="so-frage" data-v-a0498e38>Was für ein Eintrag ist das?</p><!--[--><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10).</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-c" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-c" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-c" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen.</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-e" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-e" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-e" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14).</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-g" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-g" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-g" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-b" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-b" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-b" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt.</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-f" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-f" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-f" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.).</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-d" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-d" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-d" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><!--]--><!----></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
+<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="sortieren" data-v-a0498e38><p class="so-auftrag" data-v-a0498e38>Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde?</p><p class="so-frage" data-v-a0498e38>Was für ein Eintrag ist das?</p><!--[--><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10).</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-c" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-c" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-c" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen.</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-e" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-e" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-e" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14).</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-g" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-g" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-g" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-b" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-b" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-b" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt.</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-f" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-f" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-f" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.).</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-d" data-v-a0498e38> wörtlich</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-d" data-v-a0498e38> sinngemäß</label><label class="so-fach" data-v-a0498e38><input type="radio" name="notizen-sortieren--0-d" data-v-a0498e38> dein Gedanke</label><!--]--></div></fieldset><!--]--><!----></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
 <div class="explainer-nojs"><div class="explainer-described"><p class="explainer-task-number">Aufgabe Nr. 1</p><div class="explainer-task"><p>Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde?</p>
 <p>wörtlich · sinngemäß · dein Gedanke</p>
 <ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10).</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10).</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen.</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14).</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14).</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt.</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.).</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.).</li>
 </ul></div><details class="explainer-solution"><summary>Lösung</summary><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></details></div></div>
 <p class="question-feedback" data-right="Richtig!" data-wrong="Leider nicht richtig." data-incomplete="Ordne jeden Eintrag zu."></p>
 <div class="explainer-component-solution" hidden tabindex="-1"><p class="explainer-component-solution-label">Lösung</p><div class="explainer-component-solution-text"></div></div>
 <template class="explainer-component-solutions"><div data-number="1"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="2"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="3"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="4"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="5"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="6"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 </ul></div><div data-number="7"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="8"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 </ul></div><div data-number="9"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="10"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
@@ -193,60 +230,60 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="12"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="13"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="14"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="15"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 </ul></div><div data-number="16"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="17"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="18"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="19"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
@@ -255,387 +292,388 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="21"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="22"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="23"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 </ul></div><div data-number="24"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="25"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="26"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="27"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="28"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="29"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="30"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="31"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="32"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 </ul></div><div data-number="33"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="34"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="35"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="36"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="37"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="38"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="39"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="40"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="41"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="42"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="43"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="44"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="45"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="46"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="47"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="48"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="49"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 </ul></div><div data-number="50"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="51"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="52"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="53"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="54"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="55"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div><div data-number="56"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="57"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="58"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="59"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 </ul></div><div data-number="60"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 </ul></div><div data-number="61"><ul>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 </ul></div><div data-number="62"><ul>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 </ul></div><div data-number="63"><ul>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
 </ul></div><div data-number="64"><ul>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="65"><ul>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 </ul></div><div data-number="66"><ul>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
-<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß</li>
+<li>Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.). → sinngemäß</li>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 </ul></div><div data-number="67"><ul>
 <li>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich</li>
-<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß</li>
-<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß</li>
+<li>Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14). → sinngemäß</li>
+<li>Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10). → sinngemäß</li>
 <li>„Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich</li>
 <li>Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke</li>
 <li>Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke</li>
 </ul></div></template>
-<script type="application/json" class="explainer-component-props">{"runden":[{"id":"eintraege","auftrag":"Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde?","faecher":[{"id":"woertlich","name":"wörtlich"},{"id":"sinn","name":"sinngemäß"},{"id":"eigen","name":"dein Gedanke"}],"karten":[{"id":"a","text":"„Im Jugendalter geht sie am spätesten“ (Z. 7)","fach":"woertlich","hinweis":"Stehen Anführungszeichen um den Wortlaut?"},{"id":"b","text":"„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)","fach":"woertlich","hinweis":"Stammt der Wortlaut genau aus dem Text?"},{"id":"c","text":"Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10).","fach":"sinn","hinweis":"Ist der Inhalt aus dem Text, aber anders formuliert?"},{"id":"d","text":"Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.).","fach":"sinn","hinweis":"Woher stammt der Inhalt?"},{"id":"e","text":"Vielleicht könnte unsere Schule eine halbe Stunde später anfangen.","fach":"eigen","hinweis":"Steht das so im Text, oder kommt es von dir?","grenzfall":"Der Text erwähnt späteren Schulbeginn, aber „unsere Schule“ ist dein eigener Vorschlag."},{"id":"f","text":"Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt.","fach":"eigen","hinweis":"Steht davon etwas im Text?"},{"id":"g","text":"Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14).","fach":"sinn","hinweis":"Sind das die Wörter aus dem Text?","grenzfall":"Die Zahlen sind gleich, aber der Satz ist neu formuliert: also sinngemäß, ohne Anführungszeichen."}]}],"anzahl":6,"texte":{"karte":"Was für ein Eintrag ist das?","falsch":"Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}","unbeantwortet":"Ordne jeden Eintrag zu.","grenzfall":"Grenzfall"}}</script>
+<script type="application/json" class="explainer-component-props">{"runden":[{"id":"eintraege","auftrag":"Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde?","faecher":[{"id":"woertlich","name":"wörtlich"},{"id":"sinn","name":"sinngemäß"},{"id":"eigen","name":"dein Gedanke"}],"karten":[{"id":"a","text":"„Im Jugendalter geht sie am spätesten“ (Z. 7)","fach":"woertlich","hinweis":"Stehen Anführungszeichen um den Wortlaut?"},{"id":"b","text":"„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)","fach":"woertlich","hinweis":"Stammt der Wortlaut genau aus dem Text?"},{"id":"c","text":"Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10).","fach":"sinn","hinweis":"Ist der Inhalt aus dem Text, aber anders formuliert?"},{"id":"d","text":"Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.).","fach":"sinn","hinweis":"Woher stammt der Inhalt?"},{"id":"e","text":"Vielleicht könnte unsere Schule eine halbe Stunde später anfangen.","fach":"eigen","hinweis":"Steht das so im Text, oder kommt es von dir?","grenzfall":"Der Text erwähnt späteren Schulbeginn, aber „unsere Schule“ ist dein eigener Vorschlag."},{"id":"f","text":"Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt.","fach":"eigen","hinweis":"Steht davon etwas im Text?"},{"id":"g","text":"Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14).","fach":"sinn","hinweis":"Sind das die Wörter aus dem Text?","grenzfall":"Die Zahlen sind gleich, aber der Satz ist neu formuliert: also sinngemäß, ohne Anführungszeichen."}]}],"anzahl":6,"texte":{"karte":"Was für ein Eintrag ist das?","falsch":"Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}","unbeantwortet":"Ordne jeden Eintrag zu.","grenzfall":"Grenzfall"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="8aefd08a" data-block-type="multiple-choice" data-block-order="10">
-<div class="explainer-exercise explainer-question" id="was-gehoert-oben">
+<div class="explainer-block" data-block="uebung/3" data-block-id="a5d3a31e" data-block-type="multiple-choice" data-block-order="11">
+<div class="explainer-exercise explainer-question" id="eintraege-pruefen">
 <p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-was-gehoert-oben" data-id="was-gehoert-oben" data-type="multiple-choice">
+<div class="question" id="frage-eintraege-pruefen" data-id="eintraege-pruefen" data-type="multiple-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Was gehört oben auf ein Exzerpt, bevor die erste Stelle steht?</legend>
-<label class="question-option"><input type="checkbox" name="frage-was-gehoert-oben" value="2"> <span>deine Note für den Text</span></label>
-<label class="question-option"><input type="checkbox" name="frage-was-gehoert-oben" value="3"> <span>alle Überschriften des Textes</span></label>
-<label class="question-option"><input type="checkbox" name="frage-was-gehoert-oben" value="1"> <span>die Quelle des Textes</span></label>
-<label class="question-option"><input type="checkbox" name="frage-was-gehoert-oben" value="0"> <span>deine Frage an den Text</span></label>
+<legend class="question-text">Ein Exzerpt zur Frage „Warum sind Jugendliche morgens müde?“. Welche Einträge sind falsch geführt?</legend>
+<div class="question-material"><div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>Die Tabelle geht weiter: seitlich wischen →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="Der Text in Zeilen 7 bis 20" tabindex="0"><table><caption>Der Text in Zeilen 7 bis 20</caption><thead><tr><th scope="col">Zeile</th><th scope="col">Text</th></tr></thead><tbody><tr><td>7</td><td>Im Jugendalter geht sie am spätesten: Viele</td></tr><tr><td>8</td><td>werden erst spät am Abend müde. Der Wecker</td></tr><tr><td>9</td><td>klingelt aber weiterhin früh, weil die Schule</td></tr><tr><td>10</td><td>früh beginnt.</td></tr><tr><td>11</td><td>Dabei brauchen Jugendliche viel Schlaf.</td></tr><tr><td>12</td><td>Eine Gruppe von Fachleuten aus der</td></tr><tr><td>13</td><td>Schlafmedizin empfiehlt für das Alter von 13</td></tr><tr><td>14</td><td>bis 18 Jahren 8 bis 10 Stunden in 24 Stunden.</td></tr><tr><td>15</td><td>Wer an Schultagen zu wenig schläft, holt den</td></tr><tr><td>16</td><td>Schlaf oft am Wochenende nach.</td></tr><tr><td>17</td><td>Dann liegen die Schlafzeiten an freien Tagen</td></tr><tr><td>18</td><td>ganz anders als an Schultagen. Fachleute</td></tr><tr><td>19</td><td>nennen das „sozialen Jetlag“: Der Körper lebt</td></tr><tr><td>20</td><td>gewissermaßen in zwei Zeitzonen. Bei</td></tr></tbody></table></div></div></div></div>
+<label class="question-option"><input type="checkbox" name="frage-eintraege-pruefen" value="2"> <span>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)</span></label>
+<label class="question-option"><input type="checkbox" name="frage-eintraege-pruefen" value="3"> <span>Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)</span></label>
+<label class="question-option"><input type="checkbox" name="frage-eintraege-pruefen" value="1"> <span>Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.)</span></label>
+<label class="question-option"><input type="checkbox" name="frage-eintraege-pruefen" value="0"> <span>„Jugendliche brauchen sehr viel Schlaf“ (Z. 11)</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>deine Note für den Text</strong></p><p>Eine Note hilft dir beim Schreiben nicht weiter.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>alle Überschriften des Textes</strong></p><p>Überschriften sind keine Antwort auf deine Frage.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>die Quelle des Textes</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ohne sie kannst du später nicht belegen, woher etwas stammt.</p></li>
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>deine Frage an den Text</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Sie entscheidet, was überhaupt ins Exzerpt kommt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)</strong></p><p>Richtig: Wortlaut, Zeichen und Zeile stimmen.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Falsch: Ein eigener Gedanke wird als Textstelle ausgegeben.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>„Jugendliche brauchen sehr viel Schlaf“ (Z. 11)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Falsch: In Anführungszeichen steht nicht der Wortlaut des Textes.</p></li>
 </ul>
-<p class="question-explanation">Frage und Quelle stehen oben, darunter die Stellen mit Zeile.</p>
+<p class="question-explanation">Vergleiche jeden Eintrag mit dem Text.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>deine Note für den Text</strong></p><p>Eine Note hilft dir beim Schreiben nicht weiter.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>alle Überschriften des Textes</strong></p><p>Überschriften sind keine Antwort auf deine Frage.</p></li>
-<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>die Quelle des Textes</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ohne sie kannst du später nicht belegen, woher etwas stammt.</p></li>
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>deine Frage an den Text</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Sie entscheidet, was überhaupt ins Exzerpt kommt.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)</strong></p><p>Richtig: Wortlaut, Zeichen und Zeile stimmen.</p></li>
+<li class="question-info question-info-right" data-option="3"><p class="question-info-head"><strong>Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Falsch: Ein eigener Gedanke wird als Textstelle ausgegeben.</p></li>
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>„Jugendliche brauchen sehr viel Schlaf“ (Z. 11)</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Falsch: In Anführungszeichen steht nicht der Wortlaut des Textes.</p></li>
 </ul>
-<p class="question-explanation">Frage und Quelle stehen oben, darunter die Stellen mit Zeile.</p>
+<p class="question-explanation">Vergleiche jeden Eintrag mit dem Text.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-gehoert-oben","text":"Was gehört oben auf ein Exzerpt, bevor die erste Stelle steht?","explanation":"Frage und Quelle stehen oben, darunter die Stellen mit Zeile.","links":[],"type":"multiple-choice","options":[{"text":"deine Frage an den Text","correct":true,"info":"Sie entscheidet, was überhaupt ins Exzerpt kommt."},{"text":"die Quelle des Textes","correct":true,"info":"Ohne sie kannst du später nicht belegen, woher etwas stammt."},{"text":"deine Note für den Text","correct":false,"info":"Eine Note hilft dir beim Schreiben nicht weiter."},{"text":"alle Überschriften des Textes","correct":false,"info":"Überschriften sind keine Antwort auf deine Frage."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"eintraege-pruefen","text":"Ein Exzerpt zur Frage „Warum sind Jugendliche morgens müde?“. Welche Einträge sind falsch geführt?","explanation":"Vergleiche jeden Eintrag mit dem Text.","links":[],"material":[{"type":"table","caption":"Der Text in Zeilen 7 bis 20","header":["Zeile","Text"],"rows":[["7","Im Jugendalter geht sie am spätesten: Viele"],["8","werden erst spät am Abend müde. Der Wecker"],["9","klingelt aber weiterhin früh, weil die Schule"],["10","früh beginnt."],["11","Dabei brauchen Jugendliche viel Schlaf."],["12","Eine Gruppe von Fachleuten aus der"],["13","Schlafmedizin empfiehlt für das Alter von 13"],["14","bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."],["15","Wer an Schultagen zu wenig schläft, holt den"],["16","Schlaf oft am Wochenende nach."],["17","Dann liegen die Schlafzeiten an freien Tagen"],["18","ganz anders als an Schultagen. Fachleute"],["19","nennen das „sozialen Jetlag“: Der Körper lebt"],["20","gewissermaßen in zwei Zeitzonen. Bei"]]}],"type":"multiple-choice","options":[{"text":"„Jugendliche brauchen sehr viel Schlaf“ (Z. 11)","correct":true,"info":"Falsch: In Anführungszeichen steht nicht der Wortlaut des Textes."},{"text":"Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.)","correct":true,"info":"Falsch: Ein eigener Gedanke wird als Textstelle ausgegeben."},{"text":"„Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.)","correct":false,"info":"Richtig: Wortlaut, Zeichen und Zeile stimmen."},{"text":"Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)","correct":true,"info":"Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="0a5c2938" data-block-type="table" data-block-order="11">
-<div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>Die Tabelle geht weiter: seitlich wischen →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="Dein Schreibfahrplan hat vier Stationen" tabindex="0"><table><caption>Dein Schreibfahrplan hat vier Stationen</caption><thead><tr><th scope="col">Station</th><th scope="col">Die Frage dort</th></tr></thead><tbody><tr><td>1 Ziel und Adressat</td><td>Für wen schreibe ich, und wozu?</td></tr><tr><td>2 Plan</td><td>Was suche ich, und in welcher Reihenfolge gehe ich vor?</td></tr><tr><td>3 Schreiben</td><td>Was schreibe ich auf?</td></tr><tr><td>4 Überarbeiten</td><td>Erfüllt mein Exzerpt die Checkliste (Frage, Quelle, Zeilen, Zeichen)?</td></tr></tbody></table></div></div></div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="e61a0a67" data-block-type="table" data-block-order="12">
+<div class="block-table-frame"><p class="block-table-more" aria-hidden="true" hidden>Die Tabelle geht weiter: seitlich wischen →</p><div class="block-table-view"><div class="block-table" role="region" aria-label="Den Schreibfahrplan kennst du vom Schreiben, er hat vier Stationen" tabindex="0"><table><caption>Den Schreibfahrplan kennst du vom Schreiben, er hat vier Stationen</caption><thead><tr><th scope="col">Station</th><th scope="col">Die Frage dort</th></tr></thead><tbody><tr><td>1 Ziel und Adressat</td><td>Für wen schreibe ich, und wozu?</td></tr><tr><td>2 Plan</td><td>Was suche ich, und in welcher Reihenfolge gehe ich vor?</td></tr><tr><td>3 Schreiben</td><td>Was schreibe ich auf?</td></tr><tr><td>4 Überarbeiten</td><td>Erfüllt mein Exzerpt die Checkliste (Frage, Quelle, Zeilen, Zeichen)?</td></tr></tbody></table></div></div></div>
 </div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="bacf2944" data-block-type="vue-component" data-block-order="12">
-<div class="explainer-component" id="fahrplan-exzerpt" data-component="Schreibfahrplan" data-island="fahrplan-exzerpt-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,60,61,62,63,64,65,66,67,68]" data-checked>
+<div class="explainer-block" data-block="uebung/5" data-block-id="1f42c833" data-block-type="vue-component" data-block-order="13">
+<div class="explainer-component" id="fahrplan-exzerpt" data-component="Schreibfahrplan" data-island="fahrplan-exzerpt-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,55,56,57,58,59,60,61,62,63,64,65,66,67,68]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
-<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="fahrplan" data-v-62acfe2c><p data-v-62acfe2c>An welche Station gehört jede Karte?</p><dl class="fahrplan-auftrag" data-v-62acfe2c><dt data-v-62acfe2c>Anlass</dt><dd data-v-62acfe2c>Du sammelst Stellen für ein Referat.</dd><dt data-v-62acfe2c>Adressat</dt><dd data-v-62acfe2c>du selbst beim Schreiben</dd><dt data-v-62acfe2c>Schreibform</dt><dd data-v-62acfe2c>Exzerpt</dd></dl><ol class="fahrplan-linie" data-v-62acfe2c><!--[--><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>1</span><span class="fahrplan-name" data-v-62acfe2c>Ziel und Adressat</span><span class="fahrplan-frage" data-v-62acfe2c>Für wen schreibe ich, und wozu?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 1, Ziel und Adressat, Karten: 0</span></button><!----></li><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>2</span><span class="fahrplan-name" data-v-62acfe2c>Plan</span><span class="fahrplan-frage" data-v-62acfe2c>Welche Ideen brauche ich, und in welcher Reihenfolge?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 2, Plan, Karten: 0</span></button><!----></li><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>3</span><span class="fahrplan-name" data-v-62acfe2c>Schreiben</span><span class="fahrplan-frage" data-v-62acfe2c>Wie sage ich meinen Plan in Sätzen?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 3, Schreiben, Karten: 0</span></button><!----></li><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>4</span><span class="fahrplan-name" data-v-62acfe2c>Überarbeiten</span><span class="fahrplan-frage" data-v-62acfe2c>Erfüllt mein Text jede Frage der Checkliste?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 4, Überarbeiten, Karten: 0</span></button><!----></li><!--]--></ol><div class="fahrplan-vorrat" role="group" aria-label="Schritte" data-v-62acfe2c><p class="fahrplan-label" data-v-62acfe2c>Schritte</p><ul data-v-62acfe2c><!--[--><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="frage2" aria-pressed="false" data-v-62acfe2c>Ich streiche Stellen, die nicht zur Frage passen.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="ordnen" aria-pressed="false" data-v-62acfe2c>Ich überlege, in welcher Reihenfolge ich die Stellen notiere.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="ueber" aria-pressed="false" data-v-62acfe2c>Ich lese den Text einmal ganz und markiere wenige Stellen.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="frage" aria-pressed="false" data-v-62acfe2c>Ich formuliere eine Frage an den Text.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="eintrag" aria-pressed="false" data-v-62acfe2c>Ich schreibe jede Stelle mit Zeile auf.</button></li><!--]--></ul></div><p class="fahrplan-meldung" aria-live="polite" data-v-62acfe2c></p></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
+<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="fahrplan" data-v-62acfe2c><p data-v-62acfe2c>An welche Station gehört jede Karte?</p><dl class="fahrplan-auftrag" data-v-62acfe2c><dt data-v-62acfe2c>Anlass</dt><dd data-v-62acfe2c>Du sammelst Stellen für ein Referat.</dd><dt data-v-62acfe2c>Adressat</dt><dd data-v-62acfe2c>du selbst beim Schreiben</dd><dt data-v-62acfe2c>Schreibform</dt><dd data-v-62acfe2c>Exzerpt</dd></dl><ol class="fahrplan-linie" data-v-62acfe2c><!--[--><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>1</span><span class="fahrplan-name" data-v-62acfe2c>Ziel und Adressat</span><span class="fahrplan-frage" data-v-62acfe2c>Für wen schreibe ich, und wozu?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 1, Ziel und Adressat, Karten: 0</span></button><!----></li><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>2</span><span class="fahrplan-name" data-v-62acfe2c>Plan</span><span class="fahrplan-frage" data-v-62acfe2c>Was suche ich, und in welcher Reihenfolge gehe ich vor?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 2, Plan, Karten: 0</span></button><!----></li><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>3</span><span class="fahrplan-name" data-v-62acfe2c>Schreiben</span><span class="fahrplan-frage" data-v-62acfe2c>Was schreibe ich auf?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 3, Schreiben, Karten: 0</span></button><!----></li><li class="fahrplan-halt" data-v-62acfe2c><button type="button" class="fahrplan-ziel" disabled data-v-62acfe2c><span class="fahrplan-nummer" aria-hidden="true" data-v-62acfe2c>4</span><span class="fahrplan-name" data-v-62acfe2c>Überarbeiten</span><span class="fahrplan-frage" data-v-62acfe2c>Erfüllt mein Exzerpt die Checkliste?</span><!----><span class="fahrplan-leer" data-v-62acfe2c>hier ablegen</span><span class="fahrplan-unsichtbar" data-v-62acfe2c>Station 4, Überarbeiten, Karten: 0</span></button><!----></li><!--]--></ol><div class="fahrplan-vorrat" role="group" aria-label="Schritte" data-v-62acfe2c><p class="fahrplan-label" data-v-62acfe2c>Schritte</p><ul data-v-62acfe2c><!--[--><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="frage2" aria-pressed="false" data-v-62acfe2c>Ich streiche Stellen, die nicht zur Frage passen.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="ordnen" aria-pressed="false" data-v-62acfe2c>Ich überlege, in welcher Reihenfolge ich die Stellen notiere.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="frage" aria-pressed="false" data-v-62acfe2c>Ich formuliere eine Frage an den Text.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="ziel" aria-pressed="false" data-v-62acfe2c>Ich überlege, wofür ich die Stellen brauche.</button></li><li data-v-62acfe2c><button type="button" class="fahrplan-karte" data-karte="eintrag" aria-pressed="false" data-v-62acfe2c>Ich schreibe jede Stelle mit Zeile auf.</button></li><!--]--></ul></div><p class="fahrplan-meldung" aria-live="polite" data-v-62acfe2c></p></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
 <div class="explainer-nojs"><div class="explainer-described"><p class="explainer-task-number">Aufgabe Nr. 1</p><div class="explainer-task"><p>An welche Station gehört jede Karte?</p>
 <p>Anlass: Du sammelst Stellen für ein Referat.</p>
 <p>Adressat: du selbst beim Schreiben</p>
@@ -643,14 +681,14 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“</li>
-<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“</li>
 <li>„Ich formuliere eine Frage an den Text.“</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“</li>
 </ul></div><details class="explainer-solution"><summary>Lösung</summary><ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></details></div></div>
 <p class="question-feedback" data-right="Richtig!" data-wrong="Leider nicht richtig." data-incomplete="Leg jede Karte an eine Station."></p>
@@ -658,14 +696,14 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <template class="explainer-component-solutions"><div data-number="1"><ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="2"><ul>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 </ul></div><div data-number="3"><ul>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
@@ -676,7 +714,7 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 </ul></div><div data-number="4"><ul>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="5"><ul>
@@ -684,42 +722,42 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="6"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 </ul></div><div data-number="7"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="8"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 </ul></div><div data-number="9"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 </ul></div><div data-number="10"><ul>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="11"><ul>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="12"><ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
@@ -734,15 +772,15 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 </ul></div><div data-number="14"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="15"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="16"><ul>
@@ -756,42 +794,42 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="18"><ul>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
-<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="19"><ul>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="20"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="21"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="22"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
-<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 </ul></div><div data-number="23"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 </ul></div><div data-number="24"><ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
@@ -804,7 +842,7 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="26"><ul>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
@@ -821,17 +859,17 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 </ul></div><div data-number="29"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
-<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="30"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
@@ -860,16 +898,16 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="35"><ul>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 </ul></div><div data-number="36"><ul>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="37"><ul>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
@@ -898,12 +936,12 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 </ul></div><div data-number="41"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="42"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
-<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
@@ -922,19 +960,19 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 </ul></div><div data-number="45"><ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 </ul></div><div data-number="46"><ul>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 </ul></div><div data-number="47"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
-<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="48"><ul>
@@ -963,7 +1001,7 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="52"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
@@ -974,39 +1012,39 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="54"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
-<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
-<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
+<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
+<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="55"><ul>
-<li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
-<li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
+<li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
+<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="56"><ul>
-<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
-<li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
-</ul></div><div data-number="57"><ul>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
-</ul></div><div data-number="58"><ul>
+</ul></div><div data-number="57"><ul>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
-</ul></div><div data-number="59"><ul>
-<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
+</ul></div><div data-number="58"><ul>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
+<li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
+</ul></div><div data-number="59"><ul>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
+<li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 </ul></div><div data-number="60"><ul>
@@ -1020,7 +1058,7 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="62"><ul>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
@@ -1030,38 +1068,38 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.</p></div>
 </ul></div><div data-number="63"><ul>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
-<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 </ul></div><div data-number="64"><ul>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
-<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 </ul></div><div data-number="65"><ul>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
 </ul></div><div data-number="66"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich lese den Text einmal ganz und markiere wenige Stellen.“ → 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
-<li>„Ich prüfe, ob Zitate Anführungszeichen haben.“ → 4 Überarbeiten</li>
+<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat oder 2 Plan</li>
 </ul></div><div data-number="67"><ul>
-<li>„Ich formuliere eine Frage an den Text.“ → 1 Ziel und Adressat</li>
+<li>„Ich überlege, wofür ich die Stellen brauche.“ → 1 Ziel und Adressat</li>
 <li>„Ich überlege, in welcher Reihenfolge ich die Stellen notiere.“ → 2 Plan</li>
 <li>„Ich schreibe jede Stelle mit Zeile auf.“ → 3 Schreiben</li>
 <li>„Ich notiere die Quelle oben auf dem Blatt.“ → 3 Schreiben</li>
 <li>„Ich streiche Stellen, die nicht zur Frage passen.“ → 4 Überarbeiten</li>
 </ul></div></template>
-<script type="application/json" class="explainer-component-props">{"schreibformen":[{"id":"exzerpt","name":"Exzerpt","checkliste":["Stehen Frage und Quelle oben?","Hat jede Stelle eine Seiten- oder Zeilenangabe?","Sind Wörtliches und eigene Gedanken getrennt?"],"auftraege":[{"id":"referat","anlass":"Du sammelst Stellen für ein Referat.","adressat":"du selbst beim Schreiben","schreibform":"Exzerpt"}],"karten":[{"id":"frage","text":"Ich formuliere eine Frage an den Text.","stationen":[1]},{"id":"ziel","text":"Ich überlege, wofür ich die Stellen brauche.","stationen":[1]},{"id":"ueber","text":"Ich lese den Text einmal ganz und markiere wenige Stellen.","stationen":[2]},{"id":"ordnen","text":"Ich überlege, in welcher Reihenfolge ich die Stellen notiere.","stationen":[2]},{"id":"quelle","text":"Ich notiere die Quelle oben auf dem Blatt.","stationen":[3]},{"id":"eintrag","text":"Ich schreibe jede Stelle mit Zeile auf.","stationen":[3]},{"id":"trennen","text":"Ich prüfe, ob Zitate Anführungszeichen haben.","stationen":[4]},{"id":"frage2","text":"Ich streiche Stellen, die nicht zur Frage passen.","stationen":[4]}]}],"anzahl":5,"texte":{"aufgabe":"An welche Station gehört jede Karte?","anlass":"Anlass","adressat":"Adressat","schreibform":"Schreibform","stationen":[{"nr":1,"name":"Ziel und Adressat","frage":"Für wen schreibe ich, und wozu?"},{"nr":2,"name":"Plan","frage":"Welche Ideen brauche ich, und in welcher Reihenfolge?"},{"nr":3,"name":"Schreiben","frage":"Wie sage ich meinen Plan in Sätzen?"},{"nr":4,"name":"Überarbeiten","frage":"Erfüllt mein Text jede Frage der Checkliste?"}],"vorrat":"Schritte","station":"Station {nr}, {name}, Karten: {n}","leer":"hier ablegen","gelegt":"„{karte}“ liegt an Station {ziel}","zurueck":"„{karte}“ liegt wieder unten","falsch":"„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?","unbeantwortet":"Leg jede Karte an eine Station."}}</script>
+<script type="application/json" class="explainer-component-props">{"schreibformen":[{"id":"exzerpt","name":"Exzerpt","checkliste":["Stehen Frage und Quelle oben?","Hat jede Stelle eine Seiten- oder Zeilenangabe?","Sind Wörtliches und eigene Gedanken getrennt?"],"auftraege":[{"id":"referat","anlass":"Du sammelst Stellen für ein Referat.","adressat":"du selbst beim Schreiben","schreibform":"Exzerpt"}],"karten":[{"id":"frage","text":"Ich formuliere eine Frage an den Text.","stationen":[1,2]},{"id":"ziel","text":"Ich überlege, wofür ich die Stellen brauche.","stationen":[1]},{"id":"ueber","text":"Ich lese den Text einmal ganz und markiere wenige Stellen.","stationen":[2]},{"id":"ordnen","text":"Ich überlege, in welcher Reihenfolge ich die Stellen notiere.","stationen":[2]},{"id":"quelle","text":"Ich notiere die Quelle oben auf dem Blatt.","stationen":[3]},{"id":"eintrag","text":"Ich schreibe jede Stelle mit Zeile auf.","stationen":[3]},{"id":"trennen","text":"Ich prüfe, ob Zitate Anführungszeichen haben.","stationen":[4]},{"id":"frage2","text":"Ich streiche Stellen, die nicht zur Frage passen.","stationen":[4]}]}],"anzahl":5,"texte":{"aufgabe":"An welche Station gehört jede Karte?","anlass":"Anlass","adressat":"Adressat","schreibform":"Schreibform","stationen":[{"nr":1,"name":"Ziel und Adressat","frage":"Für wen schreibe ich, und wozu?"},{"nr":2,"name":"Plan","frage":"Was suche ich, und in welcher Reihenfolge gehe ich vor?"},{"nr":3,"name":"Schreiben","frage":"Was schreibe ich auf?"},{"nr":4,"name":"Überarbeiten","frage":"Erfüllt mein Exzerpt die Checkliste?"}],"vorrat":"Schritte","station":"Station {nr}, {name}, Karten: {n}","leer":"hier ablegen","gelegt":"„{karte}“ liegt an Station {ziel}","zurueck":"„{karte}“ liegt wieder unten","falsch":"„{karte}“ passt nicht zu {gewaehltName}. Diese Station fragt: {gewaehltFrage} Welche Frage beantwortet die Karte?","unbeantwortet":"Leg jede Karte an eine Station."}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/5" data-block-id="2fb5eb22" data-block-type="open-task" data-block-order="13">
+<div class="explainer-block" data-block="uebung/6" data-block-id="34399889" data-block-type="open-task" data-block-order="14">
 <div class="explainer-exercise explainer-open-task" id="exzerpt-schreiben" data-storage="deutsch-texte-und-quellen">
 <p class="explainer-exercise-label">Offene Aufgabe</p>
 <div class="explainer-open-task-text"><p>Schreib ein kurzes Exzerpt zur Frage <strong>„Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu
@@ -1075,11 +1113,11 @@ wenig?“</strong> Mindestens ein wörtlicher, ein sinngemäßer Eintrag und ein
 <details class="explainer-solution"><summary>Lösung</summary>
 <div class="explainer-open-solution"><p>Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?
 Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
-„8 bis 10 Stunden in 24 Stunden“ für 13- bis 18-Jährige (Z. 14).
-Wer in der Schulwoche zu kurz schläft, holt das oft am Wochenende auf (Z. 15 f.).
+„8 bis 10 Stunden in 24 Stunden“ für 13- bis 18-Jährige (vgl. Z. 14).
+Wer in der Schulwoche zu kurz schläft, holt das oft am Wochenende auf (vgl. Z. 15 f.).
 Mein Gedanke: Deshalb schlafe ich am Samstag so lange.</p></div>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"open","lang":"de","id":"exzerpt-schreiben","task":"\u003cp>Schreib ein kurzes Exzerpt zur Frage \u003cstrong>„Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu\nwenig?“\u003c/strong> Mindestens ein wörtlicher, ein sinngemäßer Eintrag und ein eigener Gedanke.\u003c/p>","answer":["text","photo"],"points":[{"text":"Oben stehen meine Frage und die Quelle.","kind":"content","href":"../../exzerpieren/woertlich-oder-eigen/#regel"},{"text":"Nur Stellen, die die Frage beantworten, stehen darin.","kind":"content","href":"../../exzerpieren/frage-und-stellen/#regel"},{"text":"Wörtliches steht in Anführungszeichen, Eigenes ist davon getrennt, jede Stelle hat eine Zeile.","kind":"content","href":"../../exzerpieren/woertlich-oder-eigen/#regel"}],"solution":"\u003cp>Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?\nQuelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.\n„8 bis 10 Stunden in 24 Stunden“ für 13- bis 18-Jährige (Z. 14).\nWer in der Schulwoche zu kurz schläft, holt das oft am Wochenende auf (Z. 15 f.).\nMein Gedanke: Deshalb schlafe ich am Samstag so lange.\u003c/p>"}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"open","lang":"de","id":"exzerpt-schreiben","task":"\u003cp>Schreib ein kurzes Exzerpt zur Frage \u003cstrong>„Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu\nwenig?“\u003c/strong> Mindestens ein wörtlicher, ein sinngemäßer Eintrag und ein eigener Gedanke.\u003c/p>","answer":["text","photo"],"points":[{"text":"Oben stehen meine Frage und die Quelle.","kind":"content","href":"../../exzerpieren/woertlich-oder-eigen/#regel"},{"text":"Nur Stellen, die die Frage beantworten, stehen darin.","kind":"content","href":"../../exzerpieren/frage-und-stellen/#regel"},{"text":"Wörtliches steht in Anführungszeichen, Eigenes ist davon getrennt, jede Stelle hat eine Zeile.","kind":"content","href":"../../exzerpieren/woertlich-oder-eigen/#regel"}],"solution":"\u003cp>Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?\nQuelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.\n„8 bis 10 Stunden in 24 Stunden“ für 13- bis 18-Jährige (vgl. Z. 14).\nWer in der Schulwoche zu kurz schläft, holt das oft am Wochenende auf (vgl. Z. 15 f.).\nMein Gedanke: Deshalb schlafe ich am Samstag so lange.\u003c/p>"}</script>
 </div>
 </div>
 </section>
@@ -1124,7 +1162,7 @@ Mein Gedanke: Deshalb schlafe ich am Samstag so lange.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"753f652","page":{"title":"Wörtlich, sinngemäß oder dein Gedanke","order":2}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"86ec014","page":{"title":"Wörtlich, sinngemäß oder dein Gedanke","order":2}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

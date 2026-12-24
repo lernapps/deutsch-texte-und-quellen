@@ -62,6 +62,8 @@ Worauf du achtest:
 
 - Aufgabe `zwei-formen` (unten)
 
+- Aufgabe `einheitlich` (unten)
+
 - Aufgabe `liste-schreiben` (unten)
 
 ### Aufgabe was-fehlt
@@ -79,10 +81,10 @@ Worauf du achtest:
 
 ### Aufgabe liste-ordnen
 
-- Aufgabe: Ordne die Angaben der Liste von A bis Z (nach dem ersten Wort).
+- Aufgabe: Ordne die Angaben der Liste von A bis Z.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Berg, Jonas: Wie Bienen reden. …, 2. Demir, Leyla: Schlaf und Schule. …, 3. Imkerverein Flussdorf: So tanzen Bienen. …, 4. Lind, Mara: Die heimliche Sprache der Kühlschränke. …, 5. Schlafberatung Hafenau: Wann werden Jugendliche müde. …
-- Erklärung: B vor D vor I vor L vor S.
+- Lösung: 1. Berg, Jonas: Wie Bienen reden. …, 2. Berger, Anna: Obst und Bienen. …, 3. Imkerverein Flussdorf: So tanzen Bienen. …, 4. Roth, Mia: Schlaf verstehen. …, 5. Schlafberatung Hafenau: Wann werden Jugendliche müde. …
+- Erklärung: Bei gleichem Anfang entscheidet der nächste Buchstabe. Einrichtungen stehen unter ihrem Namen.
 - Link: [../?via=tutor#liste-ordnen](../?via=tutor#liste-ordnen)
 
 ### Aufgabe zwei-formen
@@ -92,11 +94,24 @@ Worauf du achtest:
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm 2023, S. 12. – Die Form dieser App, alles ist da.
   - ✓ Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12. – Das Jahr steht in Klammern. Auch so ist alles da; diese Form nutzen manche Schulen.
-  - ✗ Leyla Demir, Schlaf und Schule, S. 12. – Ort, Verlag und Jahr fehlen.
-  - ✗ Demir, Leyla: Schlaf und Schule. Ein sehr gutes Buch, S. 12. – Verlag, Ort und Jahr fehlen, eine Meinung gehört nicht hinein.
+  - ✗ Demir, Leyla (2023): Schlaf und Schule. Leuchtturm, S. 12. – Der Ort fehlt.
+  - ✗ Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12. – Das Jahr fehlt.
 - Lösung: Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm 2023, S. 12.; Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12.
 - Erklärung: Zwei Formen können richtig sein. Du wählst eine und bleibst dabei.
 - Link: [../?via=tutor#zwei-formen](../?via=tutor#zwei-formen)
+
+### Aufgabe einheitlich
+
+- Aufgabe: Deine Liste soll einheitlich sein. Welche Angabe passt nicht zu den anderen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57. – Sie folgt der Form dieser App.
+  - ✓ Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12. – Vollständig, aber in einer anderen Form: Das Jahr steht in Klammern.
+  - ✗ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34. – Sie folgt der Form dieser App.
+  - ✗ Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). – Eine Internetseite hat ihre eigene Form, sie steht so in der App.
+- Lösung: Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12.
+- Erklärung: In einer Liste stehen alle Angaben in derselben Form.
+- Link: [../?via=tutor#einheitlich](../?via=tutor#einheitlich)
 
 ### Aufgabe liste-schreiben
 

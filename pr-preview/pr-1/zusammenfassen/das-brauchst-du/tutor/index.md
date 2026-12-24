@@ -46,7 +46,8 @@ Wiederholung vor dem Zusammenfassen.
 Eine **Inhaltsangabe** kennst du schon: im Präsens, ohne wörtliche Rede und ohne Meinung. Und zum **Aufbau von Sachtexten**
 gehören: Überschrift, Absätze, oft Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
 
-Kurztest: Welcher Satz passt in eine sachliche Wiedergabe?
-- Der Text erklärt, wie Bienen den Weg zu Futter beschreiben. ✓: Präsens, sachlich, keine Wertung.
-- Der Text erklärte, dass Bienen echt toll tanzen können.: Präteritum und „echt toll“ ist eine Wertung.
-- Ich finde, die Bienen machen das ziemlich schlau.: Die eigene Meinung gehört nicht hinein.
+Kurztest: Welcher Satz gehört in eine Inhaltsangabe?
+- Die Autorin fragt: „Warum heizen sich Städte so auf?“: Wörtliche Rede gehört nicht hinein.
+- Die Autorin erklärt, warum sich Städte aufheizen. ✓: Präsens, eigene Worte, keine Wertung.
+- Die Autorin erklärte, warum sich Städte aufheizen.: Die Zeitform ist das Präteritum.
+- Die Autorin erklärt gut, warum sich Städte aufheizen.: „gut“ ist eine Wertung.

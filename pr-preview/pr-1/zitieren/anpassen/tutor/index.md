@@ -66,6 +66,11 @@ Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“
 Angepasst: „Ohne Bestäubung wachsen […] weniger Früchte“ (Z. 26 f.).
 Mit Ergänzung: „Ohne Bestäubung wachsen an den Bäumen [der Obstbauern] weniger Früchte“ (Z. 26 f.).
 
+**Beispiel: Zitat im Zitat und Auslassung**
+
+„Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
+Und ja, du darfst kürzen, mit […]: „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22).
+
 **Merke: So nicht**
 
 „Ohne Bestäubung wachsen an den Bäumen Früchte“ (Z. 26 f.). Das Wort „weniger“ fehlt ohne Kennzeichnung,
@@ -73,13 +78,21 @@ und der Satz sagt nun etwas anderes.
 
 ### Üben
 
-- Aufgabe `sinn-aendern` (unten)
-
 - Aufgabe `zeichen-zuordnen` (unten)
+
+- Aufgabe `sinn-aendern` (unten)
 
 - Aufgabe `sinn-waehlen` (unten)
 
 - Aufgabe `zitat-anpassen` (unten)
+
+### Aufgabe zeichen-zuordnen
+
+- Aufgabe: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Du lässt mitten im Zitat drei Wörter weg – […]; Du erklärst, wer mit „er“ gemeint ist – [Frisch] direkt nach „er“; Im zitierten Satz stehen selbst Anführungszeichen – ‚…‘ innen
+- Erklärung: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
+- Link: [../?via=tutor#zeichen-zuordnen](../?via=tutor#zeichen-zuordnen)
 
 ### Aufgabe sinn-aendern
 
@@ -94,25 +107,17 @@ und der Satz sagt nun etwas anderes.
 - Erklärung: Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern.
 - Link: [../?via=tutor#sinn-aendern](../?via=tutor#sinn-aendern)
 
-### Aufgabe zeichen-zuordnen
-
-- Aufgabe: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Du lässt mitten im Zitat drei Wörter weg – […]; Du erklärst, wer mit „er“ gemeint ist – [Frisch] direkt nach „er“; Im zitierten Satz stehen selbst Anführungszeichen – ‚…‘ innen
-- Erklärung: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
-- Link: [../?via=tutor#zeichen-zuordnen](../?via=tutor#zeichen-zuordnen)
-
 ### Aufgabe sinn-waehlen
 
-- Aufgabe: Im Original steht: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ Welche Kürzung ist ehrlich?
+- Aufgabe: Original (Z. 13 f.): „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“ Welche Kürzung ist ehrlich?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ „Bei […] Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.). – Ohne „weiteren“ klingt es, als tanze die Biene so bei allen Zielen. Der Sinn ist verändert.
-  - ✗ „Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.). – Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben.
-  - ✗ „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 8–10). – Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
-  - ✓ „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin. – Die Bedingung bleibt erhalten, die Lücke ist gekennzeichnet, der eigene Satz führt das Zitat weiter.
-- Lösung: „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.
-- Erklärung: Eine Kürzung ist nur dann in Ordnung, wenn der Leser das Gleiche versteht wie beim Original.
+  - ✗ „Läuft die Biene auf der Wabe […], heißt das: Fliegt in Richtung der Sonne“ – Die Bedingung „senkrecht nach oben“ fehlt. Jetzt gilt es für jeden Lauf.
+  - ✓ „Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“ – Nur „auf der Wabe“ fehlt, gekennzeichnet, der Sinn bleibt.
+  - ✗ „Läuft die Biene senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“ – Die Auslassung ist nicht gekennzeichnet.
+  - ✗ „Läuft die Biene nach oben, [fliegt sie] in Richtung der Sonne“ – Wörter wurden ersetzt und fehlen ohne […]. Außerdem fliegt nicht diese Biene.
+- Lösung: „Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“
+- Erklärung: Eine Kürzung ist nur in Ordnung, wenn man das Gleiche versteht wie beim Original.
 - Link: [../?via=tutor#sinn-waehlen](../?via=tutor#sinn-waehlen)
 
 ### Aufgabe zitat-anpassen

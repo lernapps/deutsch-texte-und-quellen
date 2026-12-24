@@ -46,7 +46,8 @@ Wiederholung vor dem Blick in den Feed.
 Zu **Privatsphäre im Netz** weißt du schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
 nicht automatisch der beste.
 
-Kurztest: Ein Treffer steht ganz oben. Was heißt das sicher?
-- Er steht oben, mehr nicht. Ob er gut ist, musst du prüfen. ✓: Die Reihenfolge ergibt sich aus Regeln, die du nicht kennst.
-- Er ist die verlässlichste Quelle, die es gibt.: Oben stehen auch Anzeigen und Seiten, die gut für Suchmaschinen gemacht sind.
-- Er ist wahr, sonst stünde er nicht dort.: Die Position prüft nicht den Inhalt.
+Kurztest: Zwei Personen suchen dasselbe Wort und sehen oben verschiedene Treffer. Was erklärt das am besten?
+- Eine der beiden hat sich beim Suchen vertippt: Es wurde dasselbe Wort gesucht.
+- Die Reihenfolge wird nach Regeln und Signalen berechnet ✓: Zum Beispiel Ort oder frühere Suchen.
+- Eine Suchmaschine würfelt die Reihenfolge jedes Mal: Sie folgt Regeln, die du nicht kennst.
+- Die Treffer oben sind für jede Person die wahrsten: Die Position prüft keinen Inhalt.

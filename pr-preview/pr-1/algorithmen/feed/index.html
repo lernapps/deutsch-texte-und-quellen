@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧algorithmen/feed/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"feed","title":"Wie ein Feed auswählt","exercises":[{"id":"ablauf-ordnen","section":"uebung","numbered":false},{"id":"feed-steuern","section":"uebung","numbered":true},{"id":"punkte-rechnen","section":"uebung","numbered":false},{"id":"was-ohne-like","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"algorithmen/feed/tutor/","markdown":"algorithmen/feed/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧algorithmen/feed/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"feed","title":"Wie ein Feed auswählt","exercises":[{"id":"ablauf-ordnen","section":"uebung","numbered":false},{"id":"was-ohne-like","section":"uebung","numbered":false},{"id":"punkte-rechnen","section":"uebung","numbered":false},{"id":"anteil-rechnen","section":"uebung","numbered":false},{"id":"feed-steuern","section":"uebung","numbered":true},{"id":"vorhersage-vergleich","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"algorithmen/feed/tutor/","markdown":"algorithmen/feed/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -98,7 +98,94 @@ Reaktionen ein Feed wird.</p></div>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"ablauf-ordnen","text":"So entsteht der nächste Feed. Ordne die Schritte.","explanation":"Aus Reaktionen werden Punkte, aus Punkten wird die Auswahl.","links":[],"type":"ordering","items":["Du reagierst auf Beiträge.","Jede Reaktion gibt oder nimmt Punkte.","Aus den Punkten je Thema ergibt sich sein Anteil am Feed.","Die nächsten Beiträge werden nach diesen Anteilen ausgewählt."]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="0fb2c5e0" data-block-type="vue-component" data-block-order="6">
+<div class="explainer-block" data-block="uebung/2" data-block-id="dbb2028f" data-block-type="single-choice" data-block-order="6">
+<div class="explainer-exercise explainer-question" id="was-ohne-like">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-was-ohne-like" data-id="was-ohne-like" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?</legend>
+<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="0"> <span>Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.</span></label>
+<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="1"> <span>Nichts, weil ohne Likes gar nichts gezählt wird.</span></label>
+<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="2"> <span>Das Thema Tiere verschwindet, weil du nichts bewertest.</span></label>
+<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="3"> <span>Alle Themen bekommen gleich viele Punkte dazu.</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nichts, weil ohne Likes gar nichts gezählt wird.</strong></p><p>Die Regel zählt auch das Ansehen.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Das Thema Tiere verschwindet, weil du nichts bewertest.</strong></p><p>Überspringen senkt Punkte, Ansehen erhöht sie.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Alle Themen bekommen gleich viele Punkte dazu.</strong></p><p>Punkte gibt es nur für das Thema, auf das du reagierst.</p></li>
+</ul>
+<p class="question-explanation">Auch Verweildauer ist ein Signal.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.</p></li>
+<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nichts, weil ohne Likes gar nichts gezählt wird.</strong></p><p>Die Regel zählt auch das Ansehen.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Das Thema Tiere verschwindet, weil du nichts bewertest.</strong></p><p>Überspringen senkt Punkte, Ansehen erhöht sie.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Alle Themen bekommen gleich viele Punkte dazu.</strong></p><p>Punkte gibt es nur für das Thema, auf das du reagierst.</p></li>
+</ul>
+<p class="question-explanation">Auch Verweildauer ist ein Signal.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-ohne-like","text":"Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?","explanation":"Auch Verweildauer ist ein Signal.","links":[],"type":"single-choice","options":[{"text":"Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.","correct":true,"info":"Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden."},{"text":"Nichts, weil ohne Likes gar nichts gezählt wird.","correct":false,"info":"Die Regel zählt auch das Ansehen."},{"text":"Das Thema Tiere verschwindet, weil du nichts bewertest.","correct":false,"info":"Überspringen senkt Punkte, Ansehen erhöht sie."},{"text":"Alle Themen bekommen gleich viele Punkte dazu.","correct":false,"info":"Punkte gibt es nur für das Thema, auf das du reagierst."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="391aed53" data-block-type="number" data-block-order="7">
+<div class="explainer-exercise explainer-question" id="punkte-rechnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-punkte-rechnen" data-id="punkte-rechnen" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen.
+Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
+</legend>
+<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-punkte-rechnen">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 5</p>
+<p class="question-explanation">2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 5</p>
+<p class="question-explanation">2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"punkte-rechnen","text":"Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen.\nWie viele Punkte hat Musik danach? Denk an die Untergrenze.\n","explanation":"2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.","links":[],"type":"number","answer":5,"tolerance":0,"mistakes":[{"answer":4,"message":"Ein Thema hat nie weniger als 1 Punkt. Rechne Schritt für Schritt."},{"answer":6,"message":"Überspringen kostet 1 Punkt, solange mehr als 1 übrig ist."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="20bd0642" data-block-type="number" data-block-order="8">
+<div class="explainer-exercise explainer-question" id="anteil-rechnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-anteil-rechnen" data-id="anteil-rechnen" data-type="number">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Punkte: Tiere 8, Sport 3, Kochen 1, Musik 4. Wie viele der nächsten 10 Beiträge sind Tierbeiträge?</legend>
+<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-anteil-rechnen">  </label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> 5</p>
+<p class="question-explanation">Zusammen 16 Punkte, Tiere hat die Hälfte, also 5 von 10.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> 5</p>
+<p class="question-explanation">Zusammen 16 Punkte, Tiere hat die Hälfte, also 5 von 10.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"anteil-rechnen","text":"Punkte: Tiere 8, Sport 3, Kochen 1, Musik 4. Wie viele der nächsten 10 Beiträge sind Tierbeiträge?","explanation":"Zusammen 16 Punkte, Tiere hat die Hälfte, also 5 von 10.","links":[],"type":"number","answer":5,"tolerance":0,"mistakes":[{"answer":8,"message":"Das sind die Punkte, nicht der Anteil."},{"answer":4,"message":"Zähle zuerst alle Punkte zusammen."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/5" data-block-id="0fb2c5e0" data-block-type="vue-component" data-block-order="9">
 <div class="explainer-component" id="feed-steuern" data-component="FeedSimulator" data-island="feed-steuern-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -664,67 +751,41 @@ Reaktionen ein Feed wird.</p></div>
 <script type="application/json" class="explainer-component-props">{"themen":[{"id":"tiere","name":"Tiere"},{"id":"sport","name":"Sport"},{"id":"kochen","name":"Kochen"},{"id":"musik","name":"Musik"}],"beitraege":[{"id":"t1","thema":"tiere","titel":"Ein Lama trägt eine Sonnenbrille und spielt Gitarre."},{"id":"t2","thema":"tiere","titel":"Junge Biber bauen ihren ersten Damm."},{"id":"t3","thema":"tiere","titel":"So erkennst du eine Honigbiene."},{"id":"s1","thema":"sport","titel":"Trickschuss vom Dach in den Korb."},{"id":"s2","thema":"sport","titel":"Die besten Dehnübungen vor dem Lauf."},{"id":"k1","thema":"kochen","titel":"Pfannkuchen in drei Zutaten."},{"id":"k2","thema":"kochen","titel":"Nudelsoße aus dem Vorrat."},{"id":"m1","thema":"musik","titel":"Gitarre lernen: die ersten drei Griffe."},{"id":"m2","thema":"musik","titel":"Schulband probt im Keller."}],"profile":[{"id":"mara","name":"Mara","beschreibung":"Mara liebt Tiere und gibt ihnen Likes. Sport sieht sie bis zum Ende an. Kochen und Musik überspringt sie.","tiere":"like","sport":"ansehen","kochen":"ueberspringen","musik":"ueberspringen"},{"id":"jonas","name":"Jonas","beschreibung":"Jonas gibt Musik Likes. Tiere sieht er bis zum Ende an. Sport und Kochen überspringt er.","tiere":"ansehen","sport":"ueberspringen","kochen":"ueberspringen","musik":"like"},{"id":"leyla","name":"Leyla","beschreibung":"Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie.","tiere":"ueberspringen","sport":"ansehen","kochen":"like","musik":"ansehen"},{"id":"tim","name":"Tim","beschreibung":"Tim gibt Sport Likes. Kochen sieht er bis zum Ende an. Tiere und Musik überspringt er.","tiere":"ueberspringen","sport":"like","kochen":"ansehen","musik":"ueberspringen"}],"texte":{"auftrag":"Spiel diese Person nach:","regel":"Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1.","like":"Like","ansehen":"ansehen","ueberspringen":"überspringen","vorhersage":"Welches Thema kommt danach am häufigsten?","nachher":"nach deinen Reaktionen","vorher":"vorher","danach":"So sieht der Feed danach aus (10 neue Beiträge):","thema":"Thema","gewicht":"Punkte","anteil":"Beiträge","unbeantwortet":"Reagiere auf jeden Beitrag und tippe deine Vorhersage an.","falschReaktion":"Schau noch einmal auf die Person: Wie reagiert sie auf „{titel}“?","falschVorhersage":"Deine Reaktionen passen. Zähle die Punkte je Thema: Wer hat die meisten?","hinweisEcht":"Echte Plattformen nutzen viel mehr Signale als diese drei und sagen nicht, nach welchen Regeln sie rechnen."}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="391aed53" data-block-type="number" data-block-order="7">
-<div class="explainer-exercise explainer-question" id="punkte-rechnen">
+<div class="explainer-block" data-block="uebung/6" data-block-id="22162add" data-block-type="single-choice" data-block-order="10">
+<div class="explainer-exercise explainer-question" id="vorhersage-vergleich">
 <p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-punkte-rechnen" data-id="punkte-rechnen" data-type="number">
+<div class="question" id="frage-vorhersage-vergleich" data-id="vorhersage-vergleich" data-type="single-choice">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen.
-Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
-</legend>
-<label class="question-number">Deine Antwort <input type="text" inputmode="decimal" autocomplete="off" name="frage-punkte-rechnen">  </label>
-</fieldset>
-<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
-<div class="question-reveal" hidden>
-<p><strong>Richtige Antwort:</strong> 5</p>
-<p class="question-explanation">2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.</p>
-</div>
-<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
-</form>
-</div>
-<details class="explainer-solution"><summary>Lösung</summary>
-<p><strong>Richtige Antwort:</strong> 5</p>
-<p class="question-explanation">2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.</p>
-</details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"punkte-rechnen","text":"Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen.\nWie viele Punkte hat Musik danach? Denk an die Untergrenze.\n","explanation":"2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.","links":[],"type":"number","answer":5,"tolerance":0,"mistakes":[{"answer":4,"message":"Ein Thema hat nie weniger als 1 Punkt. Rechne Schritt für Schritt."},{"answer":6,"message":"Überspringen kostet 1 Punkt, solange mehr als 1 übrig ist."}]},"rendered":{}}</script>
-</div>
-</div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="dbb2028f" data-block-type="single-choice" data-block-order="8">
-<div class="explainer-exercise explainer-question" id="was-ohne-like">
-<p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-was-ohne-like" data-id="was-ohne-like" data-type="single-choice">
-<form class="question-form" novalidate>
-<fieldset>
-<legend class="question-text">Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?</legend>
-<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="0"> <span>Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.</span></label>
-<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="1"> <span>Nichts, weil ohne Likes gar nichts gezählt wird.</span></label>
-<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="2"> <span>Das Thema Tiere verschwindet, weil du nichts bewertest.</span></label>
-<label class="question-option"><input type="radio" name="frage-was-ohne-like" value="3"> <span>Alle Themen bekommen gleich viele Punkte dazu.</span></label>
+<legend class="question-text">Mara gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Jonas sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.</legend>
+<label class="question-option"><input type="radio" name="frage-vorhersage-vergleich" value="2"> <span>Bei beiden gleich viele Punkte</span></label>
+<label class="question-option"><input type="radio" name="frage-vorhersage-vergleich" value="0"> <span>Bei Mara, denn ein Like zählt am meisten</span></label>
+<label class="question-option"><input type="radio" name="frage-vorhersage-vergleich" value="3"> <span>Bei beiden bleibt nur 1 Punkt</span></label>
+<label class="question-option"><input type="radio" name="frage-vorhersage-vergleich" value="1"> <span>Bei Jonas, mit 6 gegen 2 Punkte</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nichts, weil ohne Likes gar nichts gezählt wird.</strong></p><p>Die Regel zählt auch das Ansehen.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Das Thema Tiere verschwindet, weil du nichts bewertest.</strong></p><p>Überspringen senkt Punkte, Ansehen erhöht sie.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Alle Themen bekommen gleich viele Punkte dazu.</strong></p><p>Punkte gibt es nur für das Thema, auf das du reagierst.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Bei beiden gleich viele Punkte</strong></p><p>Rechne Schritt für Schritt.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Bei Mara, denn ein Like zählt am meisten</strong></p><p>2 + 3 − 3 ergibt 2.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Bei beiden bleibt nur 1 Punkt</strong></p><p>Keiner fällt so tief.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Bei Jonas, mit 6 gegen 2 Punkte</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Viermal Ansehen summiert sich, das Überspringen frisst das Like auf.</p></li>
 </ul>
-<p class="question-explanation">Auch Verweildauer ist ein Signal.</p>
+<p class="question-explanation">Viele kleine Signale können ein großes übertreffen.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
-<li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.</p></li>
-<li class="question-info" data-option="1"><p class="question-info-head"><strong>Nichts, weil ohne Likes gar nichts gezählt wird.</strong></p><p>Die Regel zählt auch das Ansehen.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Das Thema Tiere verschwindet, weil du nichts bewertest.</strong></p><p>Überspringen senkt Punkte, Ansehen erhöht sie.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Alle Themen bekommen gleich viele Punkte dazu.</strong></p><p>Punkte gibt es nur für das Thema, auf das du reagierst.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Bei beiden gleich viele Punkte</strong></p><p>Rechne Schritt für Schritt.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Bei Mara, denn ein Like zählt am meisten</strong></p><p>2 + 3 − 3 ergibt 2.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Bei beiden bleibt nur 1 Punkt</strong></p><p>Keiner fällt so tief.</p></li>
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Bei Jonas, mit 6 gegen 2 Punkte</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Viermal Ansehen summiert sich, das Überspringen frisst das Like auf.</p></li>
 </ul>
-<p class="question-explanation">Auch Verweildauer ist ein Signal.</p>
+<p class="question-explanation">Viele kleine Signale können ein großes übertreffen.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"was-ohne-like","text":"Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?","explanation":"Auch Verweildauer ist ein Signal.","links":[],"type":"single-choice","options":[{"text":"Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.","correct":true,"info":"Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden."},{"text":"Nichts, weil ohne Likes gar nichts gezählt wird.","correct":false,"info":"Die Regel zählt auch das Ansehen."},{"text":"Das Thema Tiere verschwindet, weil du nichts bewertest.","correct":false,"info":"Überspringen senkt Punkte, Ansehen erhöht sie."},{"text":"Alle Themen bekommen gleich viele Punkte dazu.","correct":false,"info":"Punkte gibt es nur für das Thema, auf das du reagierst."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"vorhersage-vergleich","text":"Mara gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Jonas sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.","explanation":"Viele kleine Signale können ein großes übertreffen.","links":[],"type":"single-choice","options":[{"text":"Bei Mara, denn ein Like zählt am meisten","correct":false,"info":"2 + 3 − 3 ergibt 2."},{"text":"Bei Jonas, mit 6 gegen 2 Punkte","correct":true,"info":"Viermal Ansehen summiert sich, das Überspringen frisst das Like auf."},{"text":"Bei beiden gleich viele Punkte","correct":false,"info":"Rechne Schritt für Schritt."},{"text":"Bei beiden bleibt nur 1 Punkt","correct":false,"info":"Keiner fällt so tief."}]},"rendered":{}}</script>
 </div>
 </div>
 </section>
@@ -769,7 +830,7 @@ Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"753f652","page":{"title":"Wie ein Feed auswählt","order":19}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"86ec014","page":{"title":"Wie ein Feed auswählt","order":19}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

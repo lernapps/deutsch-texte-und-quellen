@@ -54,6 +54,10 @@ Was für und was gegen Personalisierung spricht:
 - neue Dinge entdecken, die zu dir passen | man bleibt länger als geplant
 - weniger Unpassendes | andere Sichtweisen kommen seltener vor
 
+**Merke: Das kannst du tun**
+
+Selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine Zeitgrenze setzen.
+
 - **Personalisierung**: Der Feed wird auf eine Person zugeschnitten: Aus ihren Reaktionen wird ausgewählt, was sie als Nächstes sieht.
 
 **Merke: „Filterblase“**
@@ -65,9 +69,9 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 - Aufgabe `vor-nachteil` (unten)
 
-- Aufgabe `blase-bewiesen` (unten)
-
 - Aufgabe `gegensteuern` (unten)
+
+- Aufgabe `blase-bewiesen` (unten)
 
 - Aufgabe `erklaeren-und-abwaegen` (unten)
 
@@ -75,11 +79,29 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 ### Aufgabe vor-nachteil
 
-- Aufgabe: Ordne jedem Beispiel zu, was es ist.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich finde schneller Videos zu meinem Hobby – ein Vorteil; Ich sehe fast nur noch eine Meinung – ein Nachteil; Ich suche selbst eine zweite Quelle – etwas, das ich tun kann
-- Erklärung: Vorteil, Nachteil und eigenes Handeln gehören zum Abwägen dazu.
+- Aufgabe: Lenas Feed zeigt seit Wochen nur Beiträge gegen Windräder. Sie schreibt ein Referat über Windkraft. Was ist das Problem, und was hilft?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Kein Problem, denn der Feed zeigt das Wichtigste – Er zeigt, worauf Lena reagiert hat.
+  - ✓ Andere Sichten fehlen: Sie sucht selbst eine zweite Quelle – So kommt sie an andere Argumente.
+  - ✗ Der Feed lügt, deshalb löscht sie am besten die App – Einseitig heißt nicht gelogen.
+  - ✗ Sie likt noch viel mehr Beiträge, dann wird die Auswahl ausgewogener – Damit verstärkt sie das, was schon kommt.
+- Lösung: Andere Sichten fehlen: Sie sucht selbst eine zweite Quelle
+- Erklärung: Was der Feed auswählt, ist nicht alles, was es gibt.
 - Link: [../?via=tutor#vor-nachteil](../?via=tutor#vor-nachteil)
+
+### Aufgabe gegensteuern
+
+- Aufgabe: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Selbst gezielt eine andere, verlässliche Quelle aufsuchen. – Du entscheidest dann selbst, was du liest.
+  - ✗ Den Feed neu laden und alles noch einmal in Ruhe durchsehen. – Die Punkte bleiben gleich, also auch die Auswahl.
+  - ✗ Nur noch ansehen, was Freunde mit dir teilen. – Freunde sehen die Dinge oft ähnlich.
+  - ✗ Die App löschen und gar nichts mehr dazu lesen. – Dein Bild wird dadurch nicht breiter.
+- Lösung: Selbst gezielt eine andere, verlässliche Quelle aufsuchen.
+- Erklärung: Wer selbst sucht, verlässt die Auswahl des Feeds.
+- Link: [../?via=tutor#gegensteuern](../?via=tutor#gegensteuern)
 
 ### Aufgabe blase-bewiesen
 
@@ -93,19 +115,6 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 - Lösung: Ein einzelner Feed belegt nichts über alle Menschen
 - Erklärung: Starke Behauptungen brauchen mehr als eine eigene Beobachtung.
 - Link: [../?via=tutor#blase-bewiesen](../?via=tutor#blase-bewiesen)
-
-### Aufgabe gegensteuern
-
-- Aufgabe: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Selbst gezielt eine andere, verlässliche Quelle aufsuchen. – Du entscheidest dann selbst, was du liest.
-  - ✗ Mehr Beiträge derselben Art liken und so weiterschauen. – Damit verstärkst du das, was schon kommt.
-  - ✗ Die App öfter am Abend öffnen und länger dabeibleiben. – Mehr Zeit liefert mehr Signale in dieselbe Richtung.
-  - ✗ Alle Beiträge mit anderer Meinung sofort wegwischen. – Dann kommen andere Sichten noch seltener.
-- Lösung: Selbst gezielt eine andere, verlässliche Quelle aufsuchen.
-- Erklärung: Wer selbst sucht, verlässt die Auswahl des Feeds.
-- Link: [../?via=tutor#gegensteuern](../?via=tutor#gegensteuern)
 
 ### Aufgabe erklaeren-und-abwaegen
 
@@ -143,6 +152,6 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
   - P3 (Inhalt) Die Quellenangabe nennt, was man zum Finden braucht. Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
   - P4 (Inhalt) Mein Urteil passt zu den Belegen. Quelle: [/falschmeldungen/falsch-meinung-unbestaetigt/#regel](../../../falschmeldungen/falsch-meinung-unbestaetigt/#regel)
   - P5 (Inhalt) Ich erkläre, dass Reaktionen auf solche Beiträge ihnen Punkte geben. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
-- Musterantwort: Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis 10 Stunden (vgl. Z. 14 f.). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“ (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. 2026. Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche Beiträge ansieht oder liket, gibt dem Thema Punkte.
+- Musterantwort: Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis 10 Stunden (vgl. Z. 12–14). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“ (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: Tag, an dem du liest). Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche Beiträge ansieht oder likt, gibt dem Thema Punkte.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#alles-zusammen](../?via=tutor#alles-zusammen)

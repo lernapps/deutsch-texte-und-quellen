@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?kern-markieren=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?saetze-sortieren=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/zusammenfassen/kernaussagen/?kern-markieren=12&via=tutor#kern-markieren`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/zusammenfassen/kernaussagen/?saetze-sortieren=12&via=tutor#saetze-sortieren`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -53,39 +53,31 @@ Was bleibt, was fällt weg:
 - Art | Gehört hinein?
 - Kernaussage | ja: ohne sie versteht man den Text nicht
 - Beispiel | meist nein: es zeigt nur eine Aussage
-- Einzelheit | nein: Zahlen und Namen ohne Bedeutung für den Kern
+- Einzelheit | nein: Zahlen, Namen und genaue Beschreibungen, die der Kern nicht braucht
 - eigene Wertung | nein: sie steht nicht im Text
 
 ### Üben
 
-- Aufgabe `weglassfrage` (unten)
-
-- Aufgabe `kern-markieren` (unten)
+- Aufgabe `weglassen` (unten)
 
 - Aufgabe `saetze-sortieren` (unten)
 
-- Aufgabe `weglassen` (unten)
+- Aufgabe `kern-markieren` (unten)
 
-### Aufgabe weglassfrage
+- Aufgabe `fassung-vergleich` (unten)
 
-- Aufgabe: Wenn man den Text auch ohne einen Satz noch versteht, gehört dieser Satz eher nicht in die Zusammenfassung.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Genau das prüft die Weglassfrage.
-- Link: [../?via=tutor#weglassfrage](../?via=tutor#weglassfrage)
+### Aufgabe weglassen
 
-### Aufgabe kern-markieren
-
-- Was zu tun ist: Die Lernenden lesen einen Text und markieren die Stellen, die der Auftrag verlangt.
-- Antwortformat: Eine Liste von Markierungen, jede mit dem ersten und dem letzten Wort im Text.
-- Was als richtig zählt: Jede Lösungsstelle ist zum größten Teil markiert, und jede Markierung gehört zu einer Lösungsstelle. Die Ränder dürfen etwas abweichen.
-- Typische Fehler (die Meldung der App passt zu einem davon):
-  - F1: Es fehlt mindestens eine Stelle: die Markierung ist zu kurz oder fehlt ganz.
-  - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
-- Link zu Nummer n: `../?kern-markieren=n&via=tutor#kern-markieren`
-- Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Dritter Absatz: Was verrät der Tanz über das Ziel? Markiere die zwei Angaben einzeln. Honigbienen sammeln Nektar und Pollen. Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie einen Rundtanz. Er zeigt: Es gibt in der Nähe etwas zu holen. Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne. Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie. Entschlüsselt hat diesen Code der Forscher Karl von Frisch. Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis. Auch für Obstbauern sind Bienen wichtig. Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume. Ohne Bestäubung wachsen an den Bäumen weniger Früchte. → Lösung: - Z. 11–12: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel,“ - Z. 15–16: „Je weiter das Ziel ist, desto länger dauert das Wackeln“
-  - Nr. 2: Wann tanzt die Biene welchen Tanz? Markiere zwei Stellen einzeln, je eine für jeden Tanz. Honigbienen sammeln Nektar und Pollen. Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie einen Rundtanz. Er zeigt: Es gibt in der Nähe etwas zu holen. Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne. Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie. Entschlüsselt hat diesen Code der Forscher Karl von Frisch. Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis. Auch für Obstbauern sind Bienen wichtig. Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume. Ohne Bestäubung wachsen an den Bäumen weniger Früchte. → Lösung: - Z. 6–7: „Liegt das Futter nah, tanzt sie einen Rundtanz.“ - Z. 8–9: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“
+- Aufgabe: Vier Stellen aus dem Bienentext. Welche kannst du streichen, ohne dass man den Code nicht mehr versteht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“ – Das ist die Regel für die Richtung.
+  - ✓ „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“ – Das ist ein Beispiel für den Satz davor.
+  - ✗ „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“ – Das ist die Regel für die Entfernung.
+  - ✗ „Liegt das Futter nah, tanzt sie einen Rundtanz. Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ – Das sagt, wann welcher Tanz kommt, also gehört es hinein.
+- Lösung: „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“
+- Erklärung: Beispiele zeigen eine Regel nur. Die Regel bleibt.
+- Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
 
 ### Aufgabe saetze-sortieren
 
@@ -146,18 +138,30 @@ Was bleibt, was fällt weg:
   - Nr. 48: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Bienen teilen durch Tanzen mit, wo Futter liegt. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Zum Glück sorgen Bienen dafür, dass wir Obst haben. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Lösung: - Bienen teilen durch Tanzen mit, wo Futter liegt. → Kernaussage - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage
   - Nr. 49: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Es ist beeindruckend, wie klug Bienen sind. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → Lösung: - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung
   - Nr. 50: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Es ist beeindruckend, wie klug Bienen sind. - Zum Glück sorgen Bienen dafür, dass wir Obst haben. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Lösung: - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit
-  - Nr. 51: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Zum Glück sorgen Bienen dafür, dass wir Obst haben. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Es ist beeindruckend, wie klug Bienen sind. - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Lösung: - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage
-- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 50 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe weglassen
+### Aufgabe kern-markieren
 
-- Aufgabe: Welchen Satz kannst du in der Zusammenfassung am ehesten weglassen?
+- Was zu tun ist: Die Lernenden lesen einen Text und markieren die Stellen, die der Auftrag verlangt.
+- Antwortformat: Eine Liste von Markierungen, jede mit dem ersten und dem letzten Wort im Text.
+- Was als richtig zählt: Jede Lösungsstelle ist zum größten Teil markiert, und jede Markierung gehört zu einer Lösungsstelle. Die Ränder dürfen etwas abweichen.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Es fehlt mindestens eine Stelle: die Markierung ist zu kurz oder fehlt ganz.
+  - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
+- Link zu Nummer n: `../?kern-markieren=n&via=tutor#kern-markieren`
+- Aufgaben nach Nummer, mit Lösung:
+  - Nr. 1: Dritter Absatz: Was verrät der Tanz über das Ziel? Markiere die zwei Angaben einzeln. Honigbienen sammeln Nektar und Pollen. Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie einen Rundtanz. Er zeigt: Es gibt in der Nähe etwas zu holen. Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne. Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie. Entschlüsselt hat diesen Code der Forscher Karl von Frisch. Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis. Auch für Obstbauern sind Bienen wichtig. Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume. Ohne Bestäubung wachsen an den Bäumen weniger Früchte. → Lösung: - Z. 11–12: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel,“ - Z. 15–16: „Je weiter das Ziel ist, desto länger dauert das Wackeln“
+  - Nr. 2: Wann tanzt die Biene welchen Tanz? Markiere zwei Stellen einzeln, je eine für jeden Tanz. Honigbienen sammeln Nektar und Pollen. Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie einen Rundtanz. Er zeigt: Es gibt in der Nähe etwas zu holen. Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne. Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie. Entschlüsselt hat diesen Code der Forscher Karl von Frisch. Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis. Auch für Obstbauern sind Bienen wichtig. Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume. Ohne Bestäubung wachsen an den Bäumen weniger Früchte. → Lösung: - Z. 6–7: „Liegt das Futter nah, tanzt sie einen Rundtanz.“ - Z. 8–9: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“
+
+### Aufgabe fassung-vergleich
+
+- Aufgabe: Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sammlerinnen teilen anderen Bienen durch Tanzen mit, wo Futter liegt. – Das ist der Kern des ganzen Textes.
-  - ✗ Die Art des Tanzes hängt davon ab, wie weit das Futter entfernt ist. – Ohne diesen Satz versteht man den Tanz nicht.
-  - ✓ Karl von Frisch erhielt 1973 zusammen mit zwei anderen den Nobelpreis. – Das ist eine Einzelheit. Der Text bleibt auch ohne sie verständlich.
-  - ✗ Die Laufrichtung zeigt, in welchem Winkel zur Sonne das Ziel liegt. – Das ist eine zentrale Information über den Code.
-- Lösung: Karl von Frisch erhielt 1973 zusammen mit zwei anderen den Nobelpreis.
-- Erklärung: Zahlen, Namen und Ehrungen lassen sich oft weglassen, ohne dass der Kern verloren geht.
-- Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
+  - ✗ noch mehr Namen und Jahreszahlen – B hat schon zu viele Einzelheiten.
+  - ✓ die Kernaussage, was der Tanz bedeutet – Ohne sie weiß man nicht, wozu die Bienen tanzen.
+  - ✗ eine eigene Meinung zum Tanz – Meinung gehört nicht hinein.
+  - ✗ eine wörtliche Stelle aus dem Text – Eine Zusammenfassung steht in eigenen Worten.
+- Lösung: die Kernaussage, was der Tanz bedeutet
+- Erklärung: Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes.
+- Link: [../?via=tutor#fassung-vergleich](../?via=tutor#fassung-vergleich)

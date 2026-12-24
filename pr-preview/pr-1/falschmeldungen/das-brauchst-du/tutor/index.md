@@ -46,7 +46,8 @@ Wiederholung vor dem Prüfen von Meldungen.
 **Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und bei **Nachricht und Kommentar** weißt du:
 Die Nachricht berichtet, der Kommentar bewertet.
 
-Kurztest: „Ich finde, der Nachtbus ist eine tolle Idee.“ Was ist das?
-- Eine Meinung, wie sie in einem Kommentar steht. ✓: „Ich finde … toll“ bewertet.
-- Eine Nachricht, weil es um eine Buslinie geht.: Das Thema macht noch keine Nachricht.
-- Ein Beleg, weil jemand etwas dazu sagt.: Eine Meinung belegt nichts.
+Kurztest: „Der neue Nachtbus fährt ab Montag. Endlich hat die Stadt einmal etwas richtig gemacht.“ Was trifft zu?
+- Beides ist eine Nachricht, weil es um Tatsachen geht: Der zweite Satz bewertet.
+- Der erste Satz berichtet, der zweite kommentiert ✓: Den Start kann man prüfen, „richtig gemacht“ ist eine Meinung.
+- Beides ist ein Kommentar, weil „endlich“ folgt: Der erste Satz bleibt ein Bericht.
+- Der zweite Satz belegt, was der erste behauptet: Eine Meinung belegt nichts.

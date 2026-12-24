@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧algorithmen/profil-und-werbung/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"profil-und-werbung","title":"Profil und Werbung","exercises":[{"id":"vermutung-sicher","section":"uebung","numbered":false},{"id":"signal-schluss","section":"uebung","numbered":false},{"id":"treffer-sortieren","section":"uebung","numbered":true},{"id":"signale-waehlen","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"algorithmen/profil-und-werbung/tutor/","markdown":"algorithmen/profil-und-werbung/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧algorithmen/profil-und-werbung/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"profil-und-werbung","title":"Profil und Werbung","exercises":[{"id":"signal-schluss","section":"uebung","numbered":false},{"id":"signale-waehlen","section":"uebung","numbered":false},{"id":"vermutung-sicher","section":"uebung","numbered":false},{"id":"treffer-sortieren","section":"uebung","numbered":true}],"sections":["regel","uebung"]},"tutor":"algorithmen/profil-und-werbung/tutor/","markdown":"algorithmen/profil-und-werbung/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -64,558 +64,37 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="569d3a72" data-block-type="true-false" data-block-order="4">
-<div class="explainer-exercise explainer-question" id="vermutung-sicher">
-<p class="explainer-exercise-label">Aufgabe</p>
-<div class="question" id="frage-vermutung-sicher" data-id="vermutung-sicher" data-type="true-false">
-<form class="question-form" novalidate>
-<fieldset>
-<legend class="question-text">Ein Nutzerprofil weiß sicher, was du magst.</legend>
-<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="true"> <span>Stimmt</span></label>
-<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="false"> <span>Stimmt nicht</span></label>
-</fieldset>
-<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
-<div class="question-reveal" hidden>
-<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
-<p class="question-explanation">Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.</p>
-</div>
-<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
-</form>
-</div>
-<details class="explainer-solution"><summary>Lösung</summary>
-<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
-<p class="question-explanation">Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.</p>
-</details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"vermutung-sicher","text":"Ein Nutzerprofil weiß sicher, was du magst.","explanation":"Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
-</div>
-</div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="b19e7f41" data-block-type="matching" data-block-order="5">
+<div class="explainer-block" data-block="uebung/1" data-block-id="fa6c2eb4" data-block-type="matching" data-block-order="4">
 <div class="explainer-exercise explainer-question" id="signal-schluss">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-signal-schluss" data-id="signal-schluss" data-type="matching">
 <form class="question-form" novalidate>
 <fieldset>
-<legend class="question-text">Was könnte ein Dienst aus diesem Signal vermuten?</legend>
+<legend class="question-text">Welches Signal aus der Tabelle entsteht?</legend>
 <p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
 <ul class="question-pairs">
-<li><label><span>Du suchst oft nach Wanderwegen</span> <select name="frage-signal-schluss-0" data-left="0"><option value="">bitte wählen</option><option value="0">Du interessierst dich für Ausflüge in die Natur</option><option value="3">Du kannst sicher nicht kochen</option><option value="2">Du bist zu dieser Zeit wach</option><option value="1">Kochen fesselt dich gerade</option></select></label></li>
-<li><label><span>Du bleibst lange bei Kochvideos</span> <select name="frage-signal-schluss-1" data-left="1"><option value="">bitte wählen</option><option value="0">Du interessierst dich für Ausflüge in die Natur</option><option value="3">Du kannst sicher nicht kochen</option><option value="2">Du bist zu dieser Zeit wach</option><option value="1">Kochen fesselt dich gerade</option></select></label></li>
-<li><label><span>Du öffnest die App nachts um zwei</span> <select name="frage-signal-schluss-2" data-left="2"><option value="">bitte wählen</option><option value="0">Du interessierst dich für Ausflüge in die Natur</option><option value="3">Du kannst sicher nicht kochen</option><option value="2">Du bist zu dieser Zeit wach</option><option value="1">Kochen fesselt dich gerade</option></select></label></li>
+<li><label><span>Du schaust ein Video dreimal hintereinander</span> <select name="frage-signal-schluss-0" data-left="0"><option value="">bitte wählen</option><option value="4">kein Signal</option><option value="0">Verweildauer</option><option value="2">Ort und Uhrzeit</option><option value="3">Suchbegriff</option><option value="1">Teilen</option></select></label></li>
+<li><label><span>Du schickst jemandem ein Rezept</span> <select name="frage-signal-schluss-1" data-left="1"><option value="">bitte wählen</option><option value="4">kein Signal</option><option value="0">Verweildauer</option><option value="2">Ort und Uhrzeit</option><option value="3">Suchbegriff</option><option value="1">Teilen</option></select></label></li>
+<li><label><span>Du öffnest die App jeden Morgen im Bus</span> <select name="frage-signal-schluss-2" data-left="2"><option value="">bitte wählen</option><option value="4">kein Signal</option><option value="0">Verweildauer</option><option value="2">Ort und Uhrzeit</option><option value="3">Suchbegriff</option><option value="1">Teilen</option></select></label></li>
+<li><label><span>Du tippst „Gitarre Anfänger“ ein</span> <select name="frage-signal-schluss-3" data-left="3"><option value="">bitte wählen</option><option value="4">kein Signal</option><option value="0">Verweildauer</option><option value="2">Ort und Uhrzeit</option><option value="3">Suchbegriff</option><option value="1">Teilen</option></select></label></li>
 </ul>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
-<p><strong>Richtige Antwort:</strong> Du suchst oft nach Wanderwegen – Du interessierst dich für Ausflüge in die Natur; Du bleibst lange bei Kochvideos – Kochen fesselt dich gerade; Du öffnest die App nachts um zwei – Du bist zu dieser Zeit wach</p>
-<p class="question-explanation">Es sind Vermutungen, sie können falsch sein.</p>
+<p><strong>Richtige Antwort:</strong> Du schaust ein Video dreimal hintereinander – Verweildauer; Du schickst jemandem ein Rezept – Teilen; Du öffnest die App jeden Morgen im Bus – Ort und Uhrzeit; Du tippst „Gitarre Anfänger“ ein – Suchbegriff</p>
+<p class="question-explanation">Jede Handlung in der App oder Suche kann ein Signal sein.</p>
 </div>
 <p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
 </form>
 </div>
 <details class="explainer-solution"><summary>Lösung</summary>
-<p><strong>Richtige Antwort:</strong> Du suchst oft nach Wanderwegen – Du interessierst dich für Ausflüge in die Natur; Du bleibst lange bei Kochvideos – Kochen fesselt dich gerade; Du öffnest die App nachts um zwei – Du bist zu dieser Zeit wach</p>
-<p class="question-explanation">Es sind Vermutungen, sie können falsch sein.</p>
+<p><strong>Richtige Antwort:</strong> Du schaust ein Video dreimal hintereinander – Verweildauer; Du schickst jemandem ein Rezept – Teilen; Du öffnest die App jeden Morgen im Bus – Ort und Uhrzeit; Du tippst „Gitarre Anfänger“ ein – Suchbegriff</p>
+<p class="question-explanation">Jede Handlung in der App oder Suche kann ein Signal sein.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"signal-schluss","text":"Was könnte ein Dienst aus diesem Signal vermuten?","explanation":"Es sind Vermutungen, sie können falsch sein.","links":[],"type":"matching","pairs":[{"left":"Du suchst oft nach Wanderwegen","right":"Du interessierst dich für Ausflüge in die Natur"},{"left":"Du bleibst lange bei Kochvideos","right":"Kochen fesselt dich gerade"},{"left":"Du öffnest die App nachts um zwei","right":"Du bist zu dieser Zeit wach"}],"distractors":["Du kannst sicher nicht kochen"]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"signal-schluss","text":"Welches Signal aus der Tabelle entsteht?","explanation":"Jede Handlung in der App oder Suche kann ein Signal sein.","links":[],"type":"matching","pairs":[{"left":"Du schaust ein Video dreimal hintereinander","right":"Verweildauer"},{"left":"Du schickst jemandem ein Rezept","right":"Teilen"},{"left":"Du öffnest die App jeden Morgen im Bus","right":"Ort und Uhrzeit"},{"left":"Du tippst „Gitarre Anfänger“ ein","right":"Suchbegriff"}],"distractors":["kein Signal"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="4539bb73" data-block-type="vue-component" data-block-order="6">
-<div class="explainer-component" id="treffer-sortieren" data-component="Sortieren" data-island="treffer-sortieren-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,67,68]" data-checked>
-<p class="explainer-exercise-label">Aufgabe</p>
-<p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
-<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="sortieren" data-v-a0498e38><p class="so-auftrag" data-v-a0498e38>Du suchst: Turnschuhe.</p><p class="so-frage" data-v-a0498e38>Anzeige oder normaler Treffer?</p><!--[--><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Wikipedia: Sportschuh – Aufbau und Geschichte</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-d" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-d" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>gesponsert · Die besten Laufschuhe für dich.</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-b" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-b" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Anzeige · Schuhwelt am Markt: heute Sonderverkauf.</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-f" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-f" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-c" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-c" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-e" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-e" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Fragenforum: Welche Schuhe tragt ihr beim Sport?</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-g" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-g" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><!--]--><!----></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
-<div class="explainer-nojs"><div class="explainer-described"><p class="explainer-task-number">Aufgabe Nr. 1</p><div class="explainer-task"><p>Du suchst: Turnschuhe.</p>
-<p>Anzeige · kein Werbeplatz</p>
-<ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte</li>
-<li>gesponsert · Die besten Laufschuhe für dich.</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf.</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport?</li>
-</ul></div><details class="explainer-solution"><summary>Lösung</summary><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></details></div></div>
-<p class="question-feedback" data-right="Richtig!" data-wrong="Leider nicht richtig." data-incomplete="Ordne jeden Treffer zu."></p>
-<div class="explainer-component-solution" hidden tabindex="-1"><p class="explainer-component-solution-label">Lösung</p><div class="explainer-component-solution-text"></div></div>
-<template class="explainer-component-solutions"><div data-number="1"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="2"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="3"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="4"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="5"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="6"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="7"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="8"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="9"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="10"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="11"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="12"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="13"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="14"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="15"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="16"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="17"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="18"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="19"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="20"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="21"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="22"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="23"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="24"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="25"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="26"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="27"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="28"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="29"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="30"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="31"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="32"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="33"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="34"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="35"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="36"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="37"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="38"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="39"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="40"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="41"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="42"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="43"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="44"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="45"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="46"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="47"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="48"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="49"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="50"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="51"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="52"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-</ul></div><div data-number="53"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="54"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="55"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="56"><ul>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-</ul></div><div data-number="57"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="58"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="59"><ul>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-</ul></div><div data-number="60"><ul>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="61"><ul>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div><div data-number="62"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="63"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="64"><ul>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-</ul></div><div data-number="65"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-</ul></div><div data-number="66"><ul>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-<li>gesponsert · Die besten Laufschuhe für dich. → Anzeige</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-</ul></div><div data-number="67"><ul>
-<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
-<li>Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige</li>
-<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
-<li>Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige</li>
-<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
-<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
-</ul></div></template>
-<script type="application/json" class="explainer-component-props">{"runden":[{"id":"turnschuhe","auftrag":"Du suchst: Turnschuhe.","faecher":[{"id":"anzeige","name":"Anzeige"},{"id":"treffer","name":"kein Werbeplatz"}],"karten":[{"id":"a","text":"Anzeige · Sneaker Flitz: jetzt 30 % günstiger.","fach":"anzeige","hinweis":"Steht „Anzeige“ oder „gesponsert“ dabei?"},{"id":"b","text":"gesponsert · Die besten Laufschuhe für dich.","fach":"anzeige","hinweis":"Was bedeutet „gesponsert“?","grenzfall":"„Gesponsert“ heißt: Dafür wurde bezahlt, auch wenn das Wort „Anzeige“ fehlt."},{"id":"c","text":"Turnschuhe richtig waschen – Anleitung vom Verbraucherrat","fach":"treffer","hinweis":"Ist hier etwas als bezahlt gekennzeichnet?"},{"id":"d","text":"Wikipedia: Sportschuh – Aufbau und Geschichte","fach":"treffer","hinweis":"Wirbt jemand für ein Produkt?"},{"id":"e","text":"Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)","fach":"treffer","hinweis":"Ist das als bezahlt gekennzeichnet?","grenzfall":"Ein Test ist kein Werbeplatz. Ob er unabhängig ist, prüfst du mit Wer und Wozu."},{"id":"f","text":"Anzeige · Schuhwelt am Markt: heute Sonderverkauf.","fach":"anzeige","hinweis":"Achte auf das erste Wort."},{"id":"g","text":"Fragenforum: Welche Schuhe tragt ihr beim Sport?","fach":"treffer","hinweis":"Steht „Anzeige“ dabei?"}]}],"anzahl":6,"texte":{"karte":"Anzeige oder normaler Treffer?","falsch":"Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}","unbeantwortet":"Ordne jeden Treffer zu.","grenzfall":"Grenzfall"}}</script>
-</div>
-</div>
-<div class="explainer-block" data-block="uebung/4" data-block-id="e552190d" data-block-type="multiple-choice" data-block-order="7">
+<div class="explainer-block" data-block="uebung/2" data-block-id="09fbf02a" data-block-type="multiple-choice" data-block-order="5">
 <div class="explainer-exercise explainer-question" id="signale-waehlen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-signale-waehlen" data-id="signale-waehlen" data-type="multiple-choice">
@@ -623,16 +102,16 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 <fieldset>
 <legend class="question-text">Du siehst plötzlich viele Anzeigen für Fahrräder. Welche Spuren könnten das ausgelöst haben?</legend>
 <label class="question-option"><input type="checkbox" name="frage-signale-waehlen" value="1"> <span>Du hast Videos über Radtouren lange angesehen.</span></label>
-<label class="question-option"><input type="checkbox" name="frage-signale-waehlen" value="2"> <span>Du hast ein Buch aus Papier im Regal gelesen.</span></label>
-<label class="question-option"><input type="checkbox" name="frage-signale-waehlen" value="3"> <span>Du warst mit dem Rad im Park, ohne Handy.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-signale-waehlen" value="2"> <span>Du hast im Unterricht ein Referat über Fahrräder gehalten.</span></label>
+<label class="question-option"><input type="checkbox" name="frage-signale-waehlen" value="3"> <span>Du hast in der App ein Fahrradvideo sofort übersprungen.</span></label>
 <label class="question-option"><input type="checkbox" name="frage-signale-waehlen" value="0"> <span>Du hast nach „Fahrrad reparieren“ gesucht.</span></label>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Du hast Videos über Radtouren lange angesehen.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Verweildauer ist ein Signal.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Du hast ein Buch aus Papier im Regal gelesen.</strong></p><p>Davon erfährt ein Online-Dienst nichts.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Du warst mit dem Rad im Park, ohne Handy.</strong></p><p>Ohne Gerät entsteht keine Spur für den Dienst.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Du hast im Unterricht ein Referat über Fahrräder gehalten.</strong></p><p>Das hinterlässt keine digitale Spur.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Du hast in der App ein Fahrradvideo sofort übersprungen.</strong></p><p>Das ist ein Signal, aber gegen das Thema.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Du hast nach „Fahrrad reparieren“ gesucht.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Suchbegriffe sind ein Signal.</p></li>
 </ul>
 <p class="question-explanation">Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.</p>
@@ -643,13 +122,547 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 <details class="explainer-solution"><summary>Lösung</summary>
 <ul class="question-infos">
 <li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Du hast Videos über Radtouren lange angesehen.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Die Verweildauer ist ein Signal.</p></li>
-<li class="question-info" data-option="2"><p class="question-info-head"><strong>Du hast ein Buch aus Papier im Regal gelesen.</strong></p><p>Davon erfährt ein Online-Dienst nichts.</p></li>
-<li class="question-info" data-option="3"><p class="question-info-head"><strong>Du warst mit dem Rad im Park, ohne Handy.</strong></p><p>Ohne Gerät entsteht keine Spur für den Dienst.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Du hast im Unterricht ein Referat über Fahrräder gehalten.</strong></p><p>Das hinterlässt keine digitale Spur.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Du hast in der App ein Fahrradvideo sofort übersprungen.</strong></p><p>Das ist ein Signal, aber gegen das Thema.</p></li>
 <li class="question-info question-info-right" data-option="0"><p class="question-info-head"><strong>Du hast nach „Fahrrad reparieren“ gesucht.</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Suchbegriffe sind ein Signal.</p></li>
 </ul>
 <p class="question-explanation">Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.</p>
 </details>
-<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"signale-waehlen","text":"Du siehst plötzlich viele Anzeigen für Fahrräder. Welche Spuren könnten das ausgelöst haben?","explanation":"Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.","links":[],"type":"multiple-choice","options":[{"text":"Du hast nach „Fahrrad reparieren“ gesucht.","correct":true,"info":"Suchbegriffe sind ein Signal."},{"text":"Du hast Videos über Radtouren lange angesehen.","correct":true,"info":"Die Verweildauer ist ein Signal."},{"text":"Du hast ein Buch aus Papier im Regal gelesen.","correct":false,"info":"Davon erfährt ein Online-Dienst nichts."},{"text":"Du warst mit dem Rad im Park, ohne Handy.","correct":false,"info":"Ohne Gerät entsteht keine Spur für den Dienst."}]},"rendered":{}}</script>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"signale-waehlen","text":"Du siehst plötzlich viele Anzeigen für Fahrräder. Welche Spuren könnten das ausgelöst haben?","explanation":"Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.","links":[],"type":"multiple-choice","options":[{"text":"Du hast nach „Fahrrad reparieren“ gesucht.","correct":true,"info":"Suchbegriffe sind ein Signal."},{"text":"Du hast Videos über Radtouren lange angesehen.","correct":true,"info":"Die Verweildauer ist ein Signal."},{"text":"Du hast im Unterricht ein Referat über Fahrräder gehalten.","correct":false,"info":"Das hinterlässt keine digitale Spur."},{"text":"Du hast in der App ein Fahrradvideo sofort übersprungen.","correct":false,"info":"Das ist ein Signal, aber gegen das Thema."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="14e9c922" data-block-type="single-choice" data-block-order="6">
+<div class="explainer-exercise explainer-question" id="vermutung-sicher">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-vermutung-sicher" data-id="vermutung-sicher" data-type="single-choice">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?</legend>
+<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="1"> <span>Das Profil vermutet ein Interesse und liegt hier daneben</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="3"> <span>Vermutungen eines Nutzerprofils stimmen immer</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="2"> <span>Werbung hat mit deiner Suche gar nichts zu tun</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="0"> <span>Der Dienst weiß, dass in deiner Familie ein Baby da ist</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Das Profil vermutet ein Interesse und liegt hier daneben</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Vermutungen aus Spuren können falsch sein.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Vermutungen eines Nutzerprofils stimmen immer</strong></p><p>Dieses Beispiel zeigt das Gegenteil.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Werbung hat mit deiner Suche gar nichts zu tun</strong></p><p>Suchbegriffe sind ein Signal.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Der Dienst weiß, dass in deiner Familie ein Baby da ist</strong></p><p>Er kennt nur deine Suchbegriffe.</p></li>
+</ul>
+<p class="question-explanation">Ein Profil besteht aus Vermutungen, nicht aus Wissen.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<ul class="question-infos">
+<li class="question-info question-info-right" data-option="1"><p class="question-info-head"><strong>Das Profil vermutet ein Interesse und liegt hier daneben</strong> <span class="question-badge question-badge-right">richtige Antwort</span></p><p>Vermutungen aus Spuren können falsch sein.</p></li>
+<li class="question-info" data-option="3"><p class="question-info-head"><strong>Vermutungen eines Nutzerprofils stimmen immer</strong></p><p>Dieses Beispiel zeigt das Gegenteil.</p></li>
+<li class="question-info" data-option="2"><p class="question-info-head"><strong>Werbung hat mit deiner Suche gar nichts zu tun</strong></p><p>Suchbegriffe sind ein Signal.</p></li>
+<li class="question-info" data-option="0"><p class="question-info-head"><strong>Der Dienst weiß, dass in deiner Familie ein Baby da ist</strong></p><p>Er kennt nur deine Suchbegriffe.</p></li>
+</ul>
+<p class="question-explanation">Ein Profil besteht aus Vermutungen, nicht aus Wissen.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"vermutung-sicher","text":"Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?","explanation":"Ein Profil besteht aus Vermutungen, nicht aus Wissen.","links":[],"type":"single-choice","options":[{"text":"Der Dienst weiß, dass in deiner Familie ein Baby da ist","correct":false,"info":"Er kennt nur deine Suchbegriffe."},{"text":"Das Profil vermutet ein Interesse und liegt hier daneben","correct":true,"info":"Vermutungen aus Spuren können falsch sein."},{"text":"Werbung hat mit deiner Suche gar nichts zu tun","correct":false,"info":"Suchbegriffe sind ein Signal."},{"text":"Vermutungen eines Nutzerprofils stimmen immer","correct":false,"info":"Dieses Beispiel zeigt das Gegenteil."}]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/4" data-block-id="d3007a1f" data-block-type="vue-component" data-block-order="7">
+<div class="explainer-component" id="treffer-sortieren" data-component="Sortieren" data-island="treffer-sortieren-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67]" data-checked>
+<p class="explainer-exercise-label">Aufgabe</p>
+<p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
+<form class="explainer-component-form" novalidate><div class="explainer-island" hidden><div class="sortieren" data-v-a0498e38><p class="so-auftrag" data-v-a0498e38>Du suchst: Turnschuhe.</p><p class="so-frage" data-v-a0498e38>Anzeige oder kein Werbeplatz?</p><!--[--><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Fragenforum: Welche Schuhe tragt ihr beim Sport?</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-g" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-g" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-e" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-e" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-h" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-h" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Die besten Laufschuhe für dich (gesponsert)</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-b" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-b" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-c" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-c" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><fieldset class="so-karte" data-v-a0498e38><legend data-v-a0498e38>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert</legend><div class="so-faecher" data-v-a0498e38><!--[--><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-f" data-v-a0498e38> Anzeige</label><label class="so-fach" data-v-a0498e38><input type="radio" name="treffer-sortieren--0-f" data-v-a0498e38> kein Werbeplatz</label><!--]--></div></fieldset><!--]--><!----></div></div><p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button> <button type="button" class="question-solve" hidden>Lösung</button></p></form>
+<div class="explainer-nojs"><div class="explainer-described"><p class="explainer-task-number">Aufgabe Nr. 1</p><div class="explainer-task"><p>Du suchst: Turnschuhe.</p>
+<p>Anzeige · kein Werbeplatz</p>
+<ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport?</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example</li>
+<li>Die besten Laufschuhe für dich (gesponsert)</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert</li>
+</ul></div><details class="explainer-solution"><summary>Lösung</summary><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></details></div></div>
+<p class="question-feedback" data-right="Richtig!" data-wrong="Leider nicht richtig." data-incomplete="Ordne jeden Treffer zu."></p>
+<div class="explainer-component-solution" hidden tabindex="-1"><p class="explainer-component-solution-label">Lösung</p><div class="explainer-component-solution-text"></div></div>
+<template class="explainer-component-solutions"><div data-number="1"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="2"><ul>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="3"><ul>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+</ul></div><div data-number="4"><ul>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="5"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="6"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="7"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="8"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="9"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="10"><ul>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="11"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="12"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="13"><ul>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="14"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="15"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="16"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="17"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="18"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="19"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="20"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+</ul></div><div data-number="21"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="22"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+</ul></div><div data-number="23"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="24"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="25"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="26"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+</ul></div><div data-number="27"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+</ul></div><div data-number="28"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+</ul></div><div data-number="29"><ul>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+</ul></div><div data-number="30"><ul>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+</ul></div><div data-number="31"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="32"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="33"><ul>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+</ul></div><div data-number="34"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="35"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+</ul></div><div data-number="36"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="37"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="38"><ul>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+</ul></div><div data-number="39"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+</ul></div><div data-number="40"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+</ul></div><div data-number="41"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="42"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="43"><ul>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="44"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+</ul></div><div data-number="45"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="46"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="47"><ul>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+</ul></div><div data-number="48"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="49"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+</ul></div><div data-number="50"><ul>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="51"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="52"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="53"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="54"><ul>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+</ul></div><div data-number="55"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+</ul></div><div data-number="56"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="57"><ul>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+</ul></div><div data-number="58"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="59"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="60"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="61"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="62"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="63"><ul>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="64"><ul>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+</ul></div><div data-number="65"><ul>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+</ul></div><div data-number="66"><ul>
+<li>Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: Sonderverkauf – schuhwelt.example → kein Werbeplatz</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+</ul></div><div data-number="67"><ul>
+<li>Die besten Laufschuhe für dich (gesponsert) → Anzeige</li>
+<li>Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz</li>
+<li>Sneaker Flitz – jetzt 30 % günstiger · Anzeige → Anzeige</li>
+<li>Schuhwelt am Markt: heute Sonderverkauf · Gesponsert → Anzeige</li>
+<li>Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz</li>
+<li>Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz</li>
+</ul></div></template>
+<script type="application/json" class="explainer-component-props">{"runden":[{"id":"turnschuhe","auftrag":"Du suchst: Turnschuhe.","faecher":[{"id":"anzeige","name":"Anzeige"},{"id":"treffer","name":"kein Werbeplatz"}],"karten":[{"id":"a","text":"Sneaker Flitz – jetzt 30 % günstiger · Anzeige","fach":"anzeige","hinweis":"Ist es als bezahlt gekennzeichnet, auch klein am Ende?"},{"id":"b","text":"Die besten Laufschuhe für dich (gesponsert)","fach":"anzeige","hinweis":"Was bedeutet „gesponsert“?","grenzfall":"„Gesponsert“ heißt: Dafür wurde bezahlt, auch wenn das Wort „Anzeige“ fehlt."},{"id":"c","text":"Turnschuhe richtig waschen – Anleitung vom Verbraucherrat","fach":"treffer","hinweis":"Ist hier etwas als bezahlt gekennzeichnet?"},{"id":"d","text":"Wikipedia: Sportschuh – Aufbau und Geschichte","fach":"treffer","hinweis":"Wirbt jemand für ein Produkt?"},{"id":"e","text":"Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)","fach":"treffer","hinweis":"Ist das als bezahlt gekennzeichnet?","grenzfall":"Ein Test ist kein Werbeplatz. Ob er unabhängig ist, prüfst du mit Wer und Wozu."},{"id":"f","text":"Schuhwelt am Markt: heute Sonderverkauf · Gesponsert","fach":"anzeige","hinweis":"Lies bis zum Ende."},{"id":"g","text":"Fragenforum: Welche Schuhe tragt ihr beim Sport?","fach":"treffer","hinweis":"Steht „Anzeige“ dabei?"},{"id":"h","text":"Schuhwelt am Markt: Sonderverkauf – schuhwelt.example","fach":"treffer","hinweis":"Ist es als bezahlt gekennzeichnet?","grenzfall":"Es will verkaufen, ist aber nicht als bezahlt gekennzeichnet. Das prüfst du mit Wozu."}]}],"anzahl":6,"texte":{"karte":"Anzeige oder kein Werbeplatz?","falsch":"Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}","unbeantwortet":"Ordne jeden Treffer zu.","grenzfall":"Grenzfall"}}</script>
 </div>
 </div>
 </section>
@@ -694,7 +707,7 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"753f652","page":{"title":"Profil und Werbung","order":20}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"86ec014","page":{"title":"Profil und Werbung","order":20}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

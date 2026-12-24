@@ -53,8 +53,8 @@ Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigene
 **Z. 4 f.** heißt: Zeile 4 und die folgende. **vgl.** (vergleiche) steht davor, wenn du die Stelle nicht wörtlich
 übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du gleich liest.
 
-Kurztest: Jemand schreibt: „Bei weiten Zielen tanzt die Biene anders. Das steht im Text.“ Was macht das nachprüfbar?
-- (vgl. Z. 8 f.) ✓: Mit den Zeilen findet jede Person die Stelle sofort.
-- Das habe ich genau gelesen.: Dass du gelesen hast, hilft niemandem beim Nachsehen.
-- (vgl. Z. 1–27): Das ist der ganze Text. Die Stelle muss man dann erst suchen.
-- Der Titel des Textes: Der Titel nennt den Text, aber nicht die Stelle darin.
+Kurztest: Du behauptest über einen Text: „Die Biene nutzt für ferne Ziele einen anderen Tanz.“ Welcher Beleg macht das nachprüfbar?
+- Das steht so im Bienentext, ich habe ihn gelesen: So muss man den ganzen Text durchsuchen.
+- Er beschreibt den Schwänzeltanz (vgl. Z. 8 f.) ✓: Mit den Zeilen findet jede Person die Stelle.
+- Er beschreibt den Schwänzeltanz (vgl. Z. 1–20): Das ist fast der ganze Text.
+- Bienen tanzen bekanntlich auf verschiedene Weise: „bekanntlich“ ist kein Beleg.

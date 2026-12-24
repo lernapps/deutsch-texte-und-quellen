@@ -62,11 +62,15 @@ Punkte je Thema (Start 2, nie unter 1):
 
 - Aufgabe `ablauf-ordnen` (unten)
 
-- Aufgabe `feed-steuern` (unten)
+- Aufgabe `was-ohne-like` (unten)
 
 - Aufgabe `punkte-rechnen` (unten)
 
-- Aufgabe `was-ohne-like` (unten)
+- Aufgabe `anteil-rechnen` (unten)
+
+- Aufgabe `feed-steuern` (unten)
+
+- Aufgabe `vorhersage-vergleich` (unten)
 
 ### Aufgabe ablauf-ordnen
 
@@ -75,6 +79,41 @@ Punkte je Thema (Start 2, nie unter 1):
 - Lösung: 1. Du reagierst auf Beiträge., 2. Jede Reaktion gibt oder nimmt Punkte., 3. Aus den Punkten je Thema ergibt sich sein Anteil am Feed., 4. Die nächsten Beiträge werden nach diesen Anteilen ausgewählt.
 - Erklärung: Aus Reaktionen werden Punkte, aus Punkten wird die Auswahl.
 - Link: [../?via=tutor#ablauf-ordnen](../?via=tutor#ablauf-ordnen)
+
+### Aufgabe was-ohne-like
+
+- Aufgabe: Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das Thema Tiere bekommt trotzdem Punkte und kommt öfter. – Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.
+  - ✗ Nichts, weil ohne Likes gar nichts gezählt wird. – Die Regel zählt auch das Ansehen.
+  - ✗ Das Thema Tiere verschwindet, weil du nichts bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
+  - ✗ Alle Themen bekommen gleich viele Punkte dazu. – Punkte gibt es nur für das Thema, auf das du reagierst.
+- Lösung: Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.
+- Erklärung: Auch Verweildauer ist ein Signal.
+- Link: [../?via=tutor#was-ohne-like](../?via=tutor#was-ohne-like)
+
+### Aufgabe punkte-rechnen
+
+- Aufgabe: Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen. Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
+- Antwortformat: eine Zahl eintippen
+- Lösung: 5
+- Erklärung: 2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.
+- Typische Fehler und was die App sagt:
+  - 4: Ein Thema hat nie weniger als 1 Punkt. Rechne Schritt für Schritt.
+  - 6: Überspringen kostet 1 Punkt, solange mehr als 1 übrig ist.
+- Link: [../?via=tutor#punkte-rechnen](../?via=tutor#punkte-rechnen)
+
+### Aufgabe anteil-rechnen
+
+- Aufgabe: Punkte: Tiere 8, Sport 3, Kochen 1, Musik 4. Wie viele der nächsten 10 Beiträge sind Tierbeiträge?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 5
+- Erklärung: Zusammen 16 Punkte, Tiere hat die Hälfte, also 5 von 10.
+- Typische Fehler und was die App sagt:
+  - 8: Das sind die Punkte, nicht der Anteil.
+  - 4: Zähle zuerst alle Punkte zusammen.
+- Link: [../?via=tutor#anteil-rechnen](../?via=tutor#anteil-rechnen)
 
 ### Aufgabe feed-steuern
 
@@ -142,30 +181,17 @@ Punkte je Thema (Start 2, nie unter 1):
   - Nr. 54: Spiel diese Person nach: Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Kochen: Pfannkuchen in drei Zutaten. - Sport: Trickschuss vom Dach in den Korb. - Tiere: Junge Biber bauen ihren ersten Damm. - Sport: Die besten Dehnübungen vor dem Lauf. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: So erkennst du eine Honigbiene. Welches Thema kommt danach am häufigsten? → Lösung: - Pfannkuchen in drei Zutaten.: Like - Trickschuss vom Dach in den Korb.: ansehen - Junge Biber bauen ihren ersten Damm.: überspringen - Die besten Dehnübungen vor dem Lauf.: ansehen - Gitarre lernen: die ersten drei Griffe.: ansehen - So erkennst du eine Honigbiene.: überspringen - Welches Thema kommt danach am häufigsten? Kochen
   - Nr. 55: Spiel diese Person nach: Tim gibt Sport Likes. Kochen sieht er bis zum Ende an. Tiere und Musik überspringt er. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Musik: Schulband probt im Keller. - Musik: Gitarre lernen: die ersten drei Griffe. - Kochen: Pfannkuchen in drei Zutaten. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. - Sport: Die besten Dehnübungen vor dem Lauf. - Kochen: Nudelsoße aus dem Vorrat. Welches Thema kommt danach am häufigsten? → Lösung: - Schulband probt im Keller.: überspringen - Gitarre lernen: die ersten drei Griffe.: überspringen - Pfannkuchen in drei Zutaten.: ansehen - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: überspringen - Die besten Dehnübungen vor dem Lauf.: Like - Nudelsoße aus dem Vorrat.: ansehen - Welches Thema kommt danach am häufigsten? Sport
   - Nr. 56: Spiel diese Person nach: Jonas gibt Musik Likes. Tiere sieht er bis zum Ende an. Sport und Kochen überspringt er. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. - Musik: Schulband probt im Keller. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: Junge Biber bauen ihren ersten Damm. - Kochen: Pfannkuchen in drei Zutaten. - Sport: Die besten Dehnübungen vor dem Lauf. Welches Thema kommt danach am häufigsten? → Lösung: - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: ansehen - Schulband probt im Keller.: Like - Gitarre lernen: die ersten drei Griffe.: Like - Junge Biber bauen ihren ersten Damm.: ansehen - Pfannkuchen in drei Zutaten.: überspringen - Die besten Dehnübungen vor dem Lauf.: überspringen - Welches Thema kommt danach am häufigsten? Musik
-  - Nr. 57: Spiel diese Person nach: Mara liebt Tiere und gibt ihnen Likes. Sport sieht sie bis zum Ende an. Kochen und Musik überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: Junge Biber bauen ihren ersten Damm. - Kochen: Pfannkuchen in drei Zutaten. - Tiere: So erkennst du eine Honigbiene. - Sport: Die besten Dehnübungen vor dem Lauf. - Musik: Schulband probt im Keller. Welches Thema kommt danach am häufigsten? → Lösung: - Gitarre lernen: die ersten drei Griffe.: überspringen - Junge Biber bauen ihren ersten Damm.: Like - Pfannkuchen in drei Zutaten.: überspringen - So erkennst du eine Honigbiene.: Like - Die besten Dehnübungen vor dem Lauf.: ansehen - Schulband probt im Keller.: überspringen - Welches Thema kommt danach am häufigsten? Tiere
-  - Nr. 58: Spiel diese Person nach: Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Kochen: Nudelsoße aus dem Vorrat. - Musik: Schulband probt im Keller. - Sport: Trickschuss vom Dach in den Korb. - Sport: Die besten Dehnübungen vor dem Lauf. - Tiere: Junge Biber bauen ihren ersten Damm. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. Welches Thema kommt danach am häufigsten? → Lösung: - Nudelsoße aus dem Vorrat.: Like - Schulband probt im Keller.: ansehen - Trickschuss vom Dach in den Korb.: ansehen - Die besten Dehnübungen vor dem Lauf.: ansehen - Junge Biber bauen ihren ersten Damm.: überspringen - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: überspringen - Welches Thema kommt danach am häufigsten? Kochen
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
-### Aufgabe punkte-rechnen
+### Aufgabe vorhersage-vergleich
 
-- Aufgabe: Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen. Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
-- Antwortformat: eine Zahl eintippen
-- Lösung: 5
-- Erklärung: 2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.
-- Typische Fehler und was die App sagt:
-  - 4: Ein Thema hat nie weniger als 1 Punkt. Rechne Schritt für Schritt.
-  - 6: Überspringen kostet 1 Punkt, solange mehr als 1 übrig ist.
-- Link: [../?via=tutor#punkte-rechnen](../?via=tutor#punkte-rechnen)
-
-### Aufgabe was-ohne-like
-
-- Aufgabe: Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?
+- Aufgabe: Mara gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Jonas sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Thema Tiere bekommt trotzdem Punkte und kommt öfter. – Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.
-  - ✗ Nichts, weil ohne Likes gar nichts gezählt wird. – Die Regel zählt auch das Ansehen.
-  - ✗ Das Thema Tiere verschwindet, weil du nichts bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
-  - ✗ Alle Themen bekommen gleich viele Punkte dazu. – Punkte gibt es nur für das Thema, auf das du reagierst.
-- Lösung: Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.
-- Erklärung: Auch Verweildauer ist ein Signal.
-- Link: [../?via=tutor#was-ohne-like](../?via=tutor#was-ohne-like)
+  - ✗ Bei Mara, denn ein Like zählt am meisten – 2 + 3 − 3 ergibt 2.
+  - ✓ Bei Jonas, mit 6 gegen 2 Punkte – Viermal Ansehen summiert sich, das Überspringen frisst das Like auf.
+  - ✗ Bei beiden gleich viele Punkte – Rechne Schritt für Schritt.
+  - ✗ Bei beiden bleibt nur 1 Punkt – Keiner fällt so tief.
+- Lösung: Bei Jonas, mit 6 gegen 2 Punkte
+- Erklärung: Viele kleine Signale können ein großes übertreffen.
+- Link: [../?via=tutor#vorhersage-vergleich](../?via=tutor#vorhersage-vergleich)

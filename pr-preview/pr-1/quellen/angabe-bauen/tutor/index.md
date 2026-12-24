@@ -75,13 +75,21 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
 
 ### Üben
 
+- Aufgabe `teile-zuordnen` (unten)
+
 - Aufgabe `adresse-reicht` (unten)
 
-- Aufgabe `teile-zuordnen` (unten)
+- Aufgabe `seite-noetig` (unten)
 
 - Aufgabe `angabe-bauen` (unten)
 
-- Aufgabe `seite-noetig` (unten)
+### Aufgabe teile-zuordnen
+
+- Aufgabe: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Lind, Mara – sagt, wer es geschrieben hat; Musterstadt: Wolkenverlag 2021 – sagt, wo und wann es erschienen ist; S. 34 – sagt, wo im Buch die Stelle steht; (Abruf: 12.03.2026) – sagt, wann du die Seite gesehen hast
+- Erklärung: Jeder Teil hilft beim Wiederfinden.
+- Link: [../?via=tutor#teile-zuordnen](../?via=tutor#teile-zuordnen)
 
 ### Aufgabe adresse-reicht
 
@@ -96,13 +104,18 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
 - Erklärung: Zur Internetseite gehören Urheber, Titel, Adresse und Abrufdatum.
 - Link: [../?via=tutor#adresse-reicht](../?via=tutor#adresse-reicht)
 
-### Aufgabe teile-zuordnen
+### Aufgabe seite-noetig
 
-- Aufgabe: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Lind, Mara – sagt, wer es geschrieben hat; Musterstadt: Wolkenverlag 2021 – sagt, wo und wann es erschienen ist; S. 34 – sagt, wo im Buch die Stelle steht; (Abruf: 12.03.2026) – sagt, wann du die Seite gesehen hast
-- Erklärung: Jeder Teil hilft beim Wiederfinden.
-- Link: [../?via=tutor#teile-zuordnen](../?via=tutor#teile-zuordnen)
+- Aufgabe: Vier Angaben zu derselben Internetseite. Welche ist vollständig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). – Der Urheber fehlt.
+  - ✓ Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). – Urheber, Titel, Adresse und Abruf sind da.
+  - ✗ Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz. – Der Abruf fehlt.
+  - ✗ Imkerverein Flussdorf: So tanzen Bienen. Internet (Abruf: 12.03.2026). – Die Adresse fehlt: „Internet“ findet niemand.
+- Lösung: Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026).
+- Erklärung: Vergleiche Teil für Teil mit der Form.
+- Link: [../?via=tutor#seite-noetig](../?via=tutor#seite-noetig)
 
 ### Aufgabe angabe-bauen
 
@@ -182,16 +195,3 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
   - Nr. 65: Setze die Angabe zu diesem Buch zusammen. Tippe die Teile in der richtigen Reihenfolge an. - Titel: Die heimliche Sprache der Kühlschränke - Von: Mara Lind - Verlag, Ort, Jahr: Wolkenverlag, Musterstadt, 2021 - Deine Stelle: Die Information steht auf Seite 34. - Buchladen am Markt - Wolkenverlag - Die heimliche Sprache der Kühlschränke. - Mara Lind: - Lind, Mara: - S. 1–200. - 2021, - S. 34. - Musterstadt: → Lösung: Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34.
   - Nr. 66: Setze die Angabe zu diesem Buch zusammen. Tippe die Teile in der richtigen Reihenfolge an. - Titel: Schlaf und Schule - Von: Leyla Demir - Verlag, Ort, Jahr: Leuchtturm, Hafenau, 2023 - Deine Stelle: Die Information steht auf Seite 12. - S. 1–200. - Demir, Leyla: - Buchladen am Markt - Schlaf und Schule. - Leyla Demir: - 2023, - Hafenau: - Leuchtturm - S. 12. → Lösung: Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm 2023, S. 12.
   - Nr. 67: Setze die Angabe zu diesem Buch zusammen. Tippe die Teile in der richtigen Reihenfolge an. - Titel: Wie Bienen reden - Von: Jonas Berg - Verlag, Ort, Jahr: Uferverlag, Flussdorf, 2019 - Deine Stelle: Die Information steht auf Seite 57. - Jonas Berg: - Buchladen am Markt - 2019, - S. 57. - Flussdorf: - Uferverlag - Berg, Jonas: - S. 1–200. - Wie Bienen reden. → Lösung: Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57.
-
-### Aufgabe seite-noetig
-
-- Aufgabe: Du zitierst aus einem Buch mit 200 Seiten. Warum gehört die Seitenzahl in die Angabe?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damit man die Stelle im Buch findet und nachprüfen kann. – Ohne Seite müsste man das ganze Buch lesen.
-  - ✗ Damit man sieht, wie viel du gelesen hast. – Die Angabe zeigt nichts über deinen Fleiß.
-  - ✗ Damit der Verlag weiß, welche Seite beliebt ist. – Die Angabe ist für deine Leserinnen und Leser.
-  - ✗ Damit die Liste länger und wichtiger aussieht. – Länge macht eine Angabe nicht besser.
-- Lösung: Damit man die Stelle im Buch findet und nachprüfen kann.
-- Erklärung: Eine Angabe dient dazu, die Stelle wiederzufinden.
-- Link: [../?via=tutor#seite-noetig](../?via=tutor#seite-noetig)

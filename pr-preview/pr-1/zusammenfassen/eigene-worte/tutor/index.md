@@ -51,6 +51,7 @@ versteht. Danach kannst du eine Zusammenfassung schreiben.
 Umformulieren, nicht abschreiben:
 - So nicht | Besser
 - einzelne Wörter tauschen | den Gedanken verstehen und neu sagen
+- Sätze in beliebiger Folge | Basissatz, dann die Kernaussagen in der Reihenfolge des Textes
 - „Er zeigt: Es gibt in der Nähe etwas zu holen.“ | Der Tanz meldet, dass Futter in der Nähe liegt.
 - „Ich finde das spannend.“ | gar nichts: eigene Meinung bleibt draußen
 
@@ -86,10 +87,10 @@ Schreib im Präsens: „Der Text **erklärt** …“, nicht „erklärte“.
 - Aufgabe: Im Original steht: „Je weiter das Ziel ist, desto länger dauert das Wackeln.“ Welche Wiedergabe ist am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Je weiter das Ziel ist, umso länger dauert das Wackeln. – Nur ein Wort ist getauscht, der Satz ist abgeschrieben.
-  - ✓ Die Dauer des Wackelns verrät, wie weit das Futter entfernt ist. – Der Gedanke ist verstanden und neu formuliert.
-  - ✗ Die Biene wackelt immer gleich lang, egal, wo das Futter liegt. – Das sagt das Gegenteil des Originals.
-  - ✗ Ich finde, die Bienen wackeln lustig, wenn das Ziel weit ist. – Meinung gehört nicht in die Zusammenfassung.
+  - ✗ Je weiter das Ziel entfernt ist, desto länger dauert das Wackeln. – Fast abgeschrieben: Nur ein Wort ist neu.
+  - ✓ Die Dauer des Wackelns verrät, wie weit das Futter entfernt ist. – Verstanden und neu formuliert.
+  - ✗ Wackelt die Biene lange, liegt das Futter ganz in der Nähe. – Der Sinn ist verdreht.
+  - ✗ Bienen wackeln länger, weil ein weiter Weg anstrengender ist. – Diese Begründung steht nicht im Text.
 - Lösung: Die Dauer des Wackelns verrät, wie weit das Futter entfernt ist.
 - Erklärung: Eigene Worte heißt, den Sinn neu zu sagen, ohne ihn zu ändern.
 - Link: [../?via=tutor#umformulieren](../?via=tutor#umformulieren)
@@ -170,7 +171,7 @@ Schreib im Präsens: „Der Text **erklärt** …“, nicht „erklärte“.
   - > – Text für diese App, Wie Bienen den Weg beschreiben (gekürzt), 2026
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Der erste Satz nennt Textsorte, Titel, Verfasser, Jahr und Thema. Quelle: [/zusammenfassen/basissatz/#regel](../../../zusammenfassen/basissatz/#regel)
+  - P1 (Inhalt) Der erste Satz nennt Textsorte, Titel, Verfasser (falls genannt), Jahr und Thema. Quelle: [/zusammenfassen/basissatz/#regel](../../../zusammenfassen/basissatz/#regel)
   - P2 (Inhalt) Alle Kernaussagen stehen drin, Beispiele und Meinungen nicht. Quelle: [/zusammenfassen/kernaussagen/#regel](../../../zusammenfassen/kernaussagen/#regel)
   - P3 (Inhalt) Der Inhalt steht in eigenen Worten, ohne abgeschriebene Sätze und im Präsens. Quelle: [/zusammenfassen/eigene-worte/#regel](../../../zusammenfassen/eigene-worte/#regel)
 - Musterantwort: In dem Sachtext „Wie Bienen den Weg beschreiben“ aus dem Jahr 2026, für den kein Verfasser genannt ist, geht es um die Verständigung der Bienen über Futter. Eine Sammlerin meldet den Fundort, indem sie auf der Wabe tanzt. Ist das Futter nah, genügt ein Rundtanz. Bei größerer Entfernung gibt der Schwänzeltanz die Richtung im Verhältnis zur Sonne und über seine Dauer auch die Entfernung an.
