@@ -4,6 +4,54 @@
   "recapSkip": true,
   "pages": [
     {
+      "path": "exzerpieren/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/markieren-und-gliedern"
+    },
+    {
+      "path": "exzerpieren/frage-und-stellen/",
+      "title": "Erst die Frage, dann die Stellen",
+      "competencies": [
+        "exzerpieren"
+      ]
+    },
+    {
+      "path": "exzerpieren/woertlich-oder-eigen/",
+      "title": "Wörtlich, sinngemäß oder dein Gedanke",
+      "competencies": [
+        "exzerpieren"
+      ]
+    },
+    {
+      "path": "zusammenfassen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": [
+        "deutsch/inhaltsangabe",
+        "deutsch/sachtext-aufbau"
+      ]
+    },
+    {
+      "path": "zusammenfassen/basissatz/",
+      "title": "Der Basissatz",
+      "competencies": [
+        "sachtext-zusammenfassen"
+      ]
+    },
+    {
+      "path": "zusammenfassen/kernaussagen/",
+      "title": "Kernaussagen finden",
+      "competencies": [
+        "sachtext-zusammenfassen"
+      ]
+    },
+    {
+      "path": "zusammenfassen/eigene-worte/",
+      "title": "In eigenen Worten",
+      "competencies": [
+        "sachtext-zusammenfassen"
+      ]
+    },
+    {
       "path": "zitieren/das-brauchst-du/",
       "title": "Das brauchst du hier",
       "recap": "deutsch/textbelege-angeben"
@@ -11,6 +59,20 @@
     {
       "path": "zitieren/belegen/",
       "title": "Belegen mit Zitat",
+      "competencies": [
+        "zitieren"
+      ]
+    },
+    {
+      "path": "zitieren/anpassen/",
+      "title": "Zitate anpassen",
+      "competencies": [
+        "zitieren"
+      ]
+    },
+    {
+      "path": "zitieren/fehler-finden/",
+      "title": "Fehler im Zitat finden",
       "competencies": [
         "zitieren"
       ]

@@ -13,6 +13,18 @@ Schlusspunkt des eigenen Satzes steht nach der Klammer. Eine Wiedergabe mit eige
 Anführungszeichen und bekommt „vgl.“. Man wählt die Stelle, die wirklich belegt, was die Aussage behauptet.
 Auslassungen, Ergänzungen und Zitate im Zitat kommen erst auf der nächsten Seite.
 
+## Zitate anpassen
+
+Ein Zitat darf man anpassen, wenn man die Änderung sichtbar macht und der Sinn gleich bleibt. Weggelassene Wörter
+ersetzt […]. Eine eigene Ergänzung steht in eckigen Klammern. Ein Zitat im Zitat bekommt halbe Anführungszeichen
+‚…‘, außen stehen die doppelten „…“.
+
+## Fehler im Zitat finden
+
+Ein Zitat prüft man Wort für Wort am Original: Stimmen Wortlaut, Anführungszeichen, Zeilenangabe und sind
+Auslassungen und Ergänzungen gekennzeichnet? In einem eigenen Absatz führt man jedes Zitat mit eigenen Worten ein
+und erklärt, was es belegt.
+
 ## Gehört nicht dazu
 
 - Gedichte und literarische Texte deuten
