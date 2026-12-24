@@ -460,8 +460,7 @@ export function unanswered(props: Props, _lang?: string): string {
 export function describe(task: Task, props: Props, _lang?: string): { task: string; solution: string } {
   const liste = task.angebote.map((id) => `- „${halb(ohnePunkt(stelleVon(props, id).zitat))}“`);
   const urteile = fehlerarten.map((u) => `- ${meldung(props.texte, u)}`);
-  const zeige =
-    task.modus === "waehlen" ? liste : task.modus === "pruefen" ? [`> ${task.fassung}`, "", ...urteile] : [];
+  const zeige = task.modus === "waehlen" ? liste : task.modus === "pruefen" ? [task.fassung, "", ...urteile] : [];
   const loesung =
     task.modus === "waehlen"
       ? `„${halb(ohnePunkt(stelleVon(props, task.stelle).zitat))}“`

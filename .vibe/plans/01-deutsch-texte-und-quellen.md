@@ -173,7 +173,7 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Zuordnungen bekommen eine Angabe mehr als Lagen (gilt für alle).
-- [ ] K3 übrige Seiten (anpassen, fehler-finden)
+- [x] K3 übrige Seiten (anpassen, fehler-finden)
 - [ ] K1 Exzerpieren
 - [ ] K2 Zusammenfassen
 - [ ] K4 Quellenangaben mit QuellenCheck Modus quellenangabe

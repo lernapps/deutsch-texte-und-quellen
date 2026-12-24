@@ -1,0 +1,93 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zitate anpassen
+description: Ein Zitat kürzen, ergänzen und ein Zitat im Zitat richtig kennzeichnen.
+competencies: [zitieren]
+scope: |
+  Ein Zitat darf man anpassen, wenn man die Änderung sichtbar macht und der Sinn gleich bleibt. Weggelassene Wörter
+  ersetzt […]. Eine eigene Ergänzung steht in eckigen Klammern. Ein Zitat im Zitat bekommt halbe Anführungszeichen
+  ‚…‘, außen stehen die doppelten „…“.
+blocks:
+  - type: text
+    text: |
+      Danach kannst du ein Zitat so anpassen, dass es in deinen Satz passt und trotzdem ehrlich bleibt. Im Original
+      steht: „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“
+      Du brauchst nur den Preis und das Jahr. Darfst du den Rest einfach streichen?
+  - type: section
+    id: regel
+    title: So passt du an
+    blocks:
+      - type: table
+        caption: Drei Änderungen, die man sehen muss
+        header: [Du willst, Du schreibst]
+        rows:
+          - [Wörter weglassen, "[…] an der Stelle"]
+          - [etwas ergänzen, "[deine Wörter] in eckigen Klammern"]
+          - ["ein Zitat im Zitat zeigen", "innen ‚…‘, außen „…“"]
+      - type: text
+        text: |
+          Der Sinn muss gleich bleiben: Lässt du „nicht“ oder einen wichtigen Teil weg, sagt das Zitat etwas anderes
+          als der Text.
+  - type: section
+    id: beispiel
+    title: Richtig und falsch
+    blocks:
+      - type: example
+        title: So ist es richtig
+        blocks:
+          - type: text
+            text: |
+              Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“
+              Angepasst: „Ohne Bestäubung wachsen […] weniger Früchte“ (Z. 26 f.).
+              Mit Ergänzung: „Ohne Bestäubung wachsen an den Bäumen [der Obstbauern] weniger Früchte“ (Z. 26 f.).
+      - type: note
+        title: So nicht
+        blocks:
+          - type: text
+            text: |
+              „Ohne Bestäubung wachsen an den Bäumen Früchte“ (Z. 26 f.). Das Wort „weniger“ fehlt ohne Kennzeichnung,
+              und der Satz sagt nun etwas anderes.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: matching
+        id: zeichen-zuordnen
+        text: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
+        pairs:
+          - { left: "Du lässt mitten im Zitat drei Wörter weg", right: "[…]" }
+          - { left: "Du erklärst, wer mit „er“ gemeint ist", right: "[Frisch] direkt nach „er“" }
+          - { left: "Im zitierten Satz stehen selbst Anführungszeichen", right: "‚…‘ innen" }
+        distractors: ["(Frisch) direkt nach „er“"]
+        explanation: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
+      - type: single-choice
+        id: sinn-waehlen
+        text: |
+          Im Original steht: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ Welche Kürzung ist ehrlich?
+        options:
+          - text: „Bei […] Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.).
+            correct: false
+            info: Ohne „weiteren“ klingt es, als tanze die Biene so bei allen Zielen. Der Sinn ist verändert.
+          - text: „Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.).
+            correct: false
+            info: Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben.
+          - text: „[…] tanzt sie den Schwänzeltanz“ (Z. 9).
+            correct: false
+            info: Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
+          - text: „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.
+            correct: true
+            info: Die Bedingung bleibt erhalten, die Lücke ist gekennzeichnet, der eigene Satz führt das Zitat weiter.
+        explanation: Eine Kürzung ist nur dann in Ordnung, wenn der Leser das Gleiche versteht wie beim Original.
+      - type: vue-component
+        component: Zitierwerkstatt
+        id: zitat-anpassen
+        props:
+          text: { file: bienen }
+          credit: { file: bienen, as: credit }
+          aufgaben: { data: zitate-bienen }
+          modus: anpassen
+          texte: { data: zitat-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: "„Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen […]“ (Z. 4 f.)" }
+          rejected:
+            - { answer: "Rundtanz (Z. 6)" }
