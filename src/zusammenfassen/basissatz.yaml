@@ -20,7 +20,8 @@ blocks:
         rows:
           - [Textsorte, Sachtext]
           - [Titel, Schatten für die Stadt]
-          - [Verfasser und Jahr, "Jana Berg, 2023"]
+          - [Verfasser, Jana Berg]
+          - [Jahr, "2023"]
           - [Thema, wie Bäume Städte kühlen]
       - type: definition
         term: Basissatz
@@ -45,7 +46,7 @@ blocks:
     blocks:
       - type: matching
         id: angaben-finden
-        text: Welche Angabe ist was? „In dem Bericht „Ein Jahr mit Bienen“ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
+        text: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
         pairs:
           - { left: "Bericht", right: "Textsorte" }
           - { left: "Noah Lang", right: "Verfasser" }

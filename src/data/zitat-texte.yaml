@@ -14,11 +14,13 @@
 - { id: zeilenname, text: "Zeile" }
 - { id: textname, text: "Text mit Zeilennummern" }
 - { id: richtig, text: "Alles richtig" }
-- { id: wortlaut, text: "So steht es nicht im Text. Vergleiche Wort für Wort und kennzeichne jede Änderung." }
+- { id: wortlaut, text: "Ein Wort ist ausgetauscht" }
 - { id: zeile, text: "Die Zeilenangabe ist falsch" }
 - { id: auslassung, text: "Ein Wort fehlt ohne Kennzeichnung" }
 - { id: nichtImText, text: "So steht es nicht im Text. Vergleiche Wort für Wort mit dem Original." }
 - { id: nichtKuerzen, text: "Hier musst du nichts weglassen. Schreib ein Stück am Stück ab, so wie es im Text steht." }
+- { id: rundeKlammern, text: "Runde Klammern gehören zum Text. Eine Auslassung steht in eckigen Klammern: […]." }
+- { id: satzzeichen, text: "Die Wörter stimmen, ein Satzzeichen weicht ab. Vergleiche auch Kommas und Punkte." }
 - { id: unbeantwortet, text: "Gib erst eine Antwort." }
 - {
     id: falschWahl,

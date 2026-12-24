@@ -19,6 +19,9 @@ blocks:
         term: Algorithmus
         explanation: |
           Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
+      - type: text
+        text: |
+          Je mehr Punkte ein Thema hat, desto größer ist sein Anteil an den nächsten 10 Beiträgen. Dabei wird gerundet.
       - type: table
         caption: Punkte je Thema (Start 2, nie unter 1)
         header: [Reaktion, Punkte]
@@ -36,8 +39,8 @@ blocks:
         items:
           - "Du reagierst auf Beiträge."
           - "Jede Reaktion gibt oder nimmt Punkte."
-          - "Aus den Punkten je Thema entsteht ein Gewicht."
-          - "Die nächsten Beiträge werden nach dem Gewicht ausgewählt."
+          - "Aus den Punkten je Thema ergibt sich sein Anteil am Feed."
+          - "Die nächsten Beiträge werden nach diesen Anteilen ausgewählt."
         explanation: Aus Reaktionen werden Punkte, aus Punkten wird die Auswahl.
       - type: vue-component
         id: feed-steuern
@@ -86,14 +89,14 @@ blocks:
       - type: number
         id: punkte-rechnen
         text: |
-          Ein Thema startet mit 2 Punkten. Du gibst ihm zwei Likes und siehst einen weiteren Beitrag dazu bis zum
-          Ende an. Wie viele Punkte hat es?
-        answer: 9
+          Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen.
+          Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
+        answer: 5
         tolerance: 0
         mistakes:
-          - { answer: 7, message: "Ansehen zählt auch: +1." }
-          - { answer: 8, message: "Du hast den Start mit 2 Punkten vergessen oder einmal Ansehen wie Like gezählt." }
-        explanation: 2 Start, zweimal +3 und einmal +1 ergibt 9.
+          - { answer: 4, message: "Ein Thema hat nie weniger als 1 Punkt. Rechne Schritt für Schritt." }
+          - { answer: 6, message: "Überspringen kostet 1 Punkt, solange mehr als 1 übrig ist." }
+        explanation: 2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.
       - type: single-choice
         id: was-ohne-like
         text: Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?

@@ -24,6 +24,20 @@ blocks:
           - ["„Forscher beweisen“ ohne Namen", "Wer genau, und wo steht es nach? (Belege)"]
           - ["ein Kaufknopf neben der Meldung", "Verdient jemand daran? (Wozu)"]
           - ["kein Datum", "Ist das noch aktuell? (Wann)"]
+      - type: table
+        caption: Von den vier Antworten zum Urteil über eine Quelle
+        header: [Urteil, Wann]
+        rows:
+          - [verlässlich, "alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt"]
+          - [nicht verlässlich, "drei schlechte Antworten, oder kein Beleg und dazu niemand bekannt oder ein Verkauf"]
+          - [mit Vorsicht, "alles dazwischen"]
+      - type: note
+        title: So liest du die Meldung
+        blocks:
+          - type: text
+            text: |
+              **Fachbezug:** Die Person kennt sich mit dem Thema durch Beruf oder Amt aus. **Nachweis:** Hier steht, woher
+              die Angabe stammt. **Rand:** was neben der Meldung steht, etwa Werbung oder ein Kaufknopf.
       - type: note
         title: Ton ist kein Beweis
         blocks:
@@ -35,11 +49,23 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: true-false
+      - type: single-choice
         id: ruhig-wahr
-        text: Eine Meldung in ruhigem Ton und ohne Ausrufezeichen ist sicher wahr.
-        answer: false
-        explanation: Auch ruhige Meldungen können falsch sein. Entscheidend sind Absender, Datum, Zweck und Belege.
+        text: "„Der Sportverein bietet ab Montag kostenloses Training an.“ Ruhiger Ton, kein Name, kein Datum, kein Nachweis. Was tust du?"
+        options:
+          - text: "Beim Verein selbst nachsehen, bevor ich es weitergebe"
+            correct: true
+            info: "Auch ruhige Meldungen brauchen Absender, Datum und Beleg."
+          - text: "Weiterleiten, denn ruhige Meldungen sind wahr"
+            correct: false
+            info: "Der Ton beweist nichts."
+          - text: "„Falsch“ darunter schreiben, denn der Name fehlt"
+            correct: false
+            info: "Ein fehlender Name beweist nicht, dass es falsch ist."
+          - text: "Nichts prüfen, denn es geht nur um Sport"
+            correct: false
+            info: "Wer weiterleitet, trägt auch hier dazu bei, was andere glauben."
+        explanation: "Entscheidend sind Absender, Datum, Zweck und Belege, nicht der Ton."
       - type: matching
         id: zeichen-frage
         text: Welche Frage passt zu dem Warnzeichen?

@@ -21,6 +21,13 @@ blocks:
           - [falsch, "Zuverlässige Belege zeigen, dass es nicht stimmt."]
           - [Meinung, "Jemand bewertet; das kann man nicht messen."]
           - [unbestätigt, "Es gibt noch keine guten Belege, dafür oder dagegen."]
+      - type: note
+        title: Quelle und Behauptung
+        blocks:
+          - type: text
+            text: |
+              „Verlässlich“ oder „nicht verlässlich“ sagst du über eine **Quelle**. „Falsch“, „Meinung“ oder
+              „unbestätigt“ sagst du über eine **Behauptung**. Eine wenig verlässliche Quelle kann trotzdem recht haben.
   - type: section
     id: uebung
     title: Üben
@@ -29,7 +36,7 @@ blocks:
         id: urteil-zuordnen
         text: Ordne jeder Lage das Urteil zu.
         pairs:
-          - { left: "Die Schulseite sagt das Gegenteil", right: "falsch" }
+          - { left: "Die Schulseite sagt das Gegenteil der Meldung", right: "falsch" }
           - { left: "„Das neue Logo ist hässlich“", right: "Meinung" }
           - { left: "Nur ein Gerücht, noch kein Beleg", right: "unbestätigt" }
         distractors: ["bewiesen wahr"]
@@ -42,7 +49,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Welches Urteil passt?"
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jede Karte zu."
             grenzfall: Grenzfall
         examples:
@@ -61,11 +68,23 @@ blocks:
               }
           rejected:
             - { seed: 1, answer: {} }
-      - type: true-false
+      - type: single-choice
         id: unbestaetigt-falsch
-        text: Wenn ich für eine Meldung noch keinen Beleg gefunden habe, darf ich sie „falsch“ nennen.
-        answer: false
-        explanation: Ohne Beleg ist sie unbestätigt. „Falsch“ braucht einen Beleg, der dagegen spricht.
+        text: "Im Chat steht: „Das Freibad bleibt diesen Sommer zu.“ Du findest dazu nirgends etwas, weder dafür noch dagegen. Was schreibst du zurück?"
+        options:
+          - text: "Das ist unbestätigt, ich frage beim Freibad nach"
+            correct: true
+            info: "Ohne Beleg ist die Sache offen."
+          - text: "Das ist falsch, denn ich habe nichts gefunden"
+            correct: false
+            info: "„Falsch“ braucht einen Beleg, der dagegen spricht."
+          - text: "Das stimmt wohl, denn niemand widerspricht"
+            correct: false
+            info: "Fehlender Widerspruch ist kein Beleg."
+          - text: "Das ist eine Meinung, da kann man nichts prüfen"
+            correct: false
+            info: "Ob ein Bad öffnet, lässt sich prüfen."
+        explanation: "Unbestätigt heißt nicht falsch."
       - type: open-task
         id: urteil-schreiben
         task: |

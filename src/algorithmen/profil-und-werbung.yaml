@@ -53,7 +53,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Anzeige oder normaler Treffer?"
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jeden Treffer zu."
             grenzfall: Grenzfall
         examples:

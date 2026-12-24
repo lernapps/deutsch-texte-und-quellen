@@ -11,7 +11,7 @@
 - id: rundtanz
   zitat: "Liegt das Futter nah, tanzt sie einen Rundtanz."
   aussage: "Für nahe Ziele nutzt die Biene eine eigene Tanzform."
-  kern: "einen Rundtanz"
+  kern: "Liegt das Futter nah, tanzt sie einen Rundtanz"
   art: ergaenzen
   woran: "sie"
   einsatz: "die Sammlerin"
@@ -20,16 +20,16 @@
   stumm: "einen"
 - id: richtung
   zitat: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne."
-  aussage: "Der Tanz beschreibt das Ziel mithilfe eines Himmelskörpers."
+  aussage: "Die Richtung zum Ziel wird im Verhältnis zur Sonne angegeben."
   aehnlich: "oben"
-  kern: "bezogen auf die Sonne"
+  kern: "für die Richtung zum Ziel, bezogen auf die Sonne"
   alt: "Sonne"
   neu: "Erde"
   stumm: "geraden"
 - id: dauer
   zitat: "Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie."
   aussage: "Die Bienen erfahren auch, wie weit sie fliegen müssen."
-  kern: "desto länger dauert das Wackeln"
+  kern: "Je weiter das Ziel ist, desto länger dauert das Wackeln"
   art: ergaenzen
   woran: "sie"
   einsatz: "die Biene"
@@ -39,7 +39,7 @@
 - id: preis
   zitat: "Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis."
   aussage: "Die Forschung zum Tanz wurde hoch ausgezeichnet."
-  kern: "den Nobelpreis"
+  kern: "erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis"
   art: auslassen
   woran: "gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen"
   alt: "Arbeit"

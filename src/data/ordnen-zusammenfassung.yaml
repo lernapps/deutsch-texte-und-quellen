@@ -4,7 +4,7 @@
   saetze:
     - {
         id: basis,
-        text: "Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen.",
+        text: "In dem Sachtext „Wie Bienen den Weg beschreiben“ aus dem Jahr 2026 geht es darum, wie Honigbienen einander Futterplätze mitteilen.",
         platz: 1,
         hinweis: "Welcher Satz sagt, worum es überhaupt geht?",
       }
@@ -28,7 +28,7 @@
       }
     - {
         id: folge,
-        text: "Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.",
+        text: "Außerdem erklärt der Text, warum Bienen für den Obstbau wichtig sind.",
         platz: 5,
         hinweis: "„Außerdem“ ergänzt: Was war vorher die Hauptsache?",
       }

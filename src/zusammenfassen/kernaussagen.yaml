@@ -8,7 +8,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Der Bienentext ist lang, deine Zusammenfassung soll kurz sein. Danach kannst du sagen, was bleibt und was
+      Der Text „Wie Bienen den Weg beschreiben“ (unten in der ersten Markieraufgabe) ist lang, deine Zusammenfassung soll
+      kurz sein. Danach kannst du sagen, was bleibt und was
       wegfallen darf.
   - type: section
     id: regel
@@ -38,12 +39,13 @@ blocks:
           text: { file: bienen }
           credit: { file: bienen, as: credit }
           tasks:
-            - task: "Markiere die Kernaussage des dritten Absatzes: Was sagt der Tanz über das Ziel?"
+            - task: "Dritter Absatz: Was verrät der Tanz über das Ziel? Markiere die zwei Angaben einzeln."
               category: Kernaussage
               share: 0.5
               passages:
                 - "Die Richtung des geraden Laufs steht für die Richtung zum Ziel"
-            - task: "Markiere die Kernaussage zum Rund- und Schwänzeltanz: Wann tanzt die Biene wie?"
+                - "Je weiter das Ziel ist, desto länger dauert das Wackeln"
+            - task: "Wann tanzt die Biene welchen Tanz? Markiere zwei Stellen einzeln, je eine für jeden Tanz."
               category: Kernaussage
               share: 0.5
               passages:
@@ -52,7 +54,11 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: [{ quote: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel" }]
+              answer:
+                [
+                  { quote: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel" },
+                  { quote: "Je weiter das Ziel ist, desto länger dauert das Wackeln" },
+                ]
           rejected:
             - seed: 1
               answer: [{ quote: "Honigbienen sammeln Nektar und Pollen." }]
@@ -64,7 +70,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Was ist das für ein Satz?"
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jeden Satz zu."
             grenzfall: Grenzfall
         examples:
@@ -89,7 +95,7 @@ blocks:
           - text: Karl von Frisch erhielt 1973 zusammen mit zwei anderen den Nobelpreis.
             correct: true
             info: Das ist eine Einzelheit. Der Text bleibt auch ohne sie verständlich.
-          - text: Die Richtung des Laufs gibt die Richtung zum Ziel zur Sonne an.
+          - text: Die Laufrichtung zeigt, in welchem Winkel zur Sonne das Ziel liegt.
             correct: false
             info: Das ist eine zentrale Information über den Code.
         explanation: Zahlen, Namen und Ehrungen lassen sich oft weglassen, ohne dass der Kern verloren geht.

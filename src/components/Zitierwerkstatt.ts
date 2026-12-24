@@ -188,9 +188,12 @@ export function lesen(a: string): Gelesen {
 
 export type Teil = { art: "wort"; w: string } | { art: "weg" } | { art: "neu"; w: string };
 
+/** [o]hne, [S]ie: ein angepasster Anfangsbuchstabe gehört zum Wort. */
+const buchstabe = (s: string) => s.replace(/\[(\p{L})\](?=\p{L})/gu, "$1");
+
 export function teile(inhalt: string): Teil[] {
   const out: Teil[] = [];
-  for (const stueck of inhalt.split(/(\[[^\]]*\]|…|\.\.\.)/)) {
+  for (const stueck of buchstabe(inhalt).split(/(\[[^\]]*\]|…|\.\.\.)/)) {
     const k = /^\[([^\]]*)\]$/.exec(stueck);
     if (/^(…|\.\.\.)$/.test(stueck)) out.push({ art: "weg" });
     else if (!k) out.push(...woerter(stueck).map((w) => ({ art: "wort" as const, w })));
@@ -251,7 +254,9 @@ export type Grund =
   | "zuLang"
   | "auslassungFalsch"
   | "ergaenzungFalsch"
-  | "innenFalsch";
+  | "innenFalsch"
+  | "rundeKlammern"
+  | "satzzeichen";
 
 export interface Befund {
   grund: Grund;
@@ -291,12 +296,33 @@ function woranLiegts(alle: readonly Wort[], ws: string[]): Befund {
   return { grund: "nichtImText" };
 }
 
+const glatt = (s: string) =>
+  s
+    .replace(/[„“”"»«‚‘’']/g, "'")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLocaleLowerCase("de");
+
+/** Stehen die Stücke zwischen den gekennzeichneten Änderungen auch mit ihren Satzzeichen so im Text? */
+function zeichenStimmen(text: string, inhalt: string): boolean {
+  const original = glatt(
+    zeilen(text)
+      .map((z) => z.text)
+      .join(" "),
+  );
+  return buchstabe(inhalt)
+    .split(/\[[^\]]*\]|…|\.\.\./)
+    .map((s) => glatt(s).replace(/^[.,;:!?\s]+|[.,;:!?\s]+$/g, ""))
+    .every((s) => original.includes(s));
+}
+
 /** Prüft ein geschriebenes Zitat: `undefined`, wenn es stimmt. */
 export function befund(props: { text: string }, s: Stelle, art: Art | undefined, a: string): Befund | undefined {
   const g = lesen(a);
   if (g.zeichen === "keine") return { grund: "keineZeichen" };
   if (g.zeichen === "halb") return { grund: "halbeAussen" };
   if (g.rest !== "") return { grund: "aussenrum" };
+  if (/\(\s*(…|\.\.\.)\s*\)/.test(g.inhalt)) return { grund: "rundeKlammern" };
   const alle = textwoerter(props.text);
   const soll = ort(props.text, s.zitat);
   const ts = teile(g.inhalt);
@@ -339,6 +365,7 @@ export function befund(props: { text: string }, s: Stelle, art: Art | undefined,
   if (s.zitat.includes("„") && /[„“"]/.test(g.inhalt)) return { grund: "innenFalsch" };
   if (art === "innen" && (/[„“"]/.test(g.inhalt) || !/[‚'][^‘’']+[‘’']/.test(g.inhalt)))
     return { grund: "innenFalsch" };
+  if (!zeichenStimmen(props.text, g.inhalt)) return { grund: "satzzeichen" };
   if (!g.zeile) return { grund: "keineZeile" };
   const von = (alle[fund.von] as Wort).zeile;
   const bis = (alle[fund.bis] as Wort).zeile;

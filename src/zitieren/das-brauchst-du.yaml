@@ -15,6 +15,13 @@ blocks:
       - type: text
         text: |
           Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie tanzt vor den anderen (vgl. Z. 4 f.).
+  - type: note
+    title: Zwei Abkürzungen
+    blocks:
+      - type: text
+        text: |
+          **Z. 4 f.** heißt: Zeile 4 und die folgende. **vgl.** (vergleiche) steht davor, wenn du die Stelle nicht wörtlich
+          übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du gleich liest.
   - type: self-test
     question: "Jemand schreibt: „Bei weiten Zielen tanzt die Biene anders. Das steht im Text.“ Was macht das nachprüfbar?"
     options:

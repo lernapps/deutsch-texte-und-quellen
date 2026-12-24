@@ -19,7 +19,7 @@ blocks:
         caption: So gehst du vor
         header: [Schritt, So geht es]
         rows:
-          - [Querlesen, "bei zwei anderen Stellen suchen, die nicht voneinander abschreiben"]
+          - [Querlesen, "die Meldung verlassen und bei anderen Stellen suchen, die nicht voneinander abschreiben"]
           - [Bild prüfen, "Woher stammt es? Wann wurde es gemacht? Zeigt es, was die Meldung behauptet?"]
       - type: note
         title: Vorsicht
@@ -37,10 +37,10 @@ blocks:
         text: Du siehst ein Foto mit „Heute in Flussdorf!“. In welcher Reihenfolge gehst du vor?
         items:
           - "stutzen und nicht sofort weiterleiten"
-          - "suchen, wann und wo das Foto zuerst auftauchte"
-          - "bei einer zweiten, unabhängigen Stelle nachsehen"
+          - "bei anderen Stellen und zur Herkunft des Fotos suchen"
+          - "vergleichen, ob Ort, Zeit und Inhalt zur Meldung passen"
           - "erst dann urteilen und entscheiden, ob ich es teile"
-        explanation: Erst innehalten, dann prüfen, dann handeln.
+        explanation: Erst innehalten, dann suchen, vergleichen und zuletzt urteilen.
       - type: vue-component
         id: was-bestaetigt
         component: Sortieren
@@ -49,7 +49,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Bestätigt das die Meldung?"
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jede Karte zu."
             grenzfall: Grenzfall
         examples:

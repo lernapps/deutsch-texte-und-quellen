@@ -50,11 +50,23 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: true-false
+      - type: single-choice
         id: sinn-aendern
-        text: Ein Zitat darf man so kürzen, dass es etwas anderes sagt, wenn man […] setzt.
-        answer: false
-        explanation: Auch mit Kennzeichnung muss der Sinn gleich bleiben.
+        text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?"
+        options:
+          - text: "Der Sinn ist verändert, denn die Bedingung fehlt"
+            correct: true
+            info: "Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger."
+          - text: "Alles ist gut, denn jede Lücke ist gekennzeichnet"
+            correct: false
+            info: "Kennzeichnen reicht nicht, der Sinn muss gleich bleiben."
+          - text: "Nur die eckigen Klammern müssten rund sein"
+            correct: false
+            info: "Eigene Änderungen stehen in eckigen Klammern."
+          - text: "Ein Zitat darf man überhaupt nicht kürzen"
+            correct: false
+            info: "Kürzen ist erlaubt, wenn der Sinn bleibt."
+        explanation: "Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern."
       - type: matching
         id: zeichen-zuordnen
         text: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
@@ -75,7 +87,7 @@ blocks:
           - text: „Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.).
             correct: false
             info: Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben.
-          - text: „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 9 f.).
+          - text: „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 8–10).
             correct: false
             info: Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
           - text: „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.

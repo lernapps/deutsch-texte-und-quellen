@@ -22,6 +22,10 @@ blocks:
           - [passende Treffer schneller finden, immer mehr vom Gleichen]
           - ["neue Dinge entdecken, die zu dir passen", man bleibt länger als geplant]
           - [weniger Unpassendes, andere Sichtweisen kommen seltener vor]
+      - type: definition
+        term: Personalisierung
+        explanation: |
+          Der Feed wird auf eine Person zugeschnitten: Aus ihren Reaktionen wird ausgewählt, was sie als Nächstes sieht.
       - type: note
         title: „Filterblase“
         blocks:
@@ -42,11 +46,23 @@ blocks:
           - { left: "Ich suche selbst eine zweite Quelle", right: "etwas, das ich tun kann" }
         distractors: ["ein Beweis für die Filterblase"]
         explanation: Vorteil, Nachteil und eigenes Handeln gehören zum Abwägen dazu.
-      - type: true-false
+      - type: single-choice
         id: blase-bewiesen
-        text: Es ist eindeutig bewiesen, dass alle Menschen online in einer Filterblase sitzen.
-        answer: false
-        explanation: Die Forschung sieht das unterschiedlich. Die starke Behauptung ist nicht belegt.
+        text: "Kim behauptet: „Ich sehe nur noch Skatevideos. Also ist bewiesen, dass alle in einer Filterblase leben.“ Was ist daran falsch?"
+        options:
+          - text: "Ein einzelner Feed belegt nichts über alle Menschen"
+            correct: true
+            info: "Aus einem Fall folgt nichts Allgemeines, und die Forschung ist sich uneinig."
+          - text: "Ein Feed kann gar nicht einseitig werden"
+            correct: false
+            info: "Doch, das kann passieren."
+          - text: "Skatevideos zählen nicht als Meinung, also stimmt alles"
+            correct: false
+            info: "Der Fehler liegt im Schluss auf alle."
+          - text: "Richtig ist, dass niemand in einer Filterblase lebt"
+            correct: false
+            info: "Auch das ist nicht belegt."
+        explanation: "Starke Behauptungen brauchen mehr als eine eigene Beobachtung."
       - type: single-choice
         id: gegensteuern
         text: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
@@ -67,8 +83,8 @@ blocks:
       - type: open-task
         id: erklaeren-und-abwaegen
         task: |
-          Erkläre in vier bis sechs Sätzen, warum Mara ein anderes Bild ihres Feeds hat als Jonas. Nenne einen Vorteil,
-          einen Nachteil und was du selbst tun kannst.
+          Mara gibt oft Tiervideos ein Like, Jonas hört Musikvideos bis zum Ende. Erkläre in vier bis sechs Sätzen, warum
+          ihre Feeds verschieden aussehen. Nenne einen Vorteil, einen Nachteil und was du selbst tun kannst.
         points:
           - text: Ich erkläre, dass Reaktionen Signale sind, aus denen der Feed Themen auswählt.
             source: /algorithmen/feed/#regel
@@ -82,3 +98,41 @@ blocks:
           mehr Tierbeiträge; Jonas mag Musik und sieht mehr davon. Das kann praktisch sein, weil man Passendes findet,
           es kann aber dazu führen, dass man länger bleibt und anderes selten sieht. Ich kann gezielt andere Quellen
           aufsuchen und mir eine Zeitgrenze setzen.
+      - type: open-task
+        id: alles-zusammen
+        task: |
+          Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist
+          bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit
+          Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed
+          solche Beiträge öfter zeigen kann.
+        material:
+          - type: table
+            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)"
+            header: [Zeile, Text]
+            rows:
+              - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
+              - ["12", "Eine Gruppe von Fachleuten aus der"]
+              - ["13", "Schlafmedizin empfiehlt für das Alter von 13"]
+              - ["14", "bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."]
+              - ["15", "Wer an Schultagen zu wenig schläft, holt den"]
+              - ["16", "Schlaf oft am Wochenende nach."]
+              - ["17", "Dann liegen die Schlafzeiten an freien Tagen"]
+              - ["18", "ganz anders als an Schultagen. Fachleute"]
+              - ["19", "nennen das „sozialen Jetlag“: Der Körper lebt"]
+              - ["20", "gewissermaßen in zwei Zeitzonen. Bei"]
+        points:
+          - text: Meine Frage passt zur Behauptung, und jede Stelle hat eine Zeile.
+            source: /exzerpieren/woertlich-oder-eigen/#regel
+          - text: Mein Zitat steht im Wortlaut, in Anführungszeichen und mit Zeile.
+            source: /zitieren/belegen/#regel
+          - text: Die Quellenangabe nennt, was man zum Finden braucht.
+            source: /quellen/angabe-bauen/#regel
+          - text: Mein Urteil passt zu den Belegen.
+            source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
+          - text: Ich erkläre, dass Reaktionen auf solche Beiträge ihnen Punkte geben.
+            source: /algorithmen/feed/#regel
+        solution: |
+          Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis
+          10 Stunden (vgl. Z. 14 f.). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“
+          (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. 2026. Die Behauptung ist falsch,
+          denn die Empfehlung liegt deutlich höher. Wer solche Beiträge ansieht oder liket, gibt dem Thema Punkte.

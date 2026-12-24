@@ -22,6 +22,13 @@ blocks:
           - [Buch, "Name, Vorname: Titel. Ort: Verlag Jahr, S. x."]
           - [Internetseite, "Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ)."]
       - type: note
+        title: Zwei Wörter
+        blocks:
+          - type: text
+            text: |
+              **Urheber** ist, wer den Inhalt gemacht hat: eine Person oder ein Verein. **Abruf** ist der Tag, an dem du
+              die Internetseite angesehen hast, denn Seiten ändern sich.
+      - type: note
         title: Andere Formen
         blocks:
           - type: text
@@ -48,11 +55,23 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: true-false
+      - type: single-choice
         id: adresse-reicht
-        text: Bei einer Internetseite reicht die Adresse als Quellenangabe.
-        answer: false
-        explanation: Es gehören auch Urheber, Titel und Abrufdatum dazu.
+        text: "Ben gibt an: „www.imkerverein.example/tanz (Abruf: 12.03.2026).“ Was fehlt, damit man Herkunft und Inhalt einschätzen kann?"
+        options:
+          - text: "Urheber und Titel der Seite"
+            correct: true
+            info: "Die Adresse allein sagt nicht, wer dort was schreibt."
+          - text: "Verlag und Ort des Verlags"
+            correct: false
+            info: "Die gehören zu einem Buch."
+          - text: "Seitenzahl und Zeilennummer"
+            correct: false
+            info: "Eine Internetseite hat meist keine Seitenzahlen."
+          - text: "Die Uhrzeit des Abrufs"
+            correct: false
+            info: "Der Tag genügt."
+        explanation: "Zur Internetseite gehören Urheber, Titel, Adresse und Abrufdatum."
       - type: matching
         id: teile-zuordnen
         text: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.

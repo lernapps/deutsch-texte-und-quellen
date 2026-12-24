@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vite-plus/test";
 import { parse } from "yaml";
 import {
+  befund,
   check,
   generate,
   lesen,
@@ -91,4 +92,12 @@ describe("check", () => {
     expect(check(t, muster({ text }, i, "innen").replaceAll("‚", "„").replaceAll("‘", "“"))).toBe(false);
     expect(lesen("„a [...] b“ (Z. 3 f.)").zeile).toEqual({ von: 3, bis: 4 });
   });
+});
+
+it("angepasster Anfangsbuchstabe gilt, runde Klammern und fehlendes Komma nicht", () => {
+  const text = "Sie tanzt vor den anderen.\nEr zeigt den Weg, bezogen auf die Sonne.";
+  const s = { id: "a", zitat: "Er zeigt den Weg, bezogen auf die Sonne.", aussage: "", kern: "den Weg" };
+  expect(befund({ text }, s, undefined, "„[e]r zeigt den Weg, bezogen auf die Sonne“ (Z. 2)")).toBeUndefined();
+  expect(befund({ text }, s, undefined, "„Er zeigt den Weg bezogen auf die Sonne“ (Z. 2)")?.grund).toBe("satzzeichen");
+  expect(befund({ text }, s, "auslassen", "„Er zeigt den Weg (…)“ (Z. 2)")?.grund).toBe("rundeKlammern");
 });

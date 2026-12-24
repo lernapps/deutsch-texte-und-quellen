@@ -69,32 +69,44 @@ blocks:
             - { seed: 1, answer: wortlaut }
           rejected:
             - { answer: unbekannt }
-      - type: true-false
+      - type: single-choice
         id: eigene-worte
-        text: Wer eine Stelle mit eigenen Worten wiedergibt, setzt Anführungszeichen und schreibt die Zeile dazu.
-        answer: false
-        explanation: |
-          Anführungszeichen versprechen den Wortlaut. Bei eigenen Worten stehen keine, dafür „vgl.“ vor der
-          Zeilenangabe.
+        text: "Mia schreibt: Die Biene „zeigt mit ihrem Tanz, wo Futter ist“ (Z. 4 f.). Im Text steht dieser Satz nicht. Wie verbessert sie das?"
+        options:
+          - text: "Ohne Anführungszeichen und mit „vgl.“ vor der Zeile"
+            correct: true
+            info: "Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an."
+          - text: "Mit Anführungszeichen, aber ohne Zeilenangabe"
+            correct: false
+            info: "Der Wortlaut stimmt trotzdem nicht."
+          - text: "Mit halben Anführungszeichen um dieselben Wörter"
+            correct: false
+            info: "Halbe Zeichen stehen für ein Zitat im Zitat."
+          - text: "Mit […] am Anfang und am Ende des Satzes"
+            correct: false
+            info: "[…] kennzeichnet Auslassungen aus einem echten Zitat."
+        explanation: "Anführungszeichen versprechen den Wortlaut."
       - type: open-task
         id: absatz-schreiben
         task: |
           Schreib drei bis fünf Sätze für das Bienenreferat: Wie teilt eine Sammlerin den anderen mit, wo Futter ist?
           Nutze zwei wörtliche Zitate aus dem Text, eines davon angepasst.
         material:
-          - type: quote
-            text: |
-              Liegt das Futter nah, tanzt sie einen Rundtanz. […] Bei weiteren Zielen tanzt sie den Schwänzeltanz. […]
-              Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. […] Je weiter das
-              Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.
-            origin:
-              {
-                author: Text für diese App,
-                work: "Wie Bienen den Weg beschreiben, Zeilen 6 bis 16 (gekürzt)",
-                year: 2026,
-              }
-            source: eigener Text nach den Quellen unter der Aufgabe zum Lesetext
-            licence: CC-BY-4.0
+          - type: table
+            caption: "Ausschnitt aus „Wie Bienen den Weg beschreiben“ (Text für diese App, 2026)"
+            header: [Zeile, Text]
+            rows:
+              - ["6", "Liegt das Futter nah, tanzt sie einen"]
+              - ["7", "Rundtanz. Er zeigt: Es gibt in der Nähe"]
+              - ["8", "etwas zu holen. Bei weiteren Zielen tanzt"]
+              - ["9", "sie den Schwänzeltanz. Dabei läuft sie ein"]
+              - ["10", "gerades Stück und wackelt mit dem Hinterleib."]
+              - ["11", "Die Richtung des geraden Laufs steht für die"]
+              - ["12", "Richtung zum Ziel, bezogen auf die Sonne."]
+              - ["13", "Läuft die Biene auf der Wabe senkrecht nach"]
+              - ["14", "oben, heißt das: Fliegt in Richtung der Sonne."]
+              - ["15", "Je weiter das Ziel ist, desto länger dauert"]
+              - ["16", "das Wackeln und desto öfter wackelt sie."]
         points:
           - text: Jedes Zitat steht im Wortlaut und in Anführungszeichen.
             source: /zitieren/belegen/#regel
@@ -106,4 +118,5 @@ blocks:
         solution: |
           Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen
           Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum
-          Ziel, bezogen auf die Sonne“ (Z. 11 f.). So wissen die anderen, wohin sie fliegen müssen.
+          Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 14 f.). So wissen die
+          anderen, wohin und wie weit sie fliegen müssen.

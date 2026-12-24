@@ -45,7 +45,7 @@ blocks:
           anzahl: 6
           texte:
             karte: "Beantwortet der Satz die Frage?"
-            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jeden Satz zu."
             grenzfall: Grenzfall
         examples:
@@ -62,10 +62,12 @@ blocks:
           tasks:
             - task: "Deine Frage: Wann werden Jugendliche müde, und was passiert morgens? Markiere die Stelle, die beides sagt."
               category: Antwort
+              share: 0.4
               passages:
                 - "Viele werden erst spät am Abend müde. Der Wecker klingelt aber weiterhin früh"
             - task: "Deine Frage: Wie viel Schlaf sollen Jugendliche bekommen? Markiere die Stelle mit der Antwort."
               category: Antwort
+              share: 0.3
               passages:
                 - "von 13 bis 18 Jahren 8 bis 10 Stunden in 24 Stunden"
         examples:

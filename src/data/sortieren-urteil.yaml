@@ -13,7 +13,7 @@
       }
     - {
         id: socken,
-        text: "Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied.",
+        text: "Socken links herum machen schlauer. Mehrere große Tests mit zusammen 2000 Erwachsenen fanden keinen Unterschied.",
         fach: falsch,
         hinweis: "Spricht ein Test dagegen?",
       }
