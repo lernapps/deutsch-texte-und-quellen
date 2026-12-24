@@ -222,6 +222,22 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# Entwurf für den Katalog; `creator` und `commit` trägt ein, wer den Eintrag öffnet (nach dem Merge).
+title: Texte und Quellen
+subject: deutsch
+grades: [9, 10]
+summary: >-
+  Du schreibst Stellen aus Texten heraus, fasst zusammen, zitierst und gibst Quellen an. Du prüfst Meldungen und
+  spielst nach, wie ein Feed Beiträge auswählt. Jede Aufgabe gibt sofort eine Rückmeldung.
+url: https://lernapps.net/deutsch-texte-und-quellen/
+keywords: [Exzerpt, Zusammenfassung, Zitieren, Quellenangabe, Falschmeldungen, Fake News, Algorithmus, Filterblase]
+source: https://github.com/lernapps/deutsch-texte-und-quellen
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -230,12 +246,16 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit bis zum Checkpoint „Veröffentlichen“: Recherche, Plan und Musterseite bestätigt, Vorschau-PR grün. Nicht veröffentlicht, nicht eingetragen.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+0 Nachrichten eines Menschen. Eine Antwort der Orchestrator-Session zur Musterseite (Zuordnungen mit einer Angabe mehr als Lagen).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Selbsteinschätzung: 4 Übungen je Kapitel, 24 insgesamt, über dem Richtwert.
+- Katalog: Klassen 9 und 10 aus der Richtstufe.
+- Urteil „verlässlich / mit Vorsicht / nicht verlässlich“: Regel aus der übernommenen Komponente, jetzt auf der Seite erklärt.
+- Form der Quellenangabe und Zeilenangabe: Konvention dieser App, Schulen weichen ab.
+- Ob die schwereren Aufgaben für Jugendliche passen, ist nicht mit echten Lernenden erprobt.
