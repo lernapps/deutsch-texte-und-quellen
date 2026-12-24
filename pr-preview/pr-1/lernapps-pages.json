@@ -76,6 +76,83 @@
       "competencies": [
         "zitieren"
       ]
+    },
+    {
+      "path": "quellen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/recherchieren"
+    },
+    {
+      "path": "quellen/angabe-bauen/",
+      "title": "So baust du eine Quellenangabe",
+      "competencies": [
+        "quellen-angeben"
+      ]
+    },
+    {
+      "path": "quellen/finden-und-ordnen/",
+      "title": "Liste führen und prüfen",
+      "competencies": [
+        "quellen-angeben"
+      ]
+    },
+    {
+      "path": "falschmeldungen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": [
+        "deutsch/quellen-pruefen",
+        "deutsch/nachricht-und-kommentar"
+      ]
+    },
+    {
+      "path": "falschmeldungen/warnzeichen/",
+      "title": "Die vier Fragen an eine Meldung",
+      "competencies": [
+        "falschmeldungen-erkennen"
+      ]
+    },
+    {
+      "path": "falschmeldungen/querlesen-und-bild/",
+      "title": "Querlesen und Bilder prüfen",
+      "competencies": [
+        "falschmeldungen-erkennen"
+      ]
+    },
+    {
+      "path": "falschmeldungen/falsch-meinung-unbestaetigt/",
+      "title": "Falsch, Meinung oder unbestätigt",
+      "competencies": [
+        "falschmeldungen-erkennen"
+      ]
+    },
+    {
+      "path": "algorithmen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": [
+        "deutsch/privatsphaere-im-netz",
+        "deutsch/recherchieren"
+      ]
+    },
+    {
+      "path": "algorithmen/feed/",
+      "title": "Wie ein Feed auswählt",
+      "competencies": [
+        "algorithmen-und-soziale-medien"
+      ]
+    },
+    {
+      "path": "algorithmen/profil-und-werbung/",
+      "title": "Profil und Werbung",
+      "competencies": [
+        "algorithmen-und-soziale-medien"
+      ]
+    },
+    {
+      "path": "algorithmen/folgen/",
+      "title": "Folgen abwägen",
+      "competencies": [
+        "algorithmen-und-soziale-medien"
+      ]
     }
   ]
 }

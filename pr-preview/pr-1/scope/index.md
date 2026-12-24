@@ -73,6 +73,71 @@ Ein Zitat prüft man Wort für Wort am Original: Stimmen Wortlaut, Anführungsze
 Auslassungen und Ergänzungen gekennzeichnet? In einem eigenen Absatz führt man jedes Zitat mit eigenen Worten ein
 und erklärt, was es belegt.
 
+## Quellen angeben
+
+### Das brauchst du
+
+Wiederholung: Beim Recherchieren merkt man sich, wo eine Information steht, bevor man weiterliest.
+
+### So baust du eine Quellenangabe
+
+Eine Quellenangabe nennt, was man braucht, um die Quelle wiederzufinden. Buch: „Name, Vorname: Titel. Ort: Verlag
+Jahr, S. x.“ Internetseite: „Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ).“ Schulen nutzen leicht abweichende
+Formen; wichtig sind Vollständigkeit und Einheitlichkeit.
+
+### Liste führen und prüfen
+
+Am Ende eines Textes steht die Quellenliste, alphabetisch nach dem Namen. Jede Angabe ist vollständig. Kleine
+Abweichungen in der Form sind erlaubt, solange alles da ist und man bei einer Form bleibt.
+
+## Falschmeldungen erkennen
+
+### Das brauchst du
+
+Wiederholung: Vier Fragen an jede Quelle (Wer, Wann, Wozu, Belege). Eine Nachricht berichtet, ein Kommentar
+bewertet.
+
+### Die vier Fragen an eine Meldung
+
+Eine Meldung prüft man mit vier Fragen: Wer steht dahinter, wann ist sie entstanden, wozu (informieren,
+unterhalten, verkaufen, überzeugen), welche Belege gibt es? Großschreibung, Ausrufezeichen und „Sofort teilen!“
+sind Warnzeichen, aber kein Beweis: Auch reißerische Meldungen können wahr sein, ruhige können falsch sein.
+
+### Querlesen und Bilder prüfen
+
+Querlesen heißt: die Meldung verlassen und bei anderen, unabhängigen Stellen nachsehen. Ein Bild beweist nichts,
+solange man nicht weiß, woher es stammt und was es zeigt; ein echtes Foto kann aus einem anderen Zusammenhang
+stammen.
+
+### Falsch, Meinung oder unbestätigt
+
+Eine Behauptung kann falsch sein (Belege sprechen dagegen), eine Meinung (bewertet, nicht prüfbar) oder
+unbestätigt (noch keine ausreichenden Belege). „Unbestätigt“ heißt nicht „falsch“.
+
+## Algorithmen und soziale Medien
+
+### Das brauchst du
+
+Wiederholung: Wer etwas im Netz tut, hinterlässt Spuren. Ein Treffer weit oben ist nicht automatisch der beste.
+
+### Wie ein Feed auswählt
+
+Ein Algorithmus ist eine Folge von Regeln. Ein Feed berechnet aus Reaktionen (Like, Verweildauer, Überspringen),
+welche Themen wie oft erscheinen. In dieser App gibt es eine einfache offene Regel; echte Plattformen nutzen viele
+weitere Signale und legen ihre Regeln nicht offen.
+
+### Profil und Werbung
+
+Aus vielen Signalen entsteht ein Nutzerprofil: Vermutungen über Interessen. Suchmaschinen und Netzwerke nutzen es,
+um Treffer und Werbung auszuwählen. Werbung ist gekennzeichnet, oft klein („Anzeige“, „gesponsert“) und sieht wie
+ein normaler Treffer aus.
+
+### Folgen abwägen
+
+Personalisierung kann praktisch sein, sie kann aber auch die Zeit am Bildschirm verlängern und das Bild der Welt
+verengen. Ob es „Filterblasen“ in starker Form gibt, ist in der Forschung umstritten. Man kann selbst
+gegensteuern: andere Quellen aufsuchen, Einstellungen ansehen, Pausen machen.
+
 ## Gehört nicht dazu
 
 - Gedichte und literarische Texte deuten
