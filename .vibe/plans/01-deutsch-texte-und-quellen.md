@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 4 }
 ---
@@ -28,6 +28,7 @@ Jugendliche wissen bei jeder Information, woher sie kommt: Sie exzerpieren, fass
 - Einheiten-App `subject: deutsch`, sechs Kapitel wie im Auftrag.
 
 - `scope`: in `src/app.yaml` und auf jeder Seite, weil die App offene Aufgaben (`open-task`) bekommt.
+- Selbsteinschätzung je Kapitel mit 4 Übungen (24 in der App, etwas über dem Richtwert 15 bis 20), damit je geprüfter Seite 2 Aufgaben bleiben (guess).
 
 ## Notes
 
@@ -48,6 +49,8 @@ Sachtexte: eigene Texte für die App (CC BY 4.0), Tatsachen an genannten Quellen
 
 Kapitel und Seiten (Entwurf; je Kapitel zuerst eine Wiederholungsseite mit den genannten Bausteinen, dann 2–4 Seiten):
 1 Exzerpieren (`exzerpt`; recap markieren-und-gliedern) · 2 Zusammenfassen (`sachtext-zusammenfassen`; recap inhaltsangabe, sachtext-aufbau) · 3 Zitieren (`zitieren`; recap textbelege-angeben) · 4 Quellenangaben (`quellen-angeben`; recap recherchieren) · 5 Falschmeldungen (`falschmeldungen-erkennen`; recap quellen-pruefen, nachricht-und-kommentar) · 6 Algorithmen (`algorithmen-und-soziale-medien`; recap privatsphaere-im-netz, recherchieren).
+
+Prüfungen (Code): Kind-Prüfer und Fach-Prüfer (ganze App), Fable-Prüfer (Passung, Didaktik, Trivialität, Steigerung), danach Kind und Fach erneut auf die geänderten Stellen. Behoben: vertauschte Rückmeldungen, zwei richtige Antworten, zu enge Markier- und Zitatprüfung, falsche Zeilenangaben, fehlende Regeln auf den Seiten, triviale Aufgaben durch Fälle, Fehlersuchen und Vergleiche ersetzt, Reihenfolge leicht nach schwer, Abschlussaufgabe über alle Kapitel. Die allerletzten Korrekturen sind mit Tests und `lernapps check` geprüft, nicht erneut von einem Prüfer. Offen, klein: Die Zitierwerkstatt prüft nicht jedes Satzzeichen am Rand; echte Plattformen bildet der Feed nicht ab; ob die Aufgaben für Jugendliche zu schwer sind, ist nicht mit echten Lernenden erprobt.
 
 ## Explore
 
@@ -179,14 +182,14 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
 - [x] K4 Quellenangaben mit QuellenCheck Modus quellenangabe
 - [x] K5 Falschmeldungen
 - [x] K6 Algorithmen mit FeedSimulator
-- [ ] Selbsteinschätzungen, Glossar, Prüfer Kind und Fach, Fable-Prüfer, Korrekturen
+- [x] Selbsteinschätzungen, Glossar, Prüfer Kind und Fach, Fable-Prüfer, Korrekturen
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
@@ -198,10 +201,10 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
