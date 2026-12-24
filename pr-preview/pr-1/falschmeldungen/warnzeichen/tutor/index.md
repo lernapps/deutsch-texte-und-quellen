@@ -67,8 +67,7 @@ Die vier Zwecke (Wozu):
 Von den vier Antworten zum Urteil über eine Quelle:
 - Urteil | Wann
 - verlässlich | alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt
-- nicht verlässlich | drei Antworten sind schlecht, etwa kein Name, zu alt, kein Beleg
-- auch nicht verlässlich | kein Beleg und dazu kein Name oder ein Verkauf
+- nicht verlässlich | drei Antworten sind schlecht. Oder: kein Beleg und dazu kein Name oder ein Verkauf
 - mit Vorsicht | alles dazwischen
 
 **Merke: So liest du die Meldung**
@@ -95,7 +94,7 @@ Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
 
 - Aufgabe: Ein Beitrag meldet „Hitzefrei am Freitag“. Welche Frage trifft welche Auffälligkeit?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Gepostet: vor 6 Jahren“ – Wann?; Die Person, die das schreibt, verkauft Ventilatoren – Wer?; Darunter: „Ventilator Kühli, 29 € – in den Warenkorb“ – Wozu?; „Das haben alle schon gehört.“ – Belege?
+- Lösung: „Gepostet: vor 6 Jahren“ – Wann?; Unterschrieben mit „Ventilatorenhändlerin“, nicht vom Schulamt – Wer?; Darunter: „Ventilator Kühli, 29 € – in den Warenkorb“ – Wozu?; „Das haben alle schon gehört.“ – Belege?
 - Erklärung: Jede Auffälligkeit führt zu einer der vier Fragen.
 - Link: [../?via=tutor#zeichen-frage](../?via=tutor#zeichen-frage)
 

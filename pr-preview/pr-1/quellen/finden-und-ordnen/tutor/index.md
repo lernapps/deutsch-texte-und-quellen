@@ -102,13 +102,13 @@ Worauf du achtest:
 
 ### Aufgabe einheitlich
 
-- Aufgabe: Deine Liste soll einheitlich sein. Welche Angabe passt nicht zu den anderen?
+- Aufgabe: Deine Liste soll einheitlich sein. Welche Angabe hat eine andere Form als die Buchangaben dieser App?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57. – Sie folgt der Form dieser App.
   - ✓ Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12. – Vollständig, aber in einer anderen Form: Das Jahr steht in Klammern.
   - ✗ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34. – Sie folgt der Form dieser App.
-  - ✗ Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). – Eine Internetseite hat ihre eigene Form, sie steht so in der App.
+  - ✗ Berger, Anna: Obst und Bienen. Hafenau: Leuchtturm 2021, S. 8. – Sie folgt der Form dieser App.
 - Lösung: Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12.
 - Erklärung: In einer Liste stehen alle Angaben in derselben Form.
 - Link: [../?via=tutor#einheitlich](../?via=tutor#einheitlich)

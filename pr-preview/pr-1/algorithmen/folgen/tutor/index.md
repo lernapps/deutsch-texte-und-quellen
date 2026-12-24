@@ -131,7 +131,7 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 ### Aufgabe alles-zusammen
 
-- Aufgabe: Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed solche Beiträge öfter zeigen kann.
+- Aufgabe: Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed solche Beiträge öfter zeigen kann. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse lernapps.net/deutsch-texte-und-quellen.
 - Material:
   - Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026):
   - - Zeile | Text

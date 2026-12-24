@@ -46,7 +46,7 @@ Zeile. Ohne Beleg kann niemand prüfen, ob sie stimmt.
 
 **Beispiel: Beispiel**
 
-Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie tanzt vor den anderen (vgl. Z. 4 f.).
+Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie bewegt sich tanzend vor den übrigen Bienen (vgl. Z. 4 f.).
 
 **Merke: Zwei Abkürzungen**
 

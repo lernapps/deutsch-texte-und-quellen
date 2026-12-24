@@ -68,13 +68,13 @@ Was bleibt, was fällt weg:
 
 ### Aufgabe weglassen
 
-- Aufgabe: Vier Stellen aus dem Bienentext. Welche kannst du streichen, ohne dass man den Code nicht mehr versteht?
+- Aufgabe: Vier Stellen aus dem Bienentext. Welche kannst du streichen, und man versteht den Code trotzdem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“ – Das ist die Regel für die Richtung.
   - ✓ „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“ – Das ist ein Beispiel für den Satz davor.
   - ✗ „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“ – Das ist die Regel für die Entfernung.
-  - ✗ „Liegt das Futter nah, tanzt sie einen Rundtanz. Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ – Das sagt, wann welcher Tanz kommt, also gehört es hinein.
+  - ✗ „Liegt das Futter nah, tanzt sie einen Rundtanz. […] Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ – Das sagt, wann welcher Tanz kommt, also gehört es hinein.
 - Lösung: „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“
 - Erklärung: Beispiele zeigen eine Regel nur. Die Regel bleibt.
 - Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
