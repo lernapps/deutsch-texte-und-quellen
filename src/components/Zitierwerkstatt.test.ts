@@ -101,3 +101,12 @@ it("angepasster Anfangsbuchstabe gilt, runde Klammern und fehlendes Komma nicht"
   expect(befund({ text }, s, undefined, "„Er zeigt den Weg bezogen auf die Sonne“ (Z. 2)")?.grund).toBe("satzzeichen");
   expect(befund({ text }, s, "auslassen", "„Er zeigt den Weg (…)“ (Z. 2)")?.grund).toBe("rundeKlammern");
 });
+
+it("ein zusätzliches Komma vor einer Auslassung oder Ergänzung zählt, runde Klammern gelten nicht", () => {
+  const text = "Er erhielt 1973 gemeinsam den Preis.";
+  const s = { id: "a", zitat: text, aussage: "", kern: "den Preis", woran: "gemeinsam" };
+  expect(befund({ text }, s, "auslassen", "„Er erhielt 1973, […] den Preis“ (Z. 1)")?.grund).toBe("satzzeichen");
+  expect(befund({ text }, s, undefined, "„Er (der Forscher) erhielt 1973 gemeinsam den Preis“ (Z. 1)")?.grund).toBe(
+    "rundeKlammern",
+  );
+});

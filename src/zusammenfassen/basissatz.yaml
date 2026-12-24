@@ -104,7 +104,7 @@ blocks:
             unbeantwortet: Fülle alle Lücken oder wähle einen Befund.
             falschAngabe: "Noch nicht richtig bei „{teil}“: Vergleiche diese Lücke mit der Textkarte."
             falschDetail: "Noch nicht richtig beim Thema: Das ist eine Einzelheit. Was beschreibt den ganzen Text?"
-            falschThema: "Noch nicht richtig beim Thema: Passt das zum Inhalt auf der Karte?"
+            falschThema: "Noch nicht richtig beim Thema: Ist es genau genug? Ein zu weites Thema passt auf viele Texte."
             falschBefund: "Noch nicht richtig. Prüfe Textsorte, Titel, Verfasser, Jahr. Steht am Ende ein Thema oder nur eine Einzelheit?"
             falschDa: "Noch nicht richtig: „{teil}“ steht im Satz. Such die Angabe noch einmal."
         examples:

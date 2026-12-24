@@ -38,8 +38,7 @@ blocks:
         header: [Urteil, Wann]
         rows:
           - [verlässlich, "alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt"]
-          - [nicht verlässlich, "drei Antworten sind schlecht, etwa kein Name, zu alt, kein Beleg"]
-          - [auch nicht verlässlich, "kein Beleg und dazu kein Name oder ein Verkauf"]
+          - [nicht verlässlich, "drei Antworten sind schlecht. Oder: kein Beleg und dazu kein Name oder ein Verkauf"]
           - [mit Vorsicht, "alles dazwischen"]
       - type: note
         title: So liest du die Meldung
@@ -64,7 +63,7 @@ blocks:
         text: "Ein Beitrag meldet „Hitzefrei am Freitag“. Welche Frage trifft welche Auffälligkeit?"
         pairs:
           - { left: "„Gepostet: vor 6 Jahren“", right: "Wann?" }
-          - { left: "Die Person, die das schreibt, verkauft Ventilatoren", right: "Wer?" }
+          - { left: "Unterschrieben mit „Ventilatorenhändlerin“, nicht vom Schulamt", right: "Wer?" }
           - { left: "Darunter: „Ventilator Kühli, 29 € – in den Warenkorb“", right: "Wozu?" }
           - { left: "„Das haben alle schon gehört.“", right: "Belege?" }
         distractors: ["keine der vier"]

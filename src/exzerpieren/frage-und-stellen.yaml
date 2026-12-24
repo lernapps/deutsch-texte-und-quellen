@@ -87,9 +87,9 @@ blocks:
           tasks:
             - task: "Deine Frage: Wann werden Jugendliche müde, und was passiert morgens? Markiere die Stelle, die beides sagt."
               category: Antwort
-              share: 0.4
+              share: 0.6
               passages:
-                - "Viele werden erst spät am Abend müde. Der Wecker klingelt aber weiterhin früh"
+                - "Viele werden erst spät am Abend müde. Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt"
             - task: "Deine Frage: Wie viel Schlaf sollen Jugendliche bekommen? Markiere die Stelle mit der Antwort."
               category: Antwort
               share: 0.3

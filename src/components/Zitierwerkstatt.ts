@@ -312,7 +312,11 @@ function zeichenStimmen(text: string, inhalt: string): boolean {
   );
   return buchstabe(inhalt)
     .split(/\[[^\]]*\]|…|\.\.\./)
-    .map((s) => glatt(s).replace(/^[.,;:!?\s]+|[.,;:!?\s]+$/g, ""))
+    .map((s, i, alle) => {
+      const ohneAnfang = glatt(s).replace(/^[.,;:!?\s]+/, "");
+      // Nur am Ende des Zitats darf ein Satzzeichen abweichen; vor […] oder [Ergänzung] zählt es.
+      return i === alle.length - 1 ? ohneAnfang.replace(/[.,;:!?\s]+$/, "") : ohneAnfang;
+    })
     .every((s) => original.includes(s));
 }
 
@@ -322,7 +326,7 @@ export function befund(props: { text: string }, s: Stelle, art: Art | undefined,
   if (g.zeichen === "keine") return { grund: "keineZeichen" };
   if (g.zeichen === "halb") return { grund: "halbeAussen" };
   if (g.rest !== "") return { grund: "aussenrum" };
-  if (/\(\s*(…|\.\.\.)\s*\)/.test(g.inhalt)) return { grund: "rundeKlammern" };
+  if (g.inhalt.includes("(") && !props.text.includes("(")) return { grund: "rundeKlammern" };
   const alle = textwoerter(props.text);
   const soll = ort(props.text, s.zitat);
   const ts = teile(g.inhalt);

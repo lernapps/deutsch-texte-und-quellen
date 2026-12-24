@@ -73,7 +73,7 @@ blocks:
         explanation: Zwei Formen können richtig sein. Du wählst eine und bleibst dabei.
       - type: single-choice
         id: einheitlich
-        text: "Deine Liste soll einheitlich sein. Welche Angabe passt nicht zu den anderen?"
+        text: "Deine Liste soll einheitlich sein. Welche Angabe hat eine andere Form als die Buchangaben dieser App?"
         options:
           - text: "Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57."
             correct: false
@@ -84,9 +84,9 @@ blocks:
           - text: "Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34."
             correct: false
             info: "Sie folgt der Form dieser App."
-          - text: "Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026)."
+          - text: "Berger, Anna: Obst und Bienen. Hafenau: Leuchtturm 2021, S. 8."
             correct: false
-            info: "Eine Internetseite hat ihre eigene Form, sie steht so in der App."
+            info: "Sie folgt der Form dieser App."
         explanation: "In einer Liste stehen alle Angaben in derselben Form."
       - type: open-task
         id: liste-schreiben
