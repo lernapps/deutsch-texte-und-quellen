@@ -27,6 +27,8 @@ Jugendliche wissen bei jeder Information, woher sie kommt: Sie exzerpieren, fass
 - Archetyp Explainer: erklärende Seiten mit Übungen und eigenen Komponenten; im Auftrag festgelegt.
 - Einheiten-App `subject: deutsch`, sechs Kapitel wie im Auftrag.
 
+- `scope`: in `src/app.yaml` und auf jeder Seite, weil die App offene Aufgaben (`open-task`) bekommt.
+
 ## Notes
 
 Bausteine (Karte, alle Richtstufe 9/10, alle noch ohne App): Kap. 1 `exzerpt`, 2 `sachtext-zusammenfassen`, 3 `zitieren`, 4 `quellen-angeben` (Strang Schreiben), 5 `falschmeldungen-erkennen`, 6 `algorithmen-und-soziale-medien` (Strang Sich mit Texten und anderen Medien auseinandersetzen).
@@ -164,10 +166,10 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
       skill `lernapps-explainer` names for this app's content.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Muster: Seite zitieren/belegen mit Text, Zitierwerkstatt (waehlen, einbauen), Sachtext, Fragen und Recap; zeigt Aufbau aller Seiten
+- [x] Muster: Seite zitieren/belegen mit Text, Zitierwerkstatt (waehlen, einbauen), Sachtext, Fragen und Recap; zeigt Aufbau aller Seiten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] K3 übrige Seiten (anpassen, fehler-finden)

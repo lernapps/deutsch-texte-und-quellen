@@ -8,3 +8,15 @@ intro: |
   dir angezeigt wird. Jede Information trägt eine kleine **Quellenkarte** mit vier Fragen: **Wer? Wann? Wozu? Belege?**
 languages: [de]
 chapters: [zitieren]
+scope:
+  text: |
+    Die App zeigt, wie man mit Texten und Quellen arbeitet: zu einer eigenen Frage Stellen aus einem Sachtext
+    herausschreiben und Wörtliches von Eigenem trennen; einen Sachtext in eigenen Worten knapp zusammenfassen;
+    wörtlich zitieren mit Anführungszeichen, Zeilenangabe, gekennzeichneter Auslassung und Ergänzung; Quellen
+    vollständig angeben; an Wer, Wann, Wozu und Belege prüfen, ob eine Meldung stimmt; verstehen, warum ein Feed
+    gerade diese Beiträge zeigt.
+  out:
+    - Gedichte und literarische Texte deuten
+    - eine ganze Facharbeit planen oder gliedern
+    - Zitierstile von Hochschulen
+    - bestimmte Plattformen, ihre Einstellungen oder ihre geheimen Regeln
