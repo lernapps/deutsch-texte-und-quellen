@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "zitieren/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/textbelege-angeben"
+    },
+    {
+      "path": "zitieren/belegen/",
+      "title": "Belegen mit Zitat",
+      "competencies": [
+        "zitieren"
+      ]
+    }
+  ]
+}
