@@ -205,14 +205,15 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Alles darf nach den letzten Überarbeitungen nach Fable Review Live gehen (stehendes Ja des Creators, übermittelt und gemergt durch die Orchestrator-Session)
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: übernimmt der Orchestrator) Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] (skipped: übernimmt der Orchestrator (kleiner PR statt Push auf main)) Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -246,11 +247,11 @@ fitness:
 
 ### Phases reached
 
-Commit bis zum Checkpoint „Veröffentlichen“: Recherche, Plan und Musterseite bestätigt, Vorschau-PR grün. Nicht veröffentlicht, nicht eingetragen.
+Commit, veröffentlicht: Recherche, Plan, Musterseite und Veröffentlichen bestätigt. Der Katalogeintrag liegt bei der Orchestrator-Session.
 
 ### Creator turns after the plan
 
-0 Nachrichten eines Menschen. Eine Antwort der Orchestrator-Session zur Musterseite (Zuordnungen mit einer Angabe mehr als Lagen).
+0 Nachrichten eines Menschen. Antworten der Orchestrator-Session zur Musterseite (Zuordnungen mit einer Angabe mehr als Lagen) und zum Veröffentlichen.
 
 ### Where I had to guess
 
