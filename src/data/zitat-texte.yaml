@@ -1,0 +1,64 @@
+# Texte der Komponente Zitierwerkstatt.
+- { id: waehlen, text: "Welche Stelle belegt diese Aussage? „{aussage}“" }
+- { id: einbauen, text: "Belege die Aussage mit einem wörtlichen Zitat und der Zeilenangabe: „{aussage}“" }
+- { id: auslassen, text: "Zitiere „{zitat}“ ohne die Wörter „{weg}“. Kennzeichne die Auslassung und gib die Zeile an." }
+- {
+    id: ergaenzen,
+    text: "Zitiere „{zitat}“ und ergänze nach „{wort}“ in eckigen Klammern: {einsatz}. Gib die Zeile an.",
+  }
+- { id: innen, text: "Zitiere die ganze Stelle mit Zeilenangabe. Sie enthält selbst ein Zitat: {zitat}" }
+- { id: pruefen, text: "Prüfe dieses Zitat am Text. Was stimmt?" }
+- { id: eingabe, text: "Dein Zitat mit Zeilenangabe" }
+- { id: hilfe, text: "Form: „…“ (Z. 5). Mehrere Zeilen: (Z. 5 f.) oder (Z. 5–8). Die Knöpfe fügen Zeichen ein." }
+- { id: sonderzeichen, text: "„ “ ‚ ‘ … [ ] –" }
+- { id: zeilenname, text: "Zeile" }
+- { id: textname, text: "Text mit Zeilennummern" }
+- { id: richtig, text: "Alles richtig" }
+- { id: wortlaut, text: "So steht es nicht im Text. Vergleiche Wort für Wort und kennzeichne jede Änderung." }
+- { id: zeile, text: "Die Zeilenangabe ist falsch" }
+- { id: auslassung, text: "Ein Wort fehlt ohne Kennzeichnung" }
+- { id: unbeantwortet, text: "Gib erst eine Antwort." }
+- {
+    id: falschWahl,
+    text: "Diese Stelle sagt zwar etwas zum Thema, sie zeigt aber nicht das, was die Aussage behauptet. Lies die Aussage noch einmal Wort für Wort.",
+  }
+- {
+    id: keineZeichen,
+    text: "Ein wörtliches Zitat steht in Anführungszeichen: „…“. Ohne sie sieht es aus wie dein eigener Text.",
+  }
+- {
+    id: halbeAussen,
+    text: "Außen stehen die doppelten Anführungszeichen „…“. Die halben ‚…‘ sind für ein Zitat im Zitat.",
+  }
+- {
+    id: aussenrum,
+    text: "Schreib hier nur das Zitat in Anführungszeichen und die Zeilenangabe, keine weiteren Wörter.",
+  }
+- {
+    id: keineZeile,
+    text: "Die Zeilenangabe fehlt oder hat eine andere Form. So geht es: (Z. 5), (Z. 5 f.) oder (Z. 5–8).",
+  }
+- {
+    id: falschZeile,
+    text: "Der Wortlaut stimmt, die Zeilenangabe nicht. Zähle die Zeilen, in denen das Zitat beginnt und endet. Jede fünfte Zeile ist nummeriert.",
+  }
+- { id: auslassungFehlt, text: "Hier fehlt etwas aus dem Original. Kennzeichne die Auslassung mit […]." }
+- { id: ergaenzungFehlt, text: "„{wort}“ steht nicht im Original. Eigene Ergänzungen stehen in eckigen Klammern." }
+- { id: wortGeaendert, text: "Bei „{wort}“ weicht dein Zitat vom Original ab. Ein Zitat wird im Wortlaut übernommen." }
+- { id: zuKurz, text: "Dein Zitat ist echt, aber es fehlt der Teil, der die Aussage belegt." }
+- { id: zuLang, text: "Zitiere nur so viel, wie die Aussage braucht. Dein Zitat ist sehr lang." }
+- {
+    id: auslassungFalsch,
+    text: "Lass genau die genannten Wörter weg und setze an diese Stelle […]. Der Rest bleibt unverändert.",
+  }
+- {
+    id: ergaenzungFalsch,
+    text: "Die Ergänzung steht in eckigen Klammern direkt hinter dem genannten Wort, sonst ändert sich nichts.",
+  }
+- {
+    id: innenFalsch,
+    text: "Ein Zitat im Zitat steht in halben Anführungszeichen ‚…‘, außen bleiben die doppelten „…“.",
+  }
+- { id: falschUrteil, text: "Vergleiche Wort für Wort mit dem Text: Wortlaut, Zeichen und Zeile." }
+- { id: zeichen, text: "Die Anführungszeichen fehlen" }
+- { id: scrollen, text: "Der Text lässt sich im Kasten scrollen." }

@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: deutsch/textbelege-angeben
+blocks:
+  - type: text
+    text: |
+      **Textbelege angeben:** Du belegst eine Aussage über einen Text mit einer Stelle aus dem Text und nennst die
+      Zeile. Ohne Beleg bleibt die Aussage nur deine Meinung.
+  - type: example
+    title: Beispiel
+    blocks:
+      - type: text
+        text: |
+          Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg: Sie tanzt auf der Wabe (Z. 4 f.).
+  - type: self-test
+    question: Was fehlt bei „Die Bienen sind klug. Das steht im Text.“?
+    options:
+      - text: Die Zeile und die Stelle, die das zeigt
+        correct: true
+        info: Wer nachprüfen will, braucht Stelle und Zeile.
+      - text: Deine eigene Meinung
+        correct: false
+        info: Deine Meinung ist kein Beleg für das, was im Text steht.
+      - text: Die Anzahl aller Zeilen
+        correct: false
+        info: Entscheidend ist, in welcher Zeile die Stelle steht.
