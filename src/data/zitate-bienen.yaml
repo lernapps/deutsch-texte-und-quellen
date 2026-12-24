@@ -1,11 +1,12 @@
-- id: ohnelaute
-  zitat: "Sie tut das nicht mit Lauten, sondern mit einem Tanz auf der senkrechten Wabe."
+- id: tanzen
+  zitat: "Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe."
   aussage: "Die Sammlerin teilt den Fundort durch Bewegung mit."
-  kern: "mit einem Tanz"
+  kern: "Sie tanzt vor den anderen"
+  aehnlich: "richtung,oben,rundtanz"
   art: auslassen
   woran: "auf der senkrechten Wabe"
-  alt: "Lauten"
-  neu: "Tönen"
+  alt: "anderen"
+  neu: "Bienen"
   stumm: "senkrechten"
 - id: rundtanz
   zitat: "Liegt das Futter nah, tanzt sie einen Rundtanz."
@@ -19,14 +20,15 @@
   stumm: "einen"
 - id: richtung
   zitat: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne."
-  aussage: "Die Richtung im Tanz richtet sich nach der Sonne."
+  aussage: "Der Tanz beschreibt das Ziel mithilfe eines Himmelskörpers."
+  aehnlich: "oben"
   kern: "bezogen auf die Sonne"
   alt: "Sonne"
   neu: "Erde"
   stumm: "geraden"
 - id: dauer
   zitat: "Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie."
-  aussage: "Am Wackeln lässt sich ablesen, wie weit es ist."
+  aussage: "Die Bienen erfahren auch, wie weit sie fliegen müssen."
   kern: "desto länger dauert das Wackeln"
   art: ergaenzen
   woran: "sie"
@@ -45,7 +47,7 @@
   stumm: "gemeinsam"
 - id: obst
   zitat: "Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume."
-  aussage: "Bienen helfen bei der Entstehung von Obst."
+  aussage: "Die Tiere bringen beim Sammeln Blütenstaub auf Obstbäume."
   kern: "bestäuben so viele Obstbäume"
   art: auslassen
   woran: "von Blüte zu Blüte"
@@ -62,7 +64,8 @@
   stumm: "wohl"
 - id: oben
   zitat: "Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne."
-  aussage: "Ein Lauf nach oben bedeutet: zur Sonne hin."
+  aussage: "Wie die Biene auf der Wabe läuft, sagt den anderen, ob sie zum Licht hin fliegen sollen."
+  aehnlich: "richtung"
   kern: "Fliegt in Richtung der Sonne"
   alt: "oben"
   neu: "unten"

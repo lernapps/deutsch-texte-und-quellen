@@ -25,6 +25,8 @@ const props = defineProps<{
     aussage: string;
     kern: string;
     /** @verbatim */
+    aehnlich?: string;
+    /** @verbatim */
     art?: "auslassen" | "ergaenzen" | "innen";
     woran?: string;
     einsatz?: string;
@@ -88,7 +90,12 @@ function einfuegen(z: string): void {
   void nextTick(() => f?.setSelectionRange(a + z.length, a + z.length));
 }
 const t = (id: string) => meldung(props.texte, id);
-const zeichen = computed(() => t("sonderzeichen").split(" "));
+// Auslassung, Klammern und halbe Zeichen erst, wenn angepasst wird.
+const zeichen = computed(() =>
+  t("sonderzeichen")
+    .split(" ")
+    .filter((z) => props.modus === "anpassen" || "„“–".includes(z)),
+);
 </script>
 
 <template>

@@ -6,8 +6,8 @@ blocks:
   - type: text
     text: |
       Du schreibst für das Bienenreferat: „Bienen können sehr genau mitteilen, wo Futter ist.“ Deine Mitschülerin
-      fragt: „Woher weißt du das?“ Ein **wörtliches Zitat** antwortet darauf. Danach kannst du eine Stelle so in
-      deinen Text einbauen, dass jede Person sie im Original findet.
+      fragt: „Woher weißt du das?“ Ein **wörtliches Zitat** antwortet darauf. Mit der Zeilenangabe
+      findet jede Person die Stelle im Original.
   - type: section
     id: regel
     title: So zitierst du
@@ -17,6 +17,7 @@ blocks:
         explanation: |
           Ein Zitat gibt Wörter **genau so** wieder, wie sie im Original stehen. Es steht in Anführungszeichen „…“,
           und eine Zeilenangabe zeigt, wo es herkommt.
+          **Z.** heißt Zeile, **f.** heißt „und die folgende Zeile“.
       - type: table
         caption: Die Form der Zeilenangabe in dieser App
         header: [Das Zitat steht, Du schreibst]
@@ -25,11 +26,12 @@ blocks:
           - [in Zeile 7 und 8, (Z. 7 f.)]
           - [von Zeile 7 bis 10, (Z. 7–10)]
       - type: note
-        title: Verschiedene Formen
+        title: Eigene Worte und andere Formen
         blocks:
           - type: text
             text: |
-              Schulen nutzen leicht abweichende Formen, zum Beispiel „V.“ bei Gedichten. Wichtig ist, dass die
+              Gibst du eine Stelle mit **eigenen Worten** wieder, stehen keine Anführungszeichen. Dann schreibst du
+              „vgl.“ (vergleiche) davor: (vgl. Z. 7). Schulen nutzen leicht abweichende Formen. Wichtig ist, dass die
               Angabe vollständig ist und du überall dieselbe Form nutzt.
   - type: section
     id: beispiel
@@ -40,28 +42,28 @@ blocks:
         blocks:
           - type: text
             text: |
-              Bei nahen Zielen nutzt die Biene eine eigene Tanzform: „Liegt das Futter nah, tanzt sie einen
-              Rundtanz“ (Z. 6 f.). Der Schlusspunkt kommt erst **nach** der Klammer, weil dein Satz dort endet.
+              Bienen nützen auch beim Obstanbau: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte“
+              (Z. 26 f.). Der Schlusspunkt kommt erst **nach** der Klammer, weil dein Satz dort endet.
       - type: note
         title: So nicht
         blocks:
           - type: text
             text: |
-              Liegt das Futter nah, tanzt die Biene im Kreis (Z. 6). Ohne Anführungszeichen wirkt das wie deine
-              eigene Aussage, und der Wortlaut ist verändert. Außerdem stimmt die Zeilenangabe nicht.
+              „Ohne Bestäubung wachsen an den Bäumen keine Früchte“ (Z. 24). Die Anführungszeichen versprechen den Wortlaut,
+              aber die Wörter sind verändert. Außerdem stimmt die Zeilenangabe nicht.
   - type: section
     id: uebung
     title: Üben
     blocks:
       - type: matching
         id: zeilenform
-        text: Ordne jeder Lage die richtige Zeilenangabe zu.
+        text: Du willst eine Stelle aus dem Text verwenden. Ordne jedem Vorhaben die passende Angabe zu.
         pairs:
-          - { left: Die Stelle steht nur in Zeile 12, right: (Z. 12) }
-          - { left: Die Stelle beginnt in Zeile 12 und endet in Zeile 13, right: (Z. 12 f.) }
-          - { left: Die Stelle beginnt in Zeile 12 und endet in Zeile 15, right: (Z. 12–15) }
-          - { left: Die Stelle beginnt in Zeile 11 und endet in Zeile 12, right: (Z. 11 f.) }
-        explanation: f. heißt „und die folgende Zeile“. Bei mehr als zwei Zeilen nennst du Anfang und Ende.
+          - { left: "Du übernimmst die Wörter genau, sie stehen in Zeile 12", right: "„…“ (Z. 12)" }
+          - { left: "Du sagst mit eigenen Worten, was in Zeile 12 steht", right: "… (vgl. Z. 12)" }
+          - { left: "Du übernimmst die Wörter genau, von Zeile 12 bis 13", right: "„…“ (Z. 12 f.)" }
+          - { left: "Du übernimmst die Wörter genau, von Zeile 12 bis 15", right: "„…“ (Z. 12–15)" }
+        explanation: Anführungszeichen nur beim genauen Wortlaut. f. heißt „und die folgende Zeile“.
       - type: vue-component
         component: Zitierwerkstatt
         id: stelle-waehlen
@@ -73,27 +75,27 @@ blocks:
           texte: { data: zitat-texte }
         examples:
           accepted:
-            - { seed: 1, answer: ohnelaute }
+            - { seed: 1, answer: tanzen }
           rejected:
             - { seed: 1, answer: unbekannt }
       - type: single-choice
         id: form-waehlen
         text: |
-          Im Text steht in Zeile 20 bis 22: „Für seine Arbeit erhielt er 1973 … den Nobelpreis.“ Welcher Satz baut das
-          Zitat richtig ein?
+          Du schreibst: Für ferne Ziele hat die Biene einen anderen Tanz. Im Text steht dazu: „Bei weiteren Zielen
+          tanzt sie den Schwänzeltanz.“ Welcher Beleg ist richtig?
         options:
-          - text: Frisch wurde geehrt, er „erhielt den Nobelpreis.“ (Z. 22)
+          - text: „Bei weiteren Zielen tanzt sie den Schwänzeltanz“ (Z. 6).
             correct: false
-            info: Der Schlusspunkt gehört nicht in die Anführung. Er steht nach der Zeilenangabe.
-          - text: Frisch erhielt 1973 „den Nobelpreis“ (Z. 22).
+            info: Die Wörter stehen nicht in Zeile 6. Zähle, wo das Zitat beginnt und endet.
+          - text: „Bei weiteren Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.).
             correct: true
-            info: Die Wörter stehen wörtlich in Zeile 22, in Anführungszeichen, der Punkt folgt nach der Klammer.
-          - text: Frisch wurde geehrt, er erhielt den Nobelpreis (Z. 22).
+            info: Wortlaut, Anführungszeichen und Zeilen stimmen, der Punkt folgt nach der Klammer.
+          - text: Bei weiteren Zielen tanzt sie den Schwänzeltanz (Z. 8 f.).
             correct: false
             info: Ohne Anführungszeichen ist nicht erkennbar, dass es der Wortlaut des Textes ist.
-          - text: Frisch wurde geehrt, er „bekam den Nobelpreis“ (Z. 22).
+          - text: „Bei weiteren Zielen tanzt sie einen Schwänzeltanz“ (Z. 8 f.).
             correct: false
-            info: Im Text steht „erhielt“. Ein Zitat ändert kein Wort.
+            info: Im Text steht „den“. Ein Zitat ändert kein Wort, auch kein kleines.
         explanation: Wortlaut, Anführungszeichen, Zeile und Punkt nach der Klammer müssen zusammenpassen.
       - type: vue-component
         component: Zitierwerkstatt
@@ -108,7 +110,7 @@ blocks:
           accepted:
             - {
                 seed: 1,
-                answer: "„Sie tut das nicht mit Lauten, sondern mit einem Tanz auf der senkrechten Wabe“ (Z. 4 f.)",
+                answer: "„Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe“ (Z. 4 f.)",
               }
           rejected:
             - { answer: "Rundtanz (Z. 6)" }

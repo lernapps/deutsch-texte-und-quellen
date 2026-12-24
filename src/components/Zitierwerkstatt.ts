@@ -24,6 +24,8 @@ export interface Stelle {
   aussage: string;
   /** Die Wörter, die im Zitat mindestens stehen müssen, damit es die Aussage belegt. */
   kern: string;
+  /** Stellen, die dieselbe Aussage stützen könnten und deshalb nicht als Ablenker erscheinen, durch Komma getrennt. @verbatim */
+  aehnlich?: string | undefined;
   /** Modus anpassen: die Aufgabe dieser Stelle. @verbatim */
   art?: Art | undefined;
   /** art auslassen: die Wörter, die wegfallen. art ergaenzen: das Wort, nach dem die Ergänzung steht. */
@@ -168,13 +170,15 @@ export interface Gelesen {
 export function lesen(a: string): Gelesen {
   let t = a.trim();
   let zeile: Gelesen["zeile"];
-  const z = /\(\s*Z\.\s*(\d+)\s*(?:(f\.)|[–-]\s*(\d+))?\s*\)/.exec(t);
+  const z = /\(\s*(?:Z\.|Zeilen?)\s*(\d+)\s*(?:(f\.)|[–-]\s*(\d+))?\s*\)/.exec(t);
   if (z) {
     const von = Number(z[1]);
     zeile = { von, bis: z[2] ? von + 1 : z[3] ? Number(z[3]) : von };
     t = (t.slice(0, z.index) + t.slice(z.index + z[0].length)).trim();
   }
-  const voll = /[„"“]([\s\S]*)["“”]/.exec(t);
+  // Eine Zeilenangabe in anderer Form zählt als fehlend, nicht als eigene Wörter.
+  else t = t.replace(/\(\s*Z[^)]*\)/, "").trim();
+  const voll = /[„"“»]([\s\S]*)["“”«]/.exec(t);
   const halbe = /^[‚']([\s\S]*)[‘’']/.exec(t);
   const q = voll ?? halbe;
   if (!q) return { inhalt: t, zeile, rest: "", zeichen: "keine" };
@@ -186,9 +190,10 @@ export type Teil = { art: "wort"; w: string } | { art: "weg" } | { art: "neu"; w
 
 export function teile(inhalt: string): Teil[] {
   const out: Teil[] = [];
-  for (const stueck of inhalt.split(/(\[[^\]]*\])/)) {
+  for (const stueck of inhalt.split(/(\[[^\]]*\]|…|\.\.\.)/)) {
     const k = /^\[([^\]]*)\]$/.exec(stueck);
-    if (!k) out.push(...woerter(stueck).map((w) => ({ art: "wort" as const, w })));
+    if (/^(…|\.\.\.)$/.test(stueck)) out.push({ art: "weg" });
+    else if (!k) out.push(...woerter(stueck).map((w) => ({ art: "wort" as const, w })));
     else if (/^(…|\.\.\.)$/.test((k[1] as string).trim())) out.push({ art: "weg" });
     else out.push({ art: "neu", w: (k[1] as string).trim() });
   }
@@ -240,7 +245,8 @@ export type Grund =
   | "auslassungFehlt"
   | "ergaenzungFehlt"
   | "wortGeaendert"
-  | "wortlaut"
+  | "nichtImText"
+  | "nichtKuerzen"
   | "zuKurz"
   | "zuLang"
   | "auslassungFalsch"
@@ -282,7 +288,7 @@ function woranLiegts(alle: readonly Wort[], ws: string[]): Befund {
     const anders = ws.filter((w, j) => !gleich((alle[s + j] as Wort).w, w, j === 0));
     if (anders.length === 1) return { grund: "wortGeaendert", wort: anders[0] };
   }
-  return { grund: "wortlaut" };
+  return { grund: "nichtImText" };
 }
 
 /** Prüft ein geschriebenes Zitat: `undefined`, wenn es stimmt. */
@@ -327,8 +333,10 @@ export function befund(props: { text: string }, s: Stelle, art: Art | undefined,
           passt = fund.indizes[n - 1] === wortNr && t.w.toLocaleLowerCase("de") === s.einsatz?.toLocaleLowerCase("de");
       }
       if (neu.length !== 1 || !passt) return { grund: "ergaenzungFalsch" };
-    } else if (neu.length > 0) return { grund: "wortlaut" };
+    } else if (neu.length > 0) return { grund: "nichtImText" };
+    else if (weg > 0 && art === undefined) return { grund: "nichtKuerzen" };
   }
+  if (s.zitat.includes("„") && /[„“"]/.test(g.inhalt)) return { grund: "innenFalsch" };
   if (art === "innen" && (/[„“"]/.test(g.inhalt) || !/[‚'][^‘’']+[‘’']/.test(g.inhalt)))
     return { grund: "innenFalsch" };
   if (!g.zeile) return { grund: "keineZeile" };
@@ -351,6 +359,8 @@ function vorrat(props: Props): Stelle[] {
     (s) =>
       (nur.length === 0 || nur.includes(s.id)) &&
       (props.modus !== "anpassen" || s.art !== undefined) &&
+      // Ein Zitat im Zitat wird erst beim Anpassen geübt.
+      ((props.modus !== "waehlen" && props.modus !== "einbauen") || s.art !== "innen") &&
       (props.modus !== "pruefen" || (s.alt !== undefined && s.neu !== undefined && s.stumm !== undefined)),
   );
 }
@@ -377,7 +387,9 @@ export function generate(seed: number, props: Props): Task {
           [
             s,
             ...mischen(
-              props.aufgaben.filter((o) => o.id !== s.id && !o.zitat.includes(s.kern)),
+              vorrat({ ...props, auswahl: "" }).filter(
+                (o) => o.id !== s.id && !o.zitat.includes(s.kern) && !(s.aehnlich ?? "").split(",").includes(o.id),
+              ),
               next,
             ).slice(0, 3),
           ].map((o) => o.id),

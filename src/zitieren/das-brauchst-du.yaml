@@ -5,22 +5,25 @@ blocks:
   - type: text
     text: |
       **Textbelege angeben:** Du belegst eine Aussage über einen Text mit einer Stelle aus dem Text und nennst die
-      Zeile. Ohne Beleg bleibt die Aussage nur deine Meinung.
+      Zeile. Ohne Beleg kann niemand prüfen, ob sie stimmt.
   - type: example
     title: Beispiel
     blocks:
       - type: text
         text: |
-          Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg: Sie tanzt auf der Wabe (Z. 4 f.).
+          Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie tanzt vor den anderen (vgl. Z. 4 f.).
   - type: self-test
-    question: Was fehlt bei „Die Bienen sind klug. Das steht im Text.“?
+    question: "Jemand schreibt: „Bei weiten Zielen tanzt die Biene anders. Das steht im Text.“ Was macht das nachprüfbar?"
     options:
-      - text: Die Zeile und die Stelle, die das zeigt
+      - text: (vgl. Z. 8 f.)
         correct: true
-        info: Wer nachprüfen will, braucht Stelle und Zeile.
-      - text: Deine eigene Meinung
+        info: Mit den Zeilen findet jede Person die Stelle sofort.
+      - text: Das habe ich genau gelesen.
         correct: false
-        info: Deine Meinung ist kein Beleg für das, was im Text steht.
-      - text: Die Anzahl aller Zeilen
+        info: Dass du gelesen hast, hilft niemandem beim Nachsehen.
+      - text: (vgl. Z. 1–27)
         correct: false
-        info: Entscheidend ist, in welcher Zeile die Stelle steht.
+        info: Das ist der ganze Text. Die Stelle muss man dann erst suchen.
+      - text: Der Titel des Textes
+        correct: false
+        info: Der Titel nennt den Text, aber nicht die Stelle darin.

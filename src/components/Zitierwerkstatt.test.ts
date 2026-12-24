@@ -58,6 +58,7 @@ describe("check", () => {
   const richtig = muster({ text }, s);
   it("nimmt Varianten an", () => {
     expect(bef(richtig)).toBe("");
+    expect(bef(richtig.replace("„", "»").replace("“", "«").replace("Z.", "Zeile"))).toBe("");
     expect(bef(richtig.replace("„", '"').replace("“", '"'))).toBe("");
     const [von, bis] = ort(text, s.zitat).zeilen;
     expect(bef(richtig.replace(/\(Z.*\)/, `(Z. ${von}-${bis})`))).toBe("");
@@ -66,12 +67,22 @@ describe("check", () => {
   });
   it("nennt den Fehler", () => {
     expect(bef(richtig.replace("„", "").replace("“", ""))).toContain("Anführungszeichen");
-    expect(bef(richtig.replace(" geraden", ""))).toContain("Auslassung");
+    expect(bef(richtig.replace(" geraden", ""))).toContain("fehlt etwas");
     expect(bef(richtig.replace("Sonne", "Erde"))).toContain("Erde");
     expect(bef(richtig.replace(/\(Z.*\)/, "(Z. 1)"))).toContain("Zeilenangabe");
     expect(bef(richtig.replace(/ \(Z.*\)/, ""))).toContain("fehlt");
     expect(bef("„Die Richtung des geraden Laufs“ (Z. 14)")).toContain("belegt");
+    expect(bef(richtig.replace(" geraden", " …"))).toContain("nichts weglassen");
+    expect(bef(richtig.replace(/\(Z.*\)/, "(Z. 11/12)"))).toContain("andere Form");
     expect(bef(`Sie schreibt ${richtig}`)).toContain("keine weiteren Wörter");
+  });
+  it("bietet keine Stelle an, die dieselbe Aussage stützt", () => {
+    for (let seed = 1; seed <= 200; seed++) {
+      const t = generate(seed, props("waehlen"));
+      const nicht = (stelle(t.stelle).aehnlich ?? "").split(",");
+      expect(t.angebote.filter((a) => nicht.includes(a))).toEqual([]);
+      expect(t.angebote).toHaveLength(4);
+    }
   });
   it("liest Klammern und halbe Zeichen", () => {
     const i = stelle("beobachtung");

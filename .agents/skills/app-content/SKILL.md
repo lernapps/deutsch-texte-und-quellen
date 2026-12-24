@@ -39,6 +39,7 @@ Keine Bilder; die Komponenten zeigen Texte, Karten und Balken. Kein Häkchen als
 ## Sources
 
 - Regelwerk 2024 (rechtschreibrat.com): § 76 E3, § 78 E3, § 79.
+- Bestäubung: LAVES Institut für Bienenkunde Celle, „Bestäubung – Wieso benötigen wir Honigbienen, um Obst ernten zu können?“ (2010).
 - Bienen: R. Menzel, „100 Jahre Schwänzeltanz“, Biologie in unserer Zeit 1/2024 (CC BY-SA 4.0); nobelprize.org, Frisch 1973.
 - Schlaf: Paruthi u. a., J Clin Sleep Med 2016 (13–18 Jahre: 8–10 Stunden); Ghotbi u. a., Bundesgesundheitsblatt 2024.
 - Filterblase: bpb, „Mythos Filterblase“.

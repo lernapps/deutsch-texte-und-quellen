@@ -2,14 +2,14 @@
 title: Wie Bienen den Weg beschreiben
 author: Text für diese App
 year: 2026
-source: eigener Text nach R. Menzel, „100 Jahre Schwänzeltanz“, Biologie in unserer Zeit 1/2024, und nobelprize.org
+source: eigener Text nach R. Menzel, „100 Jahre Schwänzeltanz“, Biologie in unserer Zeit 1/2024, nobelprize.org und LAVES Institut für Bienenkunde Celle, „Bestäubung“ (2010)
 licence: CC-BY-4.0
 ---
 Honigbienen sammeln Nektar und Pollen.
 Hat eine Sammlerin eine gute Futterstelle
 gefunden, sagt sie es den anderen im Stock.
-Sie tut das nicht mit Lauten, sondern mit
-einem Tanz auf der senkrechten Wabe.
+Dafür nutzt sie etwas Besonderes: Sie tanzt
+vor den anderen auf der senkrechten Wabe.
 
 Liegt das Futter nah, tanzt sie einen
 Rundtanz. Er zeigt: Es gibt in der Nähe
