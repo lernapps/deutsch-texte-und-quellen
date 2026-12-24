@@ -1,0 +1,34 @@
+# Sätze einer Zusammenfassung zum Bienentext.
+- id: bienen
+  auftrag: "Aus diesen Sätzen wird eine Zusammenfassung des Bienentextes."
+  saetze:
+    - {
+        id: basis,
+        text: "Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen.",
+        platz: 1,
+        hinweis: "Welcher Satz sagt, worum es überhaupt geht?",
+      }
+    - {
+        id: tanz,
+        text: "Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe.",
+        platz: 2,
+        hinweis: "Kommt zuerst, dass getanzt wird, oder wie genau?",
+      }
+    - {
+        id: nah,
+        text: "Bei nahen Zielen tanzt sie anders als bei weiten.",
+        platz: 3,
+        hinweis: "Zuerst die Arten des Tanzes, dann die Einzelheiten.",
+      }
+    - {
+        id: richtung,
+        text: "Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung.",
+        platz: 4,
+        hinweis: "„Beim weiten Ziel“ setzt voraus, dass nah und weit schon erklärt sind.",
+      }
+    - {
+        id: folge,
+        text: "Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.",
+        platz: 5,
+        hinweis: "„Außerdem“ ergänzt: Was war vorher die Hauptsache?",
+      }

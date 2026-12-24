@@ -175,7 +175,7 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
       Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Zuordnungen bekommen eine Angabe mehr als Lagen (gilt für alle).
 - [x] K3 übrige Seiten (anpassen, fehler-finden)
 - [x] K1 Exzerpieren
-- [ ] K2 Zusammenfassen
+- [x] K2 Zusammenfassen
 - [ ] K4 Quellenangaben mit QuellenCheck Modus quellenangabe
 - [ ] K5 Falschmeldungen
 - [ ] K6 Algorithmen mit FeedSimulator

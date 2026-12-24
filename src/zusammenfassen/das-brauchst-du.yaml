@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Wiederholung vor dem Zusammenfassen.
+recap: [deutsch/inhaltsangabe, deutsch/sachtext-aufbau]
+scope: |
+  Wiederholung: Eine Inhaltsangabe steht im Präsens, beginnt mit einem Basissatz und wertet nicht. Ein Sachtext ist
+  oft in Einleitung, Hauptteil und Schluss gegliedert.
+blocks:
+  - type: text
+    text: |
+      Eine **Inhaltsangabe** kennst du schon: im Präsens, ohne wörtliche Rede und ohne Meinung. Und ein **Sachtext**
+      hat einen Aufbau, etwa Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
+  - type: self-test
+    question: "Welcher Satz passt in eine sachliche Wiedergabe?"
+    options:
+      - text: Der Text erklärt, wie Bienen den Weg zu Futter beschreiben.
+        correct: true
+        info: Präsens, sachlich, keine Wertung.
+      - text: Der Text erklärte, dass Bienen echt toll tanzen können.
+        correct: false
+        info: Präteritum und „echt toll“ ist eine Wertung.
+      - text: Ich finde, die Bienen machen das ziemlich schlau.
+        correct: false
+        info: Die eigene Meinung gehört nicht hinein.

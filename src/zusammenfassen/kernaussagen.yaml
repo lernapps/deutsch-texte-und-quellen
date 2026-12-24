@@ -1,0 +1,90 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kernaussagen finden
+description: Beispiele, Einzelheiten und Meinungen weglassen.
+competencies: [sachtext-zusammenfassen]
+scope: |
+  Eine Kernaussage sagt, worum es im Absatz geht. In die Zusammenfassung gehören die Kernaussagen, nicht die
+  Beispiele, Einzelheiten und eigenen Wertungen. Prüffrage: Versteht man den Text noch, wenn dieser Satz fehlt?
+blocks:
+  - type: text
+    text: |
+      Der Bienentext ist lang, deine Zusammenfassung soll kurz sein. Danach kannst du sagen, was bleibt und was
+      wegfallen darf.
+  - type: section
+    id: regel
+    title: Die Weglassfrage
+    blocks:
+      - type: table
+        caption: Was bleibt, was fällt weg
+        header: [Art, Gehört hinein?]
+        rows:
+          - [Kernaussage, "ja: ohne sie versteht man den Text nicht"]
+          - [Beispiel, "meist nein: es zeigt nur eine Aussage"]
+          - [Einzelheit, "nein: Zahlen und Namen ohne Bedeutung für den Kern"]
+          - [eigene Wertung, "nein: sie steht nicht im Text"]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: kern-markieren
+        component: MarkingExercise
+        props:
+          text: { file: bienen }
+          credit: { file: bienen, as: credit }
+          tasks:
+            - task: "Markiere die Kernaussage des dritten Absatzes: Was sagt der Tanz über das Ziel?"
+              category: Kernaussage
+              share: 0.5
+              passages:
+                - "Die Richtung des geraden Laufs steht für die Richtung zum Ziel"
+            - task: "Markiere die Kernaussage zum Rund- und Schwänzeltanz: Wann tanzt die Biene wie?"
+              category: Kernaussage
+              share: 0.5
+              passages:
+                - "Liegt das Futter nah, tanzt sie einen Rundtanz"
+                - "Bei weiteren Zielen tanzt sie den Schwänzeltanz"
+        examples:
+          accepted:
+            - seed: 1
+              answer: [{ quote: "Die Richtung des geraden Laufs steht für die Richtung zum Ziel" }]
+          rejected:
+            - seed: 1
+              answer: [{ quote: "Honigbienen sammeln Nektar und Pollen." }]
+      - type: vue-component
+        id: saetze-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-kern }
+          anzahl: 6
+          texte:
+            karte: "Was ist das für ein Satz?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jeden Satz zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "g": "kern", "e": "wertung", "f": "wertung", "c": "detail", "b": "kern", "d": "detail" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: single-choice
+        id: weglassen
+        text: |
+          Welchen Satz kannst du in der Zusammenfassung am ehesten weglassen?
+        options:
+          - text: Sammlerinnen teilen anderen Bienen durch Tanzen mit, wo Futter liegt.
+            correct: false
+            info: Das ist der Kern des ganzen Textes.
+          - text: Die Art des Tanzes hängt davon ab, wie weit das Futter entfernt ist.
+            correct: false
+            info: Ohne diesen Satz versteht man den Tanz nicht.
+          - text: Karl von Frisch erhielt 1973 zusammen mit zwei anderen den Nobelpreis.
+            correct: true
+            info: Das ist eine Einzelheit. Der Text bleibt auch ohne sie verständlich.
+          - text: Die Richtung des Laufs gibt die Richtung zum Ziel zur Sonne an.
+            correct: false
+            info: Das ist eine zentrale Information über den Code.
+        explanation: Zahlen, Namen und Ehrungen lassen sich oft weglassen, ohne dass der Kern verloren geht.
