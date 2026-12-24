@@ -214,9 +214,10 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] (skipped: übernimmt der Orchestrator (kleiner PR statt Push auf main)) Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Antwort der Orchestrator-Session: Pages/Katalog übernimmt der Orchestrator. Aus dieser Session kein Listing-Pull-Request.
+- [x] (skipped: übernimmt der Orchestrator (kleiner PR statt Push auf main)) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
