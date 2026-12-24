@@ -1,0 +1,95 @@
+# Runden der Übung „Passt der Satz zur Frage?“ (Sätze aus src/texts/schlaf.md).
+- id: warum-muede
+  auftrag: "Deine Frage: Warum sind Jugendliche morgens müde?"
+  faecher:
+    - { id: ja, name: beantwortet die Frage }
+    - { id: nein, name: passt nicht }
+  karten:
+    - {
+        id: spaet,
+        text: "Im Jugendalter geht die innere Uhr am spätesten.",
+        fach: ja,
+        hinweis: "Nennt der Satz einen Grund?",
+      }
+    - {
+        id: wecker,
+        text: "Der Wecker klingelt aber weiterhin früh.",
+        fach: ja,
+        hinweis: "Passt das frühe Wecken zur Müdigkeit am Morgen?",
+      }
+    - {
+        id: nachholen,
+        text: "Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach.",
+        fach: nein,
+        hinweis: "Sagt der Satz, warum man morgens müde ist, oder was danach passiert?",
+        grenzfall: "Das Nachholen ist eine Folge, kein Grund.",
+      }
+    - {
+        id: schule,
+        text: "Manche Schulen beginnen deshalb später.",
+        fach: nein,
+        hinweis: "Ist das eine Ursache oder eine Reaktion darauf?",
+        grenzfall: "Das ist eine Reaktion, keine Erklärung für die Müdigkeit.",
+      }
+    - {
+        id: menge,
+        text: "Fachleute empfehlen für 13- bis 18-Jährige 8 bis 10 Stunden Schlaf in 24 Stunden.",
+        fach: nein,
+        hinweis: "Sagt der Satz, warum man morgens müde ist?",
+      }
+    - {
+        id: uhr,
+        text: "Die innere Uhr bestimmt mit, wann wir müde werden.",
+        fach: ja,
+        hinweis: "Hilft der Satz, das Einschlafen und Aufstehen zu erklären?",
+      }
+    - {
+        id: studien,
+        text: "Ob ein späterer Schulbeginn hilft, wird in Studien untersucht.",
+        fach: nein,
+        hinweis: "Geht es um die Ursache oder um eine Lösung?",
+      }
+- id: wie-viel
+  auftrag: "Deine Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?"
+  faecher:
+    - { id: ja, name: beantwortet die Frage }
+    - { id: nein, name: passt nicht }
+  karten:
+    - {
+        id: menge,
+        text: "Fachleute empfehlen für 13- bis 18-Jährige 8 bis 10 Stunden Schlaf in 24 Stunden.",
+        fach: ja,
+        hinweis: "Nennt der Satz eine Menge?",
+      }
+    - {
+        id: nachholen,
+        text: "Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach.",
+        fach: ja,
+        hinweis: "Sagt der Satz, was bei zu wenig Schlaf passiert?",
+      }
+    - {
+        id: jetlag,
+        text: "Dann liegen die Schlafzeiten an freien Tagen ganz anders als an Schultagen.",
+        fach: ja,
+        hinweis: "Ist das eine Folge von zu wenig Schlaf?",
+        grenzfall: "„Dann“ verweist auf das Nachholen: Es ist eine Folge des Schlafmangels.",
+      }
+    - {
+        id: spaet,
+        text: "Im Jugendalter geht die innere Uhr am spätesten.",
+        fach: nein,
+        hinweis: "Geht es um die Menge an Schlaf?",
+        grenzfall: "Der Satz erklärt die Müdigkeit, sagt aber nichts über die nötige Menge.",
+      }
+    - {
+        id: schule,
+        text: "Manche Schulen beginnen deshalb später.",
+        fach: nein,
+        hinweis: "Sagt der Satz etwas über die Menge oder die Folgen?",
+      }
+    - {
+        id: uhr,
+        text: "Die innere Uhr bestimmt mit, wann wir müde werden.",
+        fach: nein,
+        hinweis: "Geht es um die Menge an Schlaf?",
+      }

@@ -1,0 +1,87 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Erst die Frage, dann die Stellen
+description: Nur herausschreiben, was deine Frage beantwortet.
+competencies: [exzerpieren]
+scope: |
+  Ein Exzerpt beginnt mit einer eigenen Frage an den Text. Herausgeschrieben werden nur die Stellen, die zur Antwort
+  beitragen. Derselbe Text liefert bei einer anderen Frage andere Stellen. Interessant allein reicht nicht.
+blocks:
+  - type: text
+    text: |
+      Du schreibst ein Referat: **„Warum sind Jugendliche morgens müde?“** Der Text dazu ist lang. Alles abschreiben
+      bringt nichts. Danach kannst du mit einer Frage auswählen, welche Stellen du brauchst.
+  - type: section
+    id: regel
+    title: So wählst du aus
+    blocks:
+      - type: definition
+        term: Exzerpt
+        explanation: |
+          Ein Exzerpt sammelt die Stellen eines Textes, die **deine Frage** beantworten: mit Quelle, Seite oder Zeile.
+      - type: table
+        caption: Derselbe Satz, zwei Fragen
+        header: [Deine Frage, Gehört „Viele werden erst spät am Abend müde“ dazu?]
+        rows:
+          - [Warum sind Jugendliche morgens müde?, "Ja, er nennt einen Grund."]
+          - [Wie viel Schlaf brauchen Jugendliche?, "Nein, er sagt nichts über die Menge."]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: passt-zur-frage
+        component: Sortieren
+        props:
+          runden: { data: sortieren-frage }
+          anzahl: 6
+          texte:
+            karte: "Beantwortet der Satz die Frage?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jeden Satz zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - { seed: 1, answer: { menge: ja, spaet: nein, nachholen: ja, schule: nein, uhr: nein, jetlag: ja } }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: vue-component
+        id: frage-markieren
+        component: MarkingExercise
+        props:
+          text: { file: schlaf }
+          credit: { file: schlaf, as: credit }
+          tasks:
+            - task: "Deine Frage: Wann werden Jugendliche müde, und was passiert morgens? Markiere die Stelle, die beides sagt."
+              category: Antwort
+              passages:
+                - "Viele werden erst spät am Abend müde. Der Wecker klingelt aber weiterhin früh"
+            - task: "Deine Frage: Wie viel Schlaf sollen Jugendliche bekommen? Markiere die Stelle mit der Antwort."
+              category: Antwort
+              passages:
+                - "von 13 bis 18 Jahren 8 bis 10 Stunden in 24 Stunden"
+        examples:
+          accepted:
+            - seed: 1
+              answer: [{ quote: "Viele werden erst spät am Abend müde. Der Wecker klingelt aber weiterhin früh" }]
+          rejected:
+            - seed: 1
+              answer: [{ quote: "Manche Schulen beginnen deshalb später." }]
+      - type: single-choice
+        id: frage-waehlen
+        text: |
+          Welche Frage ist für ein Exzerpt am besten, wenn dein Referat erklären soll, warum Jugendliche morgens müde
+          sind?
+        options:
+          - text: Welche Rolle spielt die innere Uhr beim Einschlafen und Aufwachen?
+            correct: true
+            info: Die Frage zielt auf einen Grund und sagt dir, was du suchst.
+          - text: Was steht in diesem Text alles Wichtige über Jugendliche und Schlaf?
+            correct: false
+            info: Damit passt fast alles dazu. Die Frage hilft dir nicht beim Auswählen.
+          - text: Finde ich frühes Aufstehen in der Schule eigentlich gut oder schlecht?
+            correct: false
+            info: Das fragt nach deiner Meinung, der Text kann dir darauf keine Antwort liefern.
+          - text: In welchem Jahr wurde der erste Wecker für das Schlafzimmer erfunden?
+            correct: false
+            info: Dazu sagt der Text nichts, und dein Referat braucht es nicht.
+        explanation: Eine gute Frage ist genau, lässt sich am Text beantworten und passt zu deinem Ziel.

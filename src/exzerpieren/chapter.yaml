@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Exzerpieren
+summary: Du schreibst aus einem Text heraus, was deine Frage beantwortet.
+pages: [das-brauchst-du, frage-und-stellen, woertlich-oder-eigen]
