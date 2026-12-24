@@ -34,7 +34,7 @@ blocks:
           - [verkaufen, "Preis, Kaufknopf, Werbung für etwas"]
           - [überzeugen, "„Alle müssen …“, du sollst etwas denken oder tun"]
       - type: table
-        caption: Von den vier Antworten zum Urteil über eine Quelle
+        caption: Aus den vier Antworten wird das Urteil über eine Quelle
         header: [Urteil, Wann]
         rows:
           - [verlässlich, "alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt"]

@@ -5,11 +5,8 @@ pages: [das-brauchst-du, basissatz, kernaussagen, eigene-worte]
 selfAssessment:
   pages:
     - exercises:
-        - /zusammenfassen/basissatz/#basissatz-pruefen
+        - /zusammenfassen/basissatz/#thema-waehlen
         - /zusammenfassen/basissatz/#basissatz-bauen
     - exercises:
         - /zusammenfassen/kernaussagen/#saetze-sortieren
-        - /zusammenfassen/kernaussagen/#weglassen
-    - exercises:
-        - /zusammenfassen/eigene-worte/#umformulieren
-        - /zusammenfassen/eigene-worte/#saetze-ordnen
+        - /zusammenfassen/kernaussagen/#fassung-vergleich
