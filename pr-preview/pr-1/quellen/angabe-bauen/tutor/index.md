@@ -70,11 +70,21 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
 
 ### Üben
 
+- Aufgabe `adresse-reicht` (unten)
+
 - Aufgabe `teile-zuordnen` (unten)
 
 - Aufgabe `angabe-bauen` (unten)
 
 - Aufgabe `seite-noetig` (unten)
+
+### Aufgabe adresse-reicht
+
+- Aufgabe: Bei einer Internetseite reicht die Adresse als Quellenangabe.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Es gehören auch Urheber, Titel und Abrufdatum dazu.
+- Link: [../?via=tutor#adresse-reicht](../?via=tutor#adresse-reicht)
 
 ### Aufgabe teile-zuordnen
 

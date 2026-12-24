@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zusammenfassen/kernaussagen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"kernaussagen","title":"Kernaussagen finden","exercises":[{"id":"kern-markieren","section":"uebung","numbered":true},{"id":"saetze-sortieren","section":"uebung","numbered":true},{"id":"weglassen","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"zusammenfassen/kernaussagen/tutor/","markdown":"zusammenfassen/kernaussagen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zusammenfassen/kernaussagen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"kernaussagen","title":"Kernaussagen finden","exercises":[{"id":"weglassfrage","section":"uebung","numbered":false},{"id":"kern-markieren","section":"uebung","numbered":true},{"id":"saetze-sortieren","section":"uebung","numbered":true},{"id":"weglassen","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"zusammenfassen/kernaussagen/tutor/","markdown":"zusammenfassen/kernaussagen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -61,7 +61,32 @@ wegfallen darf.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="055df95a" data-block-type="vue-component" data-block-order="3">
+<div class="explainer-block" data-block="uebung/1" data-block-id="eef930af" data-block-type="true-false" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="weglassfrage">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-weglassfrage" data-id="weglassfrage" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Wenn man den Text auch ohne einen Satz noch versteht, gehört dieser Satz eher nicht in die Zusammenfassung.</legend>
+<label class="question-option"><input type="radio" name="frage-weglassfrage" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-weglassfrage" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt.</p>
+<p class="question-explanation">Genau das prüft die Weglassfrage.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt.</p>
+<p class="question-explanation">Genau das prüft die Weglassfrage.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"weglassfrage","text":"Wenn man den Text auch ohne einen Satz noch versteht, gehört dieser Satz eher nicht in die Zusammenfassung.","explanation":"Genau das prüft die Weglassfrage.","links":[],"type":"true-false","answer":true},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="055df95a" data-block-type="vue-component" data-block-order="4">
 <div class="explainer-component" id="kern-markieren" data-component="MarkingExercise" data-island="kern-markieren-" data-exercise data-seeds="[1,2]" data-checked data-lang>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -85,7 +110,7 @@ wegfallen darf.</p></div>
 <script type="application/json" class="explainer-component-props">{"text":"Honigbienen sammeln Nektar und Pollen.\nHat eine Sammlerin eine gute Futterstelle\ngefunden, sagt sie es den anderen im Stock.\nDafür nutzt sie etwas Besonderes: Sie tanzt\nvor den anderen auf der senkrechten Wabe.\n\nLiegt das Futter nah, tanzt sie einen\nRundtanz. Er zeigt: Es gibt in der Nähe\netwas zu holen. Bei weiteren Zielen tanzt\nsie den Schwänzeltanz. Dabei läuft sie ein\ngerades Stück und wackelt mit dem Hinterleib.\n\nDie Richtung des geraden Laufs steht für die\nRichtung zum Ziel, bezogen auf die Sonne.\nLäuft die Biene auf der Wabe senkrecht nach\noben, heißt das: Fliegt in Richtung der Sonne.\nJe weiter das Ziel ist, desto länger dauert\ndas Wackeln und desto öfter wackelt sie.\n\nEntschlüsselt hat diesen Code der Forscher\nKarl von Frisch. Er nannte seine Beobachtung\nder Tänze später „die wohl folgenreichste\nBeobachtung meines Lebens“. Für seine Arbeit\nerhielt er 1973 gemeinsam mit Konrad Lorenz\nund Nikolaas Tinbergen den Nobelpreis.\n\nAuch für Obstbauern sind Bienen wichtig.\nBeim Sammeln tragen sie Pollen von Blüte zu\nBlüte und bestäuben so viele Obstbäume.\nOhne Bestäubung wachsen an den Bäumen weniger\nFrüchte.","credit":"Text für diese App, Wie Bienen den Weg beschreiben (2026). Quelle: eigener Text nach R. Menzel, „100 Jahre Schwänzeltanz“, Biologie in unserer Zeit 1/2024, nobelprize.org und LAVES Institut für Bienenkunde Celle, „Bestäubung“ (2010). Lizenz: CC-BY-4.0.","tasks":[{"task":"Markiere die Kernaussage des dritten Absatzes: Was sagt der Tanz über das Ziel?","category":"Kernaussage","share":0.5,"passages":["Die Richtung des geraden Laufs steht für die Richtung zum Ziel"]},{"task":"Markiere die Kernaussage zum Rund- und Schwänzeltanz: Wann tanzt die Biene wie?","category":"Kernaussage","share":0.5,"passages":["Liegt das Futter nah, tanzt sie einen Rundtanz","Bei weiteren Zielen tanzt sie den Schwänzeltanz"]}]}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="c8679cee" data-block-type="vue-component" data-block-order="4">
+<div class="explainer-block" data-block="uebung/3" data-block-id="c8679cee" data-block-type="vue-component" data-block-order="5">
 <div class="explainer-component" id="saetze-sortieren" data-component="Sortieren" data-island="saetze-sortieren-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,69]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -582,7 +607,7 @@ wegfallen darf.</p></div>
 <script type="application/json" class="explainer-component-props">{"runden":[{"id":"bienen","auftrag":"Sortiere die Sätze zum Bienentext.","faecher":[{"id":"kern","name":"Kernaussage"},{"id":"detail","name":"Beispiel oder Einzelheit"},{"id":"wertung","name":"eigene Wertung"}],"karten":[{"id":"a","text":"Bienen teilen durch Tanzen mit, wo Futter liegt.","fach":"kern","hinweis":"Versteht man den Text ohne diesen Satz?"},{"id":"b","text":"Die Art des Tanzes zeigt, ob das Futter nah oder weit ist.","fach":"kern","hinweis":"Gehört das zum Grundgedanken?"},{"id":"c","text":"Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen.","fach":"detail","hinweis":"Braucht man die Namen für den Kern?"},{"id":"d","text":"Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib.","fach":"detail","hinweis":"Ist das der Kern oder eine genaue Beschreibung?","grenzfall":"Das klingt wichtig, beschreibt aber nur, wie der Tanz aussieht. Der Kern ist, was er bedeutet."},{"id":"e","text":"Es ist beeindruckend, wie klug Bienen sind.","fach":"wertung","hinweis":"Steht das im Text, oder urteilst du?"},{"id":"f","text":"Zum Glück sorgen Bienen dafür, dass wir Obst haben.","fach":"wertung","hinweis":"Achte auf „zum Glück“.","grenzfall":"Bestäubung steht im Text, aber „zum Glück“ ist eine Wertung."},{"id":"g","text":"Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben.","fach":"kern","hinweis":"Ist das ein eigener Absatz mit eigenem Gedanken?"}]}],"anzahl":6,"texte":{"karte":"Was ist das für ein Satz?","falsch":"„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}","unbeantwortet":"Ordne jeden Satz zu.","grenzfall":"Grenzfall"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="3e15baa2" data-block-type="single-choice" data-block-order="5">
+<div class="explainer-block" data-block="uebung/4" data-block-id="3e15baa2" data-block-type="single-choice" data-block-order="6">
 <div class="explainer-exercise explainer-question" id="weglassen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-weglassen" data-id="weglassen" data-type="single-choice">
@@ -662,7 +687,7 @@ wegfallen darf.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"4fce0ac","page":{"title":"Kernaussagen finden","order":5}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"c5cf5b3","page":{"title":"Kernaussagen finden","order":5}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

@@ -44,7 +44,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 Wiederholung vor dem Zusammenfassen.
 
 Eine **Inhaltsangabe** kennst du schon: im Präsens, ohne wörtliche Rede und ohne Meinung. Und ein **Sachtext**
-hat einen Aufbau, etwa Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
+hat einen **Aufbau von Sachtexten**: Überschrift, Absätze, oft Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
 
 Kurztest: Welcher Satz passt in eine sachliche Wiedergabe?
 - Der Text erklärt, wie Bienen den Weg zu Futter beschreiben. ✓: Präsens, sachlich, keine Wertung.

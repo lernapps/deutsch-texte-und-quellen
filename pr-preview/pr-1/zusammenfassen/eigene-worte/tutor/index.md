@@ -60,11 +60,21 @@ Schreib im Präsens: „Der Text **erklärt** …“, nicht „erklärte“.
 
 ### Üben
 
+- Aufgabe `praesens` (unten)
+
 - Aufgabe `umformulieren` (unten)
 
 - Aufgabe `saetze-ordnen` (unten)
 
 - Aufgabe `zusammenfassung-schreiben` (unten)
+
+### Aufgabe praesens
+
+- Aufgabe: Eine Zusammenfassung steht im Präteritum, weil der Text schon geschrieben ist.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Zusammenfassungen stehen im Präsens: „Der Text erklärt …“.
+- Link: [../?via=tutor#praesens](../?via=tutor#praesens)
 
 ### Aufgabe umformulieren
 
@@ -144,8 +154,7 @@ Schreib im Präsens: „Der Text **erklärt** …“, nicht „erklärte“.
   - Nr. 54: Aus diesen Sätzen wird eine Zusammenfassung des Bienentextes. - Bei nahen Zielen tanzt sie anders als bei weiten. - Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. - Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. - Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem. - Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. → Lösung: 1. Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. 2. Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. 3. Bei nahen Zielen tanzt sie anders als bei weiten. 4. Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. 5. Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.
   - Nr. 55: Aus diesen Sätzen wird eine Zusammenfassung des Bienentextes. - Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. - Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. - Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem. - Bei nahen Zielen tanzt sie anders als bei weiten. - Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. → Lösung: 1. Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. 2. Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. 3. Bei nahen Zielen tanzt sie anders als bei weiten. 4. Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. 5. Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.
   - Nr. 56: Aus diesen Sätzen wird eine Zusammenfassung des Bienentextes. - Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. - Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem. - Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. - Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. - Bei nahen Zielen tanzt sie anders als bei weiten. → Lösung: 1. Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. 2. Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. 3. Bei nahen Zielen tanzt sie anders als bei weiten. 4. Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. 5. Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.
-  - Nr. 57: Aus diesen Sätzen wird eine Zusammenfassung des Bienentextes. - Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. - Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem. - Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. - Bei nahen Zielen tanzt sie anders als bei weiten. - Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. → Lösung: 1. Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen. 2. Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe. 3. Bei nahen Zielen tanzt sie anders als bei weiten. 4. Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung. 5. Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.
-- Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe zusammenfassung-schreiben
 

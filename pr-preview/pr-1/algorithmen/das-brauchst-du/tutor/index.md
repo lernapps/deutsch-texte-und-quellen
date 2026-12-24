@@ -43,7 +43,7 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Blick in den Feed.
 
-Du weißt schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
+Zu **Privatsphäre im Netz** weißt du schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
 nicht automatisch der beste.
 
 Kurztest: Ein Treffer steht ganz oben. Was heißt das sicher?

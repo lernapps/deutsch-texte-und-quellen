@@ -56,11 +56,21 @@ Was bedeutet das Urteil?:
 
 ### Üben
 
+- Aufgabe `urteil-zuordnen` (unten)
+
 - Aufgabe `urteile-sortieren` (unten)
 
 - Aufgabe `unbestaetigt-falsch` (unten)
 
 - Aufgabe `urteil-schreiben` (unten)
+
+### Aufgabe urteil-zuordnen
+
+- Aufgabe: Ordne jeder Lage das Urteil zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Die Schulseite sagt das Gegenteil – falsch; „Das neue Logo ist hässlich“ – Meinung; Nur ein Gerücht, noch kein Beleg – unbestätigt
+- Erklärung: Das Urteil hängt davon ab, was die Belege zeigen.
+- Link: [../?via=tutor#urteil-zuordnen](../?via=tutor#urteil-zuordnen)
 
 ### Aufgabe urteile-sortieren
 
@@ -119,8 +129,7 @@ Was bedeutet das Urteil?:
   - Nr. 46: Was ist mit diesen Aussagen? falsch · Meinung · unbestätigt - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. - Vanilleeis ist das beste Eis der Welt. - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. → Lösung: - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. → falsch - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. → Meinung - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. → unbestätigt - Vanilleeis ist das beste Eis der Welt. → Meinung - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. → unbestätigt - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. → falsch
   - Nr. 47: Was ist mit diesen Aussagen? falsch · Meinung · unbestätigt - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. - Vanilleeis ist das beste Eis der Welt. - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. → Lösung: - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. → falsch - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. → unbestätigt - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. → falsch - Vanilleeis ist das beste Eis der Welt. → Meinung - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. → Meinung - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. → unbestätigt
   - Nr. 48: Was ist mit diesen Aussagen? falsch · Meinung · unbestätigt - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. - Vanilleeis ist das beste Eis der Welt. - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. → Lösung: - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. → unbestätigt - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. → falsch - Vanilleeis ist das beste Eis der Welt. → Meinung - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. → Meinung - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. → unbestätigt - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. → falsch
-  - Nr. 49: Was ist mit diesen Aussagen? falsch · Meinung · unbestätigt - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. - Vanilleeis ist das beste Eis der Welt. → Lösung: - Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat. → unbestätigt - Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied. → falsch - Ein Nachtbus ist viel zu teuer für so eine kleine Stadt. → Meinung - Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer. → falsch - Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu. → unbestätigt - Vanilleeis ist das beste Eis der Welt. → Meinung
-- Hier stehen die Nummern 1 bis 49 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 48 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe unbestaetigt-falsch
 

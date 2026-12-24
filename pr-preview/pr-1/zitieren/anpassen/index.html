@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zitieren/anpassen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"anpassen","title":"Zitate anpassen","exercises":[{"id":"zeichen-zuordnen","section":"uebung","numbered":false},{"id":"sinn-waehlen","section":"uebung","numbered":false},{"id":"zitat-anpassen","section":"uebung","numbered":true}],"sections":["regel","beispiel","uebung"]},"tutor":"zitieren/anpassen/tutor/","markdown":"zitieren/anpassen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zitieren/anpassen/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"anpassen","title":"Zitate anpassen","exercises":[{"id":"sinn-aendern","section":"uebung","numbered":false},{"id":"zeichen-zuordnen","section":"uebung","numbered":false},{"id":"sinn-waehlen","section":"uebung","numbered":false},{"id":"zitat-anpassen","section":"uebung","numbered":true}],"sections":["regel","beispiel","uebung"]},"tutor":"zitieren/anpassen/tutor/","markdown":"zitieren/anpassen/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -88,7 +88,32 @@ und der Satz sagt nun etwas anderes.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="0a5d08f9" data-block-type="matching" data-block-order="8">
+<div class="explainer-block" data-block="uebung/1" data-block-id="9ca89231" data-block-type="true-false" data-block-order="8">
+<div class="explainer-exercise explainer-question" id="sinn-aendern">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-sinn-aendern" data-id="sinn-aendern" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ein Zitat darf man so kürzen, dass es etwas anderes sagt, wenn man […] setzt.</legend>
+<label class="question-option"><input type="radio" name="frage-sinn-aendern" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-sinn-aendern" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Auch mit Kennzeichnung muss der Sinn gleich bleiben.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Auch mit Kennzeichnung muss der Sinn gleich bleiben.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"sinn-aendern","text":"Ein Zitat darf man so kürzen, dass es etwas anderes sagt, wenn man […] setzt.","explanation":"Auch mit Kennzeichnung muss der Sinn gleich bleiben.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="0a5d08f9" data-block-type="matching" data-block-order="9">
 <div class="explainer-exercise explainer-question" id="zeichen-zuordnen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-zeichen-zuordnen" data-id="zeichen-zuordnen" data-type="matching">
@@ -117,7 +142,7 @@ und der Satz sagt nun etwas anderes.</p></div>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"zeichen-zuordnen","text":"Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.","explanation":"Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.","links":[],"type":"matching","pairs":[{"left":"Du lässt mitten im Zitat drei Wörter weg","right":"[…]"},{"left":"Du erklärst, wer mit „er“ gemeint ist","right":"[Frisch] direkt nach „er“"},{"left":"Im zitierten Satz stehen selbst Anführungszeichen","right":"‚…‘ innen"}],"distractors":["(Frisch) direkt nach „er“"]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="1ead73c3" data-block-type="single-choice" data-block-order="9">
+<div class="explainer-block" data-block="uebung/3" data-block-id="1ead73c3" data-block-type="single-choice" data-block-order="10">
 <div class="explainer-exercise explainer-question" id="sinn-waehlen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-sinn-waehlen" data-id="sinn-waehlen" data-type="single-choice">
@@ -155,7 +180,7 @@ und der Satz sagt nun etwas anderes.</p></div>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"sinn-waehlen","text":"Im Original steht: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ Welche Kürzung ist ehrlich?\n","explanation":"Eine Kürzung ist nur dann in Ordnung, wenn der Leser das Gleiche versteht wie beim Original.","links":[],"type":"single-choice","options":[{"text":"„Bei […] Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.).","correct":false,"info":"Ohne „weiteren“ klingt es, als tanze die Biene so bei allen Zielen. Der Sinn ist verändert."},{"text":"„Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.).","correct":false,"info":"Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben."},{"text":"„[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 9 f.).","correct":false,"info":"Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes."},{"text":"„Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.","correct":true,"info":"Die Bedingung bleibt erhalten, die Lücke ist gekennzeichnet, der eigene Satz führt das Zitat weiter."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="5c96b6f3" data-block-type="vue-component" data-block-order="10">
+<div class="explainer-block" data-block="uebung/4" data-block-id="5c96b6f3" data-block-type="vue-component" data-block-order="11">
 <div class="explainer-component" id="zitat-anpassen" data-component="Zitierwerkstatt" data-island="zitat-anpassen-" data-exercise data-seeds="[1,2,5,8,9,13]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -209,7 +234,7 @@ und der Satz sagt nun etwas anderes.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"4fce0ac","page":{"title":"Zitate anpassen","order":9}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"c5cf5b3","page":{"title":"Zitate anpassen","order":9}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

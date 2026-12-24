@@ -43,8 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Prüfen von Meldungen.
 
-**Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und du kannst eine **Nachricht**, die berichtet,
-von einem **Kommentar** unterscheiden, der bewertet.
+**Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und bei **Nachricht und Kommentar** weißt du:
+Die Nachricht berichtet, der Kommentar bewertet.
 
 Kurztest: „Ich finde, der Nachtbus ist eine tolle Idee.“ Was ist das?
 - Eine Meinung, wie sie in einem Kommentar steht. ✓: „Ich finde … toll“ bewertet.

@@ -57,11 +57,21 @@ Was bleibt, was fällt weg:
 
 ### Üben
 
+- Aufgabe `weglassfrage` (unten)
+
 - Aufgabe `kern-markieren` (unten)
 
 - Aufgabe `saetze-sortieren` (unten)
 
 - Aufgabe `weglassen` (unten)
+
+### Aufgabe weglassfrage
+
+- Aufgabe: Wenn man den Text auch ohne einen Satz noch versteht, gehört dieser Satz eher nicht in die Zusammenfassung.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt.
+- Erklärung: Genau das prüft die Weglassfrage.
+- Link: [../?via=tutor#weglassfrage](../?via=tutor#weglassfrage)
 
 ### Aufgabe kern-markieren
 
@@ -136,8 +146,7 @@ Was bleibt, was fällt weg:
   - Nr. 49: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Es ist beeindruckend, wie klug Bienen sind. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → Lösung: - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung
   - Nr. 50: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Es ist beeindruckend, wie klug Bienen sind. - Zum Glück sorgen Bienen dafür, dass wir Obst haben. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Lösung: - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit
   - Nr. 51: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Zum Glück sorgen Bienen dafür, dass wir Obst haben. - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Es ist beeindruckend, wie klug Bienen sind. - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Lösung: - Zum Glück sorgen Bienen dafür, dass wir Obst haben. → eigene Wertung - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage
-  - Nr. 52: Sortiere die Sätze zum Bienentext. Kernaussage · Beispiel oder Einzelheit · eigene Wertung - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. - Es ist beeindruckend, wie klug Bienen sind. - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. - Bienen teilen durch Tanzen mit, wo Futter liegt. → Lösung: - Die Sammlerin läuft ein gerades Stück und wackelt mit dem Hinterleib. → Beispiel oder Einzelheit - Die Art des Tanzes zeigt, ob das Futter nah oder weit ist. → Kernaussage - Es ist beeindruckend, wie klug Bienen sind. → eigene Wertung - Auch Obstbauern profitieren, weil Bienen Obstbäume bestäuben. → Kernaussage - Frisch erhielt den Nobelpreis gemeinsam mit Lorenz und Tinbergen. → Beispiel oder Einzelheit - Bienen teilen durch Tanzen mit, wo Futter liegt. → Kernaussage
-- Hier stehen die Nummern 1 bis 52 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 51 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe weglassen
 

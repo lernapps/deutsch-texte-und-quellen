@@ -59,9 +59,29 @@ Mögliche Signale:
 
 ### Üben
 
+- Aufgabe `vermutung-sicher` (unten)
+
+- Aufgabe `signal-schluss` (unten)
+
 - Aufgabe `treffer-sortieren` (unten)
 
 - Aufgabe `signale-waehlen` (unten)
+
+### Aufgabe vermutung-sicher
+
+- Aufgabe: Ein Nutzerprofil weiß sicher, was du magst.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.
+- Link: [../?via=tutor#vermutung-sicher](../?via=tutor#vermutung-sicher)
+
+### Aufgabe signal-schluss
+
+- Aufgabe: Was könnte ein Dienst aus diesem Signal vermuten?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Du suchst oft nach Wanderwegen – Du interessierst dich für Ausflüge in die Natur; Du bleibst lange bei Kochvideos – Kochen fesselt dich gerade; Du öffnest die App nachts um zwei – Du bist zu dieser Zeit wach
+- Erklärung: Es sind Vermutungen, sie können falsch sein.
+- Link: [../?via=tutor#signal-schluss](../?via=tutor#signal-schluss)
 
 ### Aufgabe treffer-sortieren
 
@@ -136,9 +156,7 @@ Mögliche Signale:
   - Nr. 62: Du suchst: Turnschuhe. Anzeige · kein Werbeplatz - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) - Fragenforum: Welche Schuhe tragt ihr beim Sport? - Wikipedia: Sportschuh – Aufbau und Geschichte - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. - Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → Lösung: - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz - Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz - Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige - Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz
   - Nr. 63: Du suchst: Turnschuhe. Anzeige · kein Werbeplatz - Fragenforum: Welche Schuhe tragt ihr beim Sport? - Wikipedia: Sportschuh – Aufbau und Geschichte - gesponsert · Die besten Laufschuhe für dich. - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. - Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → Lösung: - Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz - Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz - gesponsert · Die besten Laufschuhe für dich. → Anzeige - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige - Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz
   - Nr. 64: Du suchst: Turnschuhe. Anzeige · kein Werbeplatz - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) - gesponsert · Die besten Laufschuhe für dich. - Fragenforum: Welche Schuhe tragt ihr beim Sport? - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. - Wikipedia: Sportschuh – Aufbau und Geschichte → Lösung: - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz - gesponsert · Die besten Laufschuhe für dich. → Anzeige - Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige - Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz
-  - Nr. 65: Du suchst: Turnschuhe. Anzeige · kein Werbeplatz - Wikipedia: Sportschuh – Aufbau und Geschichte - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. - Fragenforum: Welche Schuhe tragt ihr beim Sport? - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) - gesponsert · Die besten Laufschuhe für dich. → Lösung: - Wikipedia: Sportschuh – Aufbau und Geschichte → kein Werbeplatz - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige - Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz - gesponsert · Die besten Laufschuhe für dich. → Anzeige
-  - Nr. 66: Du suchst: Turnschuhe. Anzeige · kein Werbeplatz - Fragenforum: Welche Schuhe tragt ihr beim Sport? - gesponsert · Die besten Laufschuhe für dich. - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) - Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → Lösung: - Fragenforum: Welche Schuhe tragt ihr beim Sport? → kein Werbeplatz - gesponsert · Die besten Laufschuhe für dich. → Anzeige - Anzeige · Sneaker Flitz: jetzt 30 % günstiger. → Anzeige - Anzeige · Schuhwelt am Markt: heute Sonderverkauf. → Anzeige - Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt) → kein Werbeplatz - Turnschuhe richtig waschen – Anleitung vom Verbraucherrat → kein Werbeplatz
-- Hier stehen die Nummern 1 bis 66 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe signale-waehlen
 

@@ -73,11 +73,21 @@ und der Satz sagt nun etwas anderes.
 
 ### Üben
 
+- Aufgabe `sinn-aendern` (unten)
+
 - Aufgabe `zeichen-zuordnen` (unten)
 
 - Aufgabe `sinn-waehlen` (unten)
 
 - Aufgabe `zitat-anpassen` (unten)
+
+### Aufgabe sinn-aendern
+
+- Aufgabe: Ein Zitat darf man so kürzen, dass es etwas anderes sagt, wenn man […] setzt.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Auch mit Kennzeichnung muss der Sinn gleich bleiben.
+- Link: [../?via=tutor#sinn-aendern](../?via=tutor#sinn-aendern)
 
 ### Aufgabe zeichen-zuordnen
 

@@ -63,9 +63,29 @@ Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
 
 ### Üben
 
+- Aufgabe `ruhig-wahr` (unten)
+
+- Aufgabe `zeichen-frage` (unten)
+
 - Aufgabe `ton-beweis` (unten)
 
 - Aufgabe `meldung-pruefen` (unten)
+
+### Aufgabe ruhig-wahr
+
+- Aufgabe: Eine Meldung in ruhigem Ton und ohne Ausrufezeichen ist sicher wahr.
+- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Auch ruhige Meldungen können falsch sein. Entscheidend sind Absender, Datum, Zweck und Belege.
+- Link: [../?via=tutor#ruhig-wahr](../?via=tutor#ruhig-wahr)
+
+### Aufgabe zeichen-frage
+
+- Aufgabe: Welche Frage passt zu dem Warnzeichen?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Kein Name des Absenders – Wer?; Kein Datum – Wann?; Kaufknopf neben der Meldung – Wozu?; „Forscher sagen“ ohne Angabe – Belege?
+- Erklärung: Jedes Warnzeichen führt zu einer der vier Fragen.
+- Link: [../?via=tutor#zeichen-frage](../?via=tutor#zeichen-frage)
 
 ### Aufgabe ton-beweis
 
@@ -151,5 +171,4 @@ Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
   - Nr. 58: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Fällt am Freitag in Musterstadt der Unterricht aus? Beitrag (musterstadt-nachrichten.example/schule) - Überschrift: Freitag: Die Sonne macht Ferien - Von: Weitergeleitet, ohne Namen - Datum: Gepostet: vor 3 Tagen - Meldung: Die Hefte schwitzen, die Kreide schmilzt, und am Freitag ist um 12 Uhr Schluss. - Nachweis: Quelle: Schreiben des Schulamts vom Dienstag, auch das Lokalradio berichtet - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Teilen · Antworten → Lösung: - Wer? unbekannt (Stelle: Von) – Es steht nirgends ein Name einer Person. - Wann? passt zum Thema (Stelle: Datum) - Wozu? unterhalten (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: mit Vorsicht
   - Nr. 59: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: UNFASSBAR: Monsterfisch im Stadtsee! - Von: Von Mira Sauer, Gewässerwartin im Angelverein - Datum: Gepostet: vor 6 Jahren - Meldung: Angler haben im Stadtsee einen Wels gefangen, 1,60 Meter lang. Er wurde vermessen und zurückgesetzt. - Nachweis: Quelle: Fangprotokoll des Angelvereins mit Foto vom Maßband - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Verantwortlich: Mira Sauer, Marktplatz 2, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Von) – Wer die Gewässer des Vereins betreut, kennt die Fänge und misst nach. - Wann? passt zum Thema (Stelle: Datum) - Wozu? informieren (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: verlässlich
   - Nr. 60: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: Fang auch du den Riesen: Unsere Angel! - Von: Von Jonas Pohl, Betreiber einer Eisdiele am See - Datum: Teilen · Drucken - Meldung: Angler haben im Stadtsee einen Wels gefangen, 1,60 Meter lang. Er wurde vermessen und zurückgesetzt. - Nachweis: Ein Bild ohne Angabe, woher es stammt - Rand: Anzeige: Angelset Riesenfang, heute nur 49 €. - Unten auf der Seite: Verantwortlich: Jonas Pohl, Marktplatz 2, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Von) – Eine Eisdiele am See macht niemanden zum Fachmann für Fische. - Wann? kein Datum (Stelle: Datum) - Wozu? verkaufen (Stelle: Rand) - Belege? keine (Stelle: Nachweis) - Urteil: nicht verlässlich
-  - Nr. 61: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: Der Fisch, der gern Bade-Ente spielt - Von: Weitergeleitet, ohne Namen - Datum: Teilen · Drucken - Meldung: 1,60 Meter Fisch im Stadtsee. Die Enten haben ab heute Schwimmflügel. - Nachweis: Quelle: Fangprotokoll des Angelvereins mit Foto vom Maßband - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Teilen · Antworten → Lösung: - Wer? unbekannt (Stelle: Von) – Es steht nirgends ein Name einer Person. - Wann? kein Datum (Stelle: Datum) - Wozu? unterhalten (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: nicht verlässlich
-- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

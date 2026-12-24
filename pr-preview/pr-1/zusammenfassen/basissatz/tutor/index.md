@@ -48,6 +48,13 @@ beantworten, mit allem, was man zum Finden braucht.
 
 ### Fünf Angaben
 
+Die fünf Angaben am Beispiel:
+- Angabe | Beispiel
+- Textsorte | Sachtext
+- Titel | Schatten für die Stadt
+- Verfasser und Jahr | Jana Berg, 2023
+- Thema | wie Bäume Städte kühlen
+
 - **Basissatz**: Der erste Satz einer Zusammenfassung. Er nennt **Textsorte, Titel, Verfasser, Jahr** und das **Thema**.
 
 **Beispiel: So sieht er aus**
@@ -61,11 +68,21 @@ Städte kühlen.
 
 ### Üben
 
+- Aufgabe `angaben-finden` (unten)
+
 - Aufgabe `basissatz-pruefen` (unten)
 
 - Aufgabe `basissatz-bauen` (unten)
 
 - Aufgabe `thema-waehlen` (unten)
+
+### Aufgabe angaben-finden
+
+- Aufgabe: Welche Angabe ist was? „In dem Bericht „Ein Jahr mit Bienen“ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Bericht – Textsorte; Noah Lang – Verfasser; 2020 – Jahr; die Arbeit einer Imkerin – Thema
+- Erklärung: Zum Basissatz gehören fünf Angaben, auch der Titel.
+- Link: [../?via=tutor#angaben-finden](../?via=tutor#angaben-finden)
 
 ### Aufgabe basissatz-pruefen
 
@@ -158,8 +175,7 @@ Städte kühlen.
   - Nr. 40: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Zeitungsartikel - Titel: Mehr Platz für Räder - Verfasser: Ali Demir - Jahr: 2022 - Darum geht es im Text: Der Artikel berichtet, dass Radwege in vielen Städten ausgebaut werden, und erklärt, warum. Der Satz - Textsorte: dem Zeitungsartikel · dem Informationstext · dem Sachtext · dem Bericht - Titel: Schatten für die Stadt · Wo unser Wasser herkommt · Mehr Platz für Räder · Ein Jahr mit Bienen - Verfasser: Jana Berg · Noah Lang · Ali Demir · Mia Roth - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um eine neue Ampel an der Schulstraße · um einen Radfahrer mit rotem Helm · um das Reparieren eines Fahrrads · um den Ausbau von Radwegen → Lösung: In dem Zeitungsartikel „Mehr Platz für Räder“ von Ali Demir aus dem Jahr 2022 geht es um den Ausbau von Radwegen.
   - Nr. 41: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Sachtext - Titel: Schatten für die Stadt - Verfasser: Jana Berg - Jahr: 2023 - Darum geht es im Text: Der Text erklärt, wie Bäume Straßen kühlen: durch Schatten und Verdunstung. Er nennt ein Beispiel aus einer Stadt. Der Satz - Textsorte: dem Informationstext · dem Sachtext · dem Bericht · dem Zeitungsartikel - Titel: Mehr Platz für Räder · Schatten für die Stadt · Wo unser Wasser herkommt · Ein Jahr mit Bienen - Verfasser: Mia Roth · Jana Berg · Noah Lang · Ali Demir - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um die Pflege von Zimmerpflanzen · um die Frage, wie Bäume Städte kühlen · um die Messung an einem heißen Tag · um eine Kastanie vor dem Rathaus → Lösung: In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume Städte kühlen.
   - Nr. 42: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Sachtext - Titel: Schatten für die Stadt - Verfasser: Jana Berg - Jahr: 2023 - Darum geht es im Text: Der Text erklärt, wie Bäume Straßen kühlen: durch Schatten und Verdunstung. Er nennt ein Beispiel aus einer Stadt. Der Satz - Textsorte: dem Informationstext · dem Bericht · dem Sachtext · dem Zeitungsartikel - Titel: Schatten für die Stadt · Mehr Platz für Räder · Wo unser Wasser herkommt · Ein Jahr mit Bienen - Verfasser: Ali Demir · Mia Roth · Jana Berg · Noah Lang - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um eine Kastanie vor dem Rathaus · um die Pflege von Zimmerpflanzen · um die Frage, wie Bäume Städte kühlen · um die Messung an einem heißen Tag → Lösung: In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume Städte kühlen.
-  - Nr. 43: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Informationstext - Titel: Wo unser Wasser herkommt - Verfasser: Mia Roth - Jahr: 2021 - Darum geht es im Text: Der Text beschreibt den Weg des Trinkwassers vom Grundwasser bis zum Wasserhahn. Der Satz - Textsorte: dem Sachtext · dem Zeitungsartikel · dem Bericht · dem Informationstext - Titel: Schatten für die Stadt · Mehr Platz für Räder · Ein Jahr mit Bienen · Wo unser Wasser herkommt - Verfasser: Jana Berg · Ali Demir · Noah Lang · Mia Roth - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um ein Wasserwerk mit blauem Tor · um die Zahl der Rohre im Keller · um den Weg des Trinkwassers · um Schwimmen im Freibad → Lösung: In dem Informationstext „Wo unser Wasser herkommt“ von Mia Roth aus dem Jahr 2021 geht es um den Weg des Trinkwassers.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe thema-waehlen
 

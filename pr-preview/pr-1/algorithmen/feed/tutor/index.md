@@ -58,11 +58,21 @@ Punkte je Thema (Start 2, nie unter 1):
 
 ### Üben
 
+- Aufgabe `ablauf-ordnen` (unten)
+
 - Aufgabe `feed-steuern` (unten)
 
 - Aufgabe `punkte-rechnen` (unten)
 
 - Aufgabe `was-ohne-like` (unten)
+
+### Aufgabe ablauf-ordnen
+
+- Aufgabe: So entsteht der nächste Feed. Ordne die Schritte.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Du reagierst auf Beiträge., 2. Jede Reaktion gibt oder nimmt Punkte., 3. Aus den Punkten je Thema entsteht ein Gewicht., 4. Die nächsten Beiträge werden nach dem Gewicht ausgewählt.
+- Erklärung: Aus Reaktionen werden Punkte, aus Punkten wird die Auswahl.
+- Link: [../?via=tutor#ablauf-ordnen](../?via=tutor#ablauf-ordnen)
 
 ### Aufgabe feed-steuern
 
@@ -132,8 +142,7 @@ Punkte je Thema (Start 2, nie unter 1):
   - Nr. 56: Spiel diese Person nach: Jonas gibt Musik Likes. Tiere sieht er bis zum Ende an. Sport und Kochen überspringt er. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. - Musik: Schulband probt im Keller. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: Junge Biber bauen ihren ersten Damm. - Kochen: Pfannkuchen in drei Zutaten. - Sport: Die besten Dehnübungen vor dem Lauf. Welches Thema kommt danach am häufigsten? → Lösung: - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: ansehen - Schulband probt im Keller.: Like - Gitarre lernen: die ersten drei Griffe.: Like - Junge Biber bauen ihren ersten Damm.: ansehen - Pfannkuchen in drei Zutaten.: überspringen - Die besten Dehnübungen vor dem Lauf.: überspringen - Welches Thema kommt danach am häufigsten? Musik
   - Nr. 57: Spiel diese Person nach: Mara liebt Tiere und gibt ihnen Likes. Sport sieht sie bis zum Ende an. Kochen und Musik überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: Junge Biber bauen ihren ersten Damm. - Kochen: Pfannkuchen in drei Zutaten. - Tiere: So erkennst du eine Honigbiene. - Sport: Die besten Dehnübungen vor dem Lauf. - Musik: Schulband probt im Keller. Welches Thema kommt danach am häufigsten? → Lösung: - Gitarre lernen: die ersten drei Griffe.: überspringen - Junge Biber bauen ihren ersten Damm.: Like - Pfannkuchen in drei Zutaten.: überspringen - So erkennst du eine Honigbiene.: Like - Die besten Dehnübungen vor dem Lauf.: ansehen - Schulband probt im Keller.: überspringen - Welches Thema kommt danach am häufigsten? Tiere
   - Nr. 58: Spiel diese Person nach: Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Kochen: Nudelsoße aus dem Vorrat. - Musik: Schulband probt im Keller. - Sport: Trickschuss vom Dach in den Korb. - Sport: Die besten Dehnübungen vor dem Lauf. - Tiere: Junge Biber bauen ihren ersten Damm. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. Welches Thema kommt danach am häufigsten? → Lösung: - Nudelsoße aus dem Vorrat.: Like - Schulband probt im Keller.: ansehen - Trickschuss vom Dach in den Korb.: ansehen - Die besten Dehnübungen vor dem Lauf.: ansehen - Junge Biber bauen ihren ersten Damm.: überspringen - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: überspringen - Welches Thema kommt danach am häufigsten? Kochen
-  - Nr. 59: Spiel diese Person nach: Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Musik: Schulband probt im Keller. - Tiere: Junge Biber bauen ihren ersten Damm. - Sport: Trickschuss vom Dach in den Korb. - Kochen: Pfannkuchen in drei Zutaten. - Sport: Die besten Dehnübungen vor dem Lauf. - Musik: Gitarre lernen: die ersten drei Griffe. Welches Thema kommt danach am häufigsten? → Lösung: - Schulband probt im Keller.: ansehen - Junge Biber bauen ihren ersten Damm.: überspringen - Trickschuss vom Dach in den Korb.: ansehen - Pfannkuchen in drei Zutaten.: Like - Die besten Dehnübungen vor dem Lauf.: ansehen - Gitarre lernen: die ersten drei Griffe.: ansehen - Welches Thema kommt danach am häufigsten? Kochen
-- Hier stehen die Nummern 1 bis 59 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe punkte-rechnen
 

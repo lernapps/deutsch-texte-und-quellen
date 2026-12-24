@@ -68,11 +68,21 @@ eigene Satz weiter.
 
 ### Üben
 
+- Aufgabe `fehler-zuordnen` (unten)
+
 - Aufgabe `zitat-pruefen` (unten)
 
 - Aufgabe `eigene-worte` (unten)
 
 - Aufgabe `absatz-schreiben` (unten)
+
+### Aufgabe fehler-zuordnen
+
+- Aufgabe: Welcher Fehler steckt drin? Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: „Ohne Bestäubung wachsen an den Bäumen weniger Äpfel“ – ein Wort ist ausgetauscht; „Ohne Bestäubung wachsen an Bäumen weniger Früchte“ – ein Wort fehlt ohne Kennzeichnung; Ohne Bestäubung wachsen an den Bäumen weniger Früchte (Z. 26 f.). – die Anführungszeichen fehlen
+- Erklärung: Vergleiche Wort für Wort.
+- Link: [../?via=tutor#fehler-zuordnen](../?via=tutor#fehler-zuordnen)
 
 ### Aufgabe zitat-pruefen
 

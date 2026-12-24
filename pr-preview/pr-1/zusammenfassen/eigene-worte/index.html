@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zusammenfassen/eigene-worte/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"eigene-worte","title":"In eigenen Worten","exercises":[{"id":"umformulieren","section":"uebung","numbered":false},{"id":"saetze-ordnen","section":"uebung","numbered":true},{"id":"zusammenfassung-schreiben","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"zusammenfassen/eigene-worte/tutor/","markdown":"zusammenfassen/eigene-worte/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧zusammenfassen/eigene-worte/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"eigene-worte","title":"In eigenen Worten","exercises":[{"id":"praesens","section":"uebung","numbered":false},{"id":"umformulieren","section":"uebung","numbered":false},{"id":"saetze-ordnen","section":"uebung","numbered":true},{"id":"zusammenfassung-schreiben","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"zusammenfassen/eigene-worte/tutor/","markdown":"zusammenfassen/eigene-worte/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -69,7 +69,32 @@ versteht. Danach kannst du eine Zusammenfassung schreiben.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="11ffd3f9" data-block-type="single-choice" data-block-order="5">
+<div class="explainer-block" data-block="uebung/1" data-block-id="32ba57cf" data-block-type="true-false" data-block-order="5">
+<div class="explainer-exercise explainer-question" id="praesens">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-praesens" data-id="praesens" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Eine Zusammenfassung steht im Präteritum, weil der Text schon geschrieben ist.</legend>
+<label class="question-option"><input type="radio" name="frage-praesens" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-praesens" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Zusammenfassungen stehen im Präsens: „Der Text erklärt …“.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Zusammenfassungen stehen im Präsens: „Der Text erklärt …“.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"praesens","text":"Eine Zusammenfassung steht im Präteritum, weil der Text schon geschrieben ist.","explanation":"Zusammenfassungen stehen im Präsens: „Der Text erklärt …“.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="11ffd3f9" data-block-type="single-choice" data-block-order="6">
 <div class="explainer-exercise explainer-question" id="umformulieren">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-umformulieren" data-id="umformulieren" data-type="single-choice">
@@ -107,7 +132,7 @@ versteht. Danach kannst du eine Zusammenfassung schreiben.</p></div>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"umformulieren","text":"Im Original steht: „Je weiter das Ziel ist, desto länger dauert das Wackeln.“ Welche Wiedergabe ist am besten?\n","explanation":"Eigene Worte heißt, den Sinn neu zu sagen, ohne ihn zu ändern.","links":[],"type":"single-choice","options":[{"text":"Je weiter das Ziel ist, umso länger dauert das Wackeln.","correct":false,"info":"Nur ein Wort ist getauscht, der Satz ist abgeschrieben."},{"text":"Die Dauer des Wackelns verrät, wie weit das Futter entfernt ist.","correct":true,"info":"Der Gedanke ist verstanden und neu formuliert."},{"text":"Die Biene wackelt immer gleich lang, egal, wo das Futter liegt.","correct":false,"info":"Das sagt das Gegenteil des Originals."},{"text":"Ich finde, die Bienen wackeln lustig, wenn das Ziel weit ist.","correct":false,"info":"Meinung gehört nicht in die Zusammenfassung."}]},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="c26703cb" data-block-type="vue-component" data-block-order="6">
+<div class="explainer-block" data-block="uebung/3" data-block-id="c26703cb" data-block-type="vue-component" data-block-order="7">
 <div class="explainer-component" id="saetze-ordnen" data-component="Ordnen" data-island="saetze-ordnen-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,19,20,24,27,28,29,30,31,33,34,35,37,42,44,45,46,47,48,49,52,54,56,57,59,60,61,62,64,65,68,69,73,74,75,77,79,81,83,84,85,86,89,92,93,94,95,97,100,101,102]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -534,7 +559,7 @@ versteht. Danach kannst du eine Zusammenfassung schreiben.</p></div>
 <script type="application/json" class="explainer-component-props">{"runden":[{"id":"bienen","auftrag":"Aus diesen Sätzen wird eine Zusammenfassung des Bienentextes.","saetze":[{"id":"basis","text":"Der Sachtext erklärt, wie Honigbienen einander Futterplätze mitteilen.","platz":1,"hinweis":"Welcher Satz sagt, worum es überhaupt geht?"},{"id":"tanz","text":"Eine Sammlerin, die Futter gefunden hat, tanzt dazu auf der Wabe.","platz":2,"hinweis":"Kommt zuerst, dass getanzt wird, oder wie genau?"},{"id":"nah","text":"Bei nahen Zielen tanzt sie anders als bei weiten.","platz":3,"hinweis":"Zuerst die Arten des Tanzes, dann die Einzelheiten."},{"id":"richtung","text":"Beim weiten Ziel zeigt der gerade Lauf die Richtung, die Dauer des Wackelns die Entfernung.","platz":4,"hinweis":"„Beim weiten Ziel“ setzt voraus, dass nah und weit schon erklärt sind."},{"id":"folge","text":"Von der Entschlüsselung dieses Codes und vom Nutzen der Bienen für das Obst berichtet der Text außerdem.","platz":5,"hinweis":"„Außerdem“ ergänzt: Was war vorher die Hauptsache?"}]}],"texte":{"frage":"Bring die Sätze in eine sinnvolle Reihenfolge.","hoch":"nach oben","runter":"nach unten","falsch":"Schau auf diesen Satz: „{karte}“. {hinweis}","unbeantwortet":"Ordne die Sätze."}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="fbc4dd77" data-block-type="open-task" data-block-order="7">
+<div class="explainer-block" data-block="uebung/4" data-block-id="fbc4dd77" data-block-type="open-task" data-block-order="8">
 <div class="explainer-exercise explainer-open-task" id="zusammenfassung-schreiben" data-storage="deutsch-texte-und-quellen">
 <p class="explainer-exercise-label">Offene Aufgabe</p>
 <div class="explainer-open-task-text"><p>Fasse den Ausschnitt in vier bis sechs Sätzen zusammen. Beginne mit einem Basissatz.</p></div>
@@ -599,7 +624,7 @@ Verhältnis zur Sonne und über seine Dauer auch die Entfernung an.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"4fce0ac","page":{"title":"In eigenen Worten","order":6}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"c5cf5b3","page":{"title":"In eigenen Worten","order":6}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

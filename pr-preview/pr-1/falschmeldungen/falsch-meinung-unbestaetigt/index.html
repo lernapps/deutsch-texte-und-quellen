@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧falschmeldungen/falsch-meinung-unbestaetigt/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"falsch-meinung-unbestaetigt","title":"Falsch, Meinung oder unbestätigt","exercises":[{"id":"urteile-sortieren","section":"uebung","numbered":true},{"id":"unbestaetigt-falsch","section":"uebung","numbered":false},{"id":"urteil-schreiben","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"falschmeldungen/falsch-meinung-unbestaetigt/tutor/","markdown":"falschmeldungen/falsch-meinung-unbestaetigt/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧falschmeldungen/falsch-meinung-unbestaetigt/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"falsch-meinung-unbestaetigt","title":"Falsch, Meinung oder unbestätigt","exercises":[{"id":"urteil-zuordnen","section":"uebung","numbered":false},{"id":"urteile-sortieren","section":"uebung","numbered":true},{"id":"unbestaetigt-falsch","section":"uebung","numbered":false},{"id":"urteil-schreiben","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"falschmeldungen/falsch-meinung-unbestaetigt/tutor/","markdown":"falschmeldungen/falsch-meinung-unbestaetigt/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -61,7 +61,36 @@ noch offen.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="d11852f5" data-block-type="vue-component" data-block-order="3">
+<div class="explainer-block" data-block="uebung/1" data-block-id="9673302a" data-block-type="matching" data-block-order="3">
+<div class="explainer-exercise explainer-question" id="urteil-zuordnen">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-urteil-zuordnen" data-id="urteil-zuordnen" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ordne jeder Lage das Urteil zu.</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>Die Schulseite sagt das Gegenteil</span> <select name="frage-urteil-zuordnen-0" data-left="0"><option value="">bitte wählen</option><option value="0">falsch</option><option value="1">Meinung</option><option value="3">bewiesen wahr</option><option value="2">unbestätigt</option></select></label></li>
+<li><label><span>„Das neue Logo ist hässlich“</span> <select name="frage-urteil-zuordnen-1" data-left="1"><option value="">bitte wählen</option><option value="0">falsch</option><option value="1">Meinung</option><option value="3">bewiesen wahr</option><option value="2">unbestätigt</option></select></label></li>
+<li><label><span>Nur ein Gerücht, noch kein Beleg</span> <select name="frage-urteil-zuordnen-2" data-left="2"><option value="">bitte wählen</option><option value="0">falsch</option><option value="1">Meinung</option><option value="3">bewiesen wahr</option><option value="2">unbestätigt</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Schulseite sagt das Gegenteil – falsch; „Das neue Logo ist hässlich“ – Meinung; Nur ein Gerücht, noch kein Beleg – unbestätigt</p>
+<p class="question-explanation">Das Urteil hängt davon ab, was die Belege zeigen.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Schulseite sagt das Gegenteil – falsch; „Das neue Logo ist hässlich“ – Meinung; Nur ein Gerücht, noch kein Beleg – unbestätigt</p>
+<p class="question-explanation">Das Urteil hängt davon ab, was die Belege zeigen.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"urteil-zuordnen","text":"Ordne jeder Lage das Urteil zu.","explanation":"Das Urteil hängt davon ab, was die Belege zeigen.","links":[],"type":"matching","pairs":[{"left":"Die Schulseite sagt das Gegenteil","right":"falsch"},{"left":"„Das neue Logo ist hässlich“","right":"Meinung"},{"left":"Nur ein Gerücht, noch kein Beleg","right":"unbestätigt"}],"distractors":["bewiesen wahr"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="d11852f5" data-block-type="vue-component" data-block-order="4">
 <div class="explainer-component" id="urteile-sortieren" data-component="Sortieren" data-island="urteile-sortieren-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,47,48,49,50,52,53,54,55,56,57,59,60,61,62,63,64,65,66,67,68,69,70,71]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -558,7 +587,7 @@ noch offen.</p></div>
 <script type="application/json" class="explainer-component-props">{"runden":[{"id":"urteile","auftrag":"Was ist mit diesen Aussagen?","faecher":[{"id":"falsch","name":"falsch"},{"id":"meinung","name":"Meinung"},{"id":"offen","name":"unbestätigt"}],"karten":[{"id":"schule","text":"Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer.","fach":"falsch","hinweis":"Gibt es einen Beleg dagegen?"},{"id":"socken","text":"Socken links herum machen schlauer. Ein Test mit 200 Erwachsenen fand keinen Unterschied.","fach":"falsch","hinweis":"Spricht ein Test dagegen?"},{"id":"eis","text":"Vanilleeis ist das beste Eis der Welt.","fach":"meinung","hinweis":"Kann man das messen?"},{"id":"bus","text":"Ein Nachtbus ist viel zu teuer für so eine kleine Stadt.","fach":"meinung","hinweis":"Steht da ein Maßstab, was „zu teuer“ ist?","grenzfall":"Ein Preis ließe sich prüfen, „zu teuer“ ist aber eine Bewertung."},{"id":"fisch","text":"Im Stadtsee soll ein Krokodil leben. Bisher hat niemand ein Foto oder eine Meldung dazu.","fach":"offen","hinweis":"Gibt es schon Belege dafür oder dagegen?"},{"id":"laden","text":"Am Markt soll ein neuer Laden öffnen. Es gibt nur ein Gerücht im Chat.","fach":"offen","hinweis":"Gibt es schon Belege?","grenzfall":"Ein Gerücht kann stimmen. Solange kein Beleg da ist, ist es offen."}]}],"anzahl":6,"texte":{"karte":"Welches Urteil passt?","falsch":"„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}","unbeantwortet":"Ordne jede Karte zu.","grenzfall":"Grenzfall"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="0790a532" data-block-type="true-false" data-block-order="4">
+<div class="explainer-block" data-block="uebung/3" data-block-id="0790a532" data-block-type="true-false" data-block-order="5">
 <div class="explainer-exercise explainer-question" id="unbestaetigt-falsch">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-unbestaetigt-falsch" data-id="unbestaetigt-falsch" data-type="true-false">
@@ -583,7 +612,7 @@ noch offen.</p></div>
 <script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"unbestaetigt-falsch","text":"Wenn ich für eine Meldung noch keinen Beleg gefunden habe, darf ich sie „falsch“ nennen.","explanation":"Ohne Beleg ist sie unbestätigt. „Falsch“ braucht einen Beleg, der dagegen spricht.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/3" data-block-id="de5de2ee" data-block-type="open-task" data-block-order="5">
+<div class="explainer-block" data-block="uebung/4" data-block-id="de5de2ee" data-block-type="open-task" data-block-order="6">
 <div class="explainer-exercise explainer-open-task" id="urteil-schreiben" data-storage="deutsch-texte-und-quellen">
 <p class="explainer-exercise-label">Offene Aufgabe</p>
 <div class="explainer-open-task-text"><p>Prüf die Meldung. Schreib in drei bis fünf Sätzen dein Urteil und was du als Nächstes tun würdest.</p></div>
@@ -644,7 +673,7 @@ auf die Schulseite, bevor ich sie weitergebe.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"4fce0ac","page":{"title":"Falsch, Meinung oder unbestätigt","order":17}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"c5cf5b3","page":{"title":"Falsch, Meinung oder unbestätigt","order":17}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>

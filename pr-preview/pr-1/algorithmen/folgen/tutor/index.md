@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=blase-bewiesen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=vor-nachteil`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/algorithmen/folgen/?via=tutor#blase-bewiesen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/algorithmen/folgen/?via=tutor#vor-nachteil`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -61,11 +61,21 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 ### Üben
 
+- Aufgabe `vor-nachteil` (unten)
+
 - Aufgabe `blase-bewiesen` (unten)
 
 - Aufgabe `gegensteuern` (unten)
 
 - Aufgabe `erklaeren-und-abwaegen` (unten)
+
+### Aufgabe vor-nachteil
+
+- Aufgabe: Ordne jedem Beispiel zu, was es ist.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Ich finde schneller Videos zu meinem Hobby – ein Vorteil; Ich sehe fast nur noch eine Meinung – ein Nachteil; Ich suche selbst eine zweite Quelle – etwas, das ich tun kann
+- Erklärung: Vorteil, Nachteil und eigenes Handeln gehören zum Abwägen dazu.
+- Link: [../?via=tutor#vor-nachteil](../?via=tutor#vor-nachteil)
 
 ### Aufgabe blase-bewiesen
 

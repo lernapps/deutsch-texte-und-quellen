@@ -57,11 +57,21 @@ Derselbe Satz, zwei Fragen:
 
 ### Üben
 
+- Aufgabe `schritte-exzerpt` (unten)
+
 - Aufgabe `passt-zur-frage` (unten)
 
 - Aufgabe `frage-markieren` (unten)
 
 - Aufgabe `frage-waehlen` (unten)
+
+### Aufgabe schritte-exzerpt
+
+- Aufgabe: Du beginnst ein Exzerpt. Ordne die Schritte.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. eine Frage an den Text formulieren, 2. den Text lesen und passende Stellen markieren, 3. die Stellen mit Quelle und Zeile herausschreiben, 4. prüfen, ob jede Stelle die Frage beantwortet
+- Erklärung: Die Frage kommt zuerst, sonst weißt du nicht, was passt.
+- Link: [../?via=tutor#schritte-exzerpt](../?via=tutor#schritte-exzerpt)
 
 ### Aufgabe passt-zur-frage
 

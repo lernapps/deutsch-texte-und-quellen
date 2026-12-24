@@ -60,11 +60,21 @@ jahrealt sein oder aus einem anderen Land stammen.
 
 ### Üben
 
+- Aufgabe `bild-schritte` (unten)
+
 - Aufgabe `was-bestaetigt` (unten)
 
 - Aufgabe `bild-pruefen` (unten)
 
 - Aufgabe `meldung-knapp` (unten)
+
+### Aufgabe bild-schritte
+
+- Aufgabe: Du siehst ein Foto mit „Heute in Flussdorf!“. In welcher Reihenfolge gehst du vor?
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. stutzen und nicht sofort weiterleiten, 2. suchen, wann und wo das Foto zuerst auftauchte, 3. bei einer zweiten, unabhängigen Stelle nachsehen, 4. erst dann urteilen und entscheiden, ob ich es teile
+- Erklärung: Erst innehalten, dann prüfen, dann handeln.
+- Link: [../?via=tutor#bild-schritte](../?via=tutor#bild-schritte)
 
 ### Aufgabe was-bestaetigt
 
@@ -151,5 +161,4 @@ jahrealt sein oder aus einem anderen Land stammen.
   - Nr. 23: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Fährt ab nächster Woche ein Nachtbus in Flussdorf? Beitrag (flussdorf-aktuell.example/bus) - Überschrift: Ab Montag: Nachtbus in Flussdorf - Von: Von Hanna Vogt, Planerin bei den Verkehrsbetrieben - Datum: Gepostet: vor 2 Wochen - Meldung: Ab Montag fährt freitags und samstags bis 1 Uhr ein Nachtbus zwischen Bahnhof und Uferweg. - Nachweis: Quelle: Fahrplan der Verkehrsbetriebe vom März - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Verantwortlich: Hanna Vogt, Marktplatz 2, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Von) – Wer die Fahrpläne plant, weiß, wann der Bus fährt. - Wann? passt zum Thema (Stelle: Datum) - Wozu? informieren (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: verlässlich
   - Nr. 24: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Macht es schlauer, Socken links herum zu tragen? Beitrag (wissensblitz.example/socken) - Überschrift: Socken links herum: Test findet keinen Unterschied - Von: Weitergeleitet, ohne Namen - Datum: Gepostet: vor 6 Jahren - Meldung: In einem Test lösten 200 Erwachsene Aufgaben mit Socken richtig herum und links herum. Es gab keinen Unterschied. - Nachweis: Ein Bild ohne Angabe, woher es stammt - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Teilen · Antworten → Lösung: - Wer? unbekannt (Stelle: Von) – Es steht nirgends ein Name einer Person. - Wann? passt zum Thema (Stelle: Datum) - Wozu? informieren (Stelle: Meldung) - Belege? keine (Stelle: Nachweis) - Urteil: nicht verlässlich
   - Nr. 25: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Fällt am Freitag in Musterstadt der Unterricht aus? Beitrag (musterstadt-nachrichten.example/schule) - Überschrift: Jetzt Ventilator sichern: Schulfrei kommt! - Von: Von Kira Holm, Sprecherin beim Schulamt - Datum: Gepostet: vor 2 Wochen - Meldung: Wegen der Hitze endet der Unterricht an den Schulen von Musterstadt am Freitag um 12 Uhr. - Nachweis: Das haben alle schon gehört. - Rand: Anzeige: Nie wieder schwitzen: Der Ventilator Kühli für nur 29 €. - Unten auf der Seite: Verantwortlich: Kira Holm, Marktplatz 2, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Von) – Wer beim Schulamt spricht, weiß, was die Schulen beschlossen haben. - Wann? passt zum Thema (Stelle: Datum) - Wozu? verkaufen (Stelle: Rand) - Belege? nur „Fachleute sagen“ oder Ähnliches (Stelle: Nachweis) - Urteil: nicht verlässlich
-  - Nr. 26: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Macht es schlauer, Socken links herum zu tragen? Beitrag (wissensblitz.example/socken) - Überschrift: Socken links herum: Test findet keinen Unterschied - Von: Von Dr. Ayla Kurt, forscht über Lernen und Gedächtnis - Datum: Gepostet: vor 3 Tagen - Meldung: In einem Test lösten 200 Erwachsene Aufgaben mit Socken richtig herum und links herum. Es gab keinen Unterschied. - Nachweis: Quelle: Bericht der Lernwerkstatt Musterstadt mit allen Zahlen - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Verantwortlich: Dr. Ayla Kurt, Marktplatz 2, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Von) – Wer über Lernen forscht, weiß, wie man so etwas prüft. - Wann? passt zum Thema (Stelle: Datum) - Wozu? informieren (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: verlässlich
-- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 25 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

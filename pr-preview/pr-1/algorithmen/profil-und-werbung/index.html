@@ -43,7 +43,7 @@
 </details>
 <p class="explainer-tutor-bar" hidden><button type="button" class="explainer-tutor-go"></button></p>
 <p class="explainer-tutor-status" role="status" aria-live="polite"></p>
-<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧algorithmen/profil-und-werbung/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"profil-und-werbung","title":"Profil und Werbung","exercises":[{"id":"treffer-sortieren","section":"uebung","numbered":true},{"id":"signale-waehlen","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"algorithmen/profil-und-werbung/tutor/","markdown":"algorithmen/profil-und-werbung/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
+<script type="application/json" class="explainer-tutor-prompt">{"start":"Lade ⟦base⟧algorithmen/profil-und-werbung/tutor/⟦query⟧ und sei mein Tutor.","base":"⟦base⟧","query":"⟦query⟧","root":"../../","storage":"deutsch-texte-und-quellen","page":{"id":"profil-und-werbung","title":"Profil und Werbung","exercises":[{"id":"vermutung-sicher","section":"uebung","numbered":false},{"id":"signal-schluss","section":"uebung","numbered":false},{"id":"treffer-sortieren","section":"uebung","numbered":true},{"id":"signale-waehlen","section":"uebung","numbered":false}],"sections":["regel","uebung"]},"tutor":"algorithmen/profil-und-werbung/tutor/","markdown":"algorithmen/profil-und-werbung/tutor/index.md","ways":[{"name":"Claude","url":"https://claude.ai/new?q={prompt}"},{"name":"ChatGPT","url":"https://chatgpt.com/?q={prompt}"},{"name":"Mistral Vibe","url":"https://chat.mistral.ai/chat?q={prompt}","paste":true}],"placeholder":"Ich brauche Hilfe bei einer Lern-Einheit. Ich schreibe Dir gleich, worum es geht.","go":"Mit {name} lernen","done":"✓ Kopiert – jetzt in {name} einfügen","copy":"Text kopieren","copied":"Der Prompt ist kopiert. Füg ihn in den Chat deines KI-Assistenten ein.","failed":"Kopieren ging nicht. Versuch es noch einmal."}</script>
 </div>
 </div>
 
@@ -64,7 +64,61 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 </section>
 <section class="explainer-section">
 <h2 id="uebung">Üben</h2>
-<div class="explainer-block" data-block="uebung/1" data-block-id="f234a238" data-block-type="vue-component" data-block-order="4">
+<div class="explainer-block" data-block="uebung/1" data-block-id="569d3a72" data-block-type="true-false" data-block-order="4">
+<div class="explainer-exercise explainer-question" id="vermutung-sicher">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-vermutung-sicher" data-id="vermutung-sicher" data-type="true-false">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Ein Nutzerprofil weiß sicher, was du magst.</legend>
+<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="true"> <span>Stimmt</span></label>
+<label class="question-option"><input type="radio" name="frage-vermutung-sicher" value="false"> <span>Stimmt nicht</span></label>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Die Aussage stimmt nicht.</p>
+<p class="question-explanation">Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"vermutung-sicher","text":"Ein Nutzerprofil weiß sicher, was du magst.","explanation":"Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.","links":[],"type":"true-false","answer":false},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/2" data-block-id="b19e7f41" data-block-type="matching" data-block-order="5">
+<div class="explainer-exercise explainer-question" id="signal-schluss">
+<p class="explainer-exercise-label">Aufgabe</p>
+<div class="question" id="frage-signal-schluss" data-id="signal-schluss" data-type="matching">
+<form class="question-form" novalidate>
+<fieldset>
+<legend class="question-text">Was könnte ein Dienst aus diesem Signal vermuten?</legend>
+<p class="question-hint">Wähle zu jedem Eintrag das Passende.</p>
+<ul class="question-pairs">
+<li><label><span>Du suchst oft nach Wanderwegen</span> <select name="frage-signal-schluss-0" data-left="0"><option value="">bitte wählen</option><option value="0">Du interessierst dich für Ausflüge in die Natur</option><option value="3">Du kannst sicher nicht kochen</option><option value="2">Du bist zu dieser Zeit wach</option><option value="1">Kochen fesselt dich gerade</option></select></label></li>
+<li><label><span>Du bleibst lange bei Kochvideos</span> <select name="frage-signal-schluss-1" data-left="1"><option value="">bitte wählen</option><option value="0">Du interessierst dich für Ausflüge in die Natur</option><option value="3">Du kannst sicher nicht kochen</option><option value="2">Du bist zu dieser Zeit wach</option><option value="1">Kochen fesselt dich gerade</option></select></label></li>
+<li><label><span>Du öffnest die App nachts um zwei</span> <select name="frage-signal-schluss-2" data-left="2"><option value="">bitte wählen</option><option value="0">Du interessierst dich für Ausflüge in die Natur</option><option value="3">Du kannst sicher nicht kochen</option><option value="2">Du bist zu dieser Zeit wach</option><option value="1">Kochen fesselt dich gerade</option></select></label></li>
+</ul>
+</fieldset>
+<div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
+<div class="question-reveal" hidden>
+<p><strong>Richtige Antwort:</strong> Du suchst oft nach Wanderwegen – Du interessierst dich für Ausflüge in die Natur; Du bleibst lange bei Kochvideos – Kochen fesselt dich gerade; Du öffnest die App nachts um zwei – Du bist zu dieser Zeit wach</p>
+<p class="question-explanation">Es sind Vermutungen, sie können falsch sein.</p>
+</div>
+<p class="question-actions" hidden><button type="submit" class="question-check">Prüfen</button></p>
+</form>
+</div>
+<details class="explainer-solution"><summary>Lösung</summary>
+<p><strong>Richtige Antwort:</strong> Du suchst oft nach Wanderwegen – Du interessierst dich für Ausflüge in die Natur; Du bleibst lange bei Kochvideos – Kochen fesselt dich gerade; Du öffnest die App nachts um zwei – Du bist zu dieser Zeit wach</p>
+<p class="question-explanation">Es sind Vermutungen, sie können falsch sein.</p>
+</details>
+<script type="application/json" class="explainer-exercise-data">{"kind":"question","lang":"de","question":{"id":"signal-schluss","text":"Was könnte ein Dienst aus diesem Signal vermuten?","explanation":"Es sind Vermutungen, sie können falsch sein.","links":[],"type":"matching","pairs":[{"left":"Du suchst oft nach Wanderwegen","right":"Du interessierst dich für Ausflüge in die Natur"},{"left":"Du bleibst lange bei Kochvideos","right":"Kochen fesselt dich gerade"},{"left":"Du öffnest die App nachts um zwei","right":"Du bist zu dieser Zeit wach"}],"distractors":["Du kannst sicher nicht kochen"]},"rendered":{}}</script>
+</div>
+</div>
+<div class="explainer-block" data-block="uebung/3" data-block-id="f234a238" data-block-type="vue-component" data-block-order="6">
 <div class="explainer-component" id="treffer-sortieren" data-component="Sortieren" data-island="treffer-sortieren-" data-exercise data-seeds="[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,67,68]" data-checked>
 <p class="explainer-exercise-label">Aufgabe</p>
 <p class="explainer-task-controls" hidden><span class="explainer-task-number" tabindex="-1" data-template="Aufgabe Nr. {n}">Aufgabe Nr. 1</span> <button type="button" class="explainer-new-task" title="Neue Aufgabe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="explainer-new-task-text">Neue Aufgabe</span></button></p>
@@ -561,7 +615,7 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 <script type="application/json" class="explainer-component-props">{"runden":[{"id":"turnschuhe","auftrag":"Du suchst: Turnschuhe.","faecher":[{"id":"anzeige","name":"Anzeige"},{"id":"treffer","name":"kein Werbeplatz"}],"karten":[{"id":"a","text":"Anzeige · Sneaker Flitz: jetzt 30 % günstiger.","fach":"anzeige","hinweis":"Steht „Anzeige“ oder „gesponsert“ dabei?"},{"id":"b","text":"gesponsert · Die besten Laufschuhe für dich.","fach":"anzeige","hinweis":"Was bedeutet „gesponsert“?","grenzfall":"„Gesponsert“ heißt: Dafür wurde bezahlt, auch wenn das Wort „Anzeige“ fehlt."},{"id":"c","text":"Turnschuhe richtig waschen – Anleitung vom Verbraucherrat","fach":"treffer","hinweis":"Ist hier etwas als bezahlt gekennzeichnet?"},{"id":"d","text":"Wikipedia: Sportschuh – Aufbau und Geschichte","fach":"treffer","hinweis":"Wirbt jemand für ein Produkt?"},{"id":"e","text":"Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)","fach":"treffer","hinweis":"Ist das als bezahlt gekennzeichnet?","grenzfall":"Ein Test ist kein Werbeplatz. Ob er unabhängig ist, prüfst du mit Wer und Wozu."},{"id":"f","text":"Anzeige · Schuhwelt am Markt: heute Sonderverkauf.","fach":"anzeige","hinweis":"Achte auf das erste Wort."},{"id":"g","text":"Fragenforum: Welche Schuhe tragt ihr beim Sport?","fach":"treffer","hinweis":"Steht „Anzeige“ dabei?"}]}],"anzahl":6,"texte":{"karte":"Anzeige oder normaler Treffer?","falsch":"„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}","unbeantwortet":"Ordne jeden Treffer zu.","grenzfall":"Grenzfall"}}</script>
 </div>
 </div>
-<div class="explainer-block" data-block="uebung/2" data-block-id="e552190d" data-block-type="multiple-choice" data-block-order="5">
+<div class="explainer-block" data-block="uebung/4" data-block-id="e552190d" data-block-type="multiple-choice" data-block-order="7">
 <div class="explainer-exercise explainer-question" id="signale-waehlen">
 <p class="explainer-exercise-label">Aufgabe</p>
 <div class="question" id="frage-signale-waehlen" data-id="signale-waehlen" data-type="multiple-choice">
@@ -640,7 +694,7 @@ und Anzeigen von echten Treffern unterscheiden.</p></div>
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"4fce0ac","page":{"title":"Profil und Werbung","order":20}}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"deutsch-texte-und-quellen","app":"Texte und Quellen","root":"../../","repository":"lernapps/deutsch-texte-und-quellen","revision":"c5cf5b3","page":{"title":"Profil und Werbung","order":20}}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
