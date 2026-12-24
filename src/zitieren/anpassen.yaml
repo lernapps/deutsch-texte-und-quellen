@@ -70,7 +70,7 @@ blocks:
           - text: „Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.).
             correct: false
             info: Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben.
-          - text: „[…] tanzt sie den Schwänzeltanz“ (Z. 9).
+          - text: „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 9 f.).
             correct: false
             info: Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
           - text: „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.
