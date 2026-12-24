@@ -52,7 +52,8 @@ Die fünf Angaben am Beispiel:
 - Angabe | Beispiel
 - Textsorte | Sachtext
 - Titel | Schatten für die Stadt
-- Verfasser und Jahr | Jana Berg, 2023
+- Verfasser | Jana Berg
+- Jahr | 2023
 - Thema | wie Bäume Städte kühlen
 
 - **Basissatz**: Der erste Satz einer Zusammenfassung. Er nennt **Textsorte, Titel, Verfasser, Jahr** und das **Thema**.
@@ -78,7 +79,7 @@ Städte kühlen.
 
 ### Aufgabe angaben-finden
 
-- Aufgabe: Welche Angabe ist was? „In dem Bericht „Ein Jahr mit Bienen“ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
+- Aufgabe: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Bericht – Textsorte; Noah Lang – Verfasser; 2020 – Jahr; die Arbeit einer Imkerin – Thema
 - Erklärung: Zum Basissatz gehören fünf Angaben, auch der Titel.

@@ -52,12 +52,16 @@ verstehst.
 Drei Arten von Einträgen:
 - Eintrag | So sieht er aus
 - wörtlich | „…“ (Z. 8 f.)
-- sinngemäß | deine Worte (Z. 8 f.), ohne Anführungszeichen
+- sinngemäß | deine Worte (vgl. Z. 8 f.), ohne Anführungszeichen
 - dein Gedanke | Mein Gedanke: …
+
+**Merke: Zwei Abkürzungen**
+
+**Z. 7 f.** heißt: Zeile 7 und die folgende. **vgl.** (vergleiche) zeigt: nicht wörtlich übernommen.
 
 **Merke: Oben auf das Blatt**
 
-Deine **Frage**, die **Quelle** (Wer? Wann? Wozu? Belege?) und ein Datum. Ohne Quelle weißt du später
+Deine **Frage**, die **Quelle** (Titel, Verfasser, Jahr) und das Datum. Ohne Quelle weißt du später
 nicht mehr, woher etwas stammt.
 
 ### Beispiel
@@ -67,7 +71,7 @@ nicht mehr, woher etwas stammt.
 **Frage:** Warum sind Jugendliche morgens müde?
 **Quelle:** „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
 „Im Jugendalter geht sie am spätesten“ (Z. 7).
-Die innere Uhr lässt Jugendliche also erst spät müde werden (Z. 7 f.).
+Die innere Uhr lässt Jugendliche also erst spät müde werden (vgl. Z. 7 f.).
 Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
 
 ### Üben
@@ -75,6 +79,13 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
 - Aufgabe `notizen-sortieren` (unten)
 
 - Aufgabe `was-gehoert-oben` (unten)
+
+Dein Schreibfahrplan hat vier Stationen:
+- Station | Die Frage dort
+- 1 Ziel und Adressat | Für wen schreibe ich, und wozu?
+- 2 Plan | Was suche ich, und in welcher Reihenfolge gehe ich vor?
+- 3 Schreiben | Was schreibe ich auf?
+- 4 Überarbeiten | Erfüllt mein Exzerpt die Checkliste (Frage, Quelle, Zeilen, Zeichen)?
 
 - Aufgabe `fahrplan-exzerpt` (unten)
 
@@ -114,8 +125,7 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
   - Nr. 23: Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde? wörtlich · sinngemäß · dein Gedanke - Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). - Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → Lösung: - Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß - Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß
   - Nr. 24: Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde? wörtlich · sinngemäß · dein Gedanke - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. - „Im Jugendalter geht sie am spätesten“ (Z. 7) - Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → Lösung: - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke - „Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich - Ich frage mich, ob das Handy abends die Uhr noch weiter verschiebt. → dein Gedanke - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß
   - Nr. 25: Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde? wörtlich · sinngemäß · dein Gedanke - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) - Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). - „Im Jugendalter geht sie am spätesten“ (Z. 7) → Lösung: - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich - Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß - „Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich
-  - Nr. 26: Sortiere die Einträge. Die Frage lautet: Warum sind Jugendliche morgens müde? wörtlich · sinngemäß · dein Gedanke - Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). - „Im Jugendalter geht sie am spätesten“ (Z. 7) - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → Lösung: - Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14). → sinngemäß - „Im Jugendalter geht sie am spätesten“ (Z. 7) → wörtlich - Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10). → sinngemäß - Vielleicht könnte unsere Schule eine halbe Stunde später anfangen. → dein Gedanke - „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) → wörtlich - Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.). → sinngemäß
-- Hier stehen die Nummern 1 bis 26 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 25 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe was-gehoert-oben
 
@@ -171,11 +181,18 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
 
 - Aufgabe: Schreib ein kurzes Exzerpt zur Frage **„Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?“** Mindestens ein wörtlicher, ein sinngemäßer Eintrag und ein eigener Gedanke.
 - Material:
-  - > Eine Gruppe von Fachleuten aus der Schlafmedizin empfiehlt für das Alter von 13 bis 18 Jahren 8 bis 10
-  - > Stunden in 24 Stunden. Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach. […]
-  - > Fachleute nennen das „sozialen Jetlag“: Der Körper lebt gewissermaßen in zwei Zeitzonen.
-  - >
-  - > – Text für diese App, Warum Jugendliche morgens müde sind, Zeilen 12 bis 20 (gekürzt), 2026
+  - Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026):
+  - - Zeile | Text
+  - - 11 | Dabei brauchen Jugendliche viel Schlaf.
+  - - 12 | Eine Gruppe von Fachleuten aus der
+  - - 13 | Schlafmedizin empfiehlt für das Alter von 13
+  - - 14 | bis 18 Jahren 8 bis 10 Stunden in 24 Stunden.
+  - - 15 | Wer an Schultagen zu wenig schläft, holt den
+  - - 16 | Schlaf oft am Wochenende nach.
+  - - 17 | Dann liegen die Schlafzeiten an freien Tagen
+  - - 18 | ganz anders als an Schultagen. Fachleute
+  - - 19 | nennen das „sozialen Jetlag“: Der Körper lebt
+  - - 20 | gewissermaßen in zwei Zeitzonen. Bei
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Oben stehen meine Frage und die Quelle. Quelle: [/exzerpieren/woertlich-oder-eigen/#regel](../../../exzerpieren/woertlich-oder-eigen/#regel)

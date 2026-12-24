@@ -53,6 +53,11 @@ Zwei Formen in dieser App:
 - Buch | Name, Vorname: Titel. Ort: Verlag Jahr, S. x.
 - Internetseite | Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ).
 
+**Merke: Zwei Wörter**
+
+**Urheber** ist, wer den Inhalt gemacht hat: eine Person oder ein Verein. **Abruf** ist der Tag, an dem du
+die Internetseite angesehen hast, denn Seiten ändern sich.
+
 **Merke: Andere Formen**
 
 Schulen nutzen leicht abweichende Formen, etwa mit dem Jahr in Klammern. Wichtig ist: Alles Nötige steht
@@ -80,10 +85,15 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
 
 ### Aufgabe adresse-reicht
 
-- Aufgabe: Bei einer Internetseite reicht die Adresse als Quellenangabe.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Es gehören auch Urheber, Titel und Abrufdatum dazu.
+- Aufgabe: Ben gibt an: „www.imkerverein.example/tanz (Abruf: 12.03.2026).“ Was fehlt, damit man Herkunft und Inhalt einschätzen kann?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Urheber und Titel der Seite – Die Adresse allein sagt nicht, wer dort was schreibt.
+  - ✗ Verlag und Ort des Verlags – Die gehören zu einem Buch.
+  - ✗ Seitenzahl und Zeilennummer – Eine Internetseite hat meist keine Seitenzahlen.
+  - ✗ Die Uhrzeit des Abrufs – Der Tag genügt.
+- Lösung: Urheber und Titel der Seite
+- Erklärung: Zur Internetseite gehören Urheber, Titel, Adresse und Abrufdatum.
 - Link: [../?via=tutor#adresse-reicht](../?via=tutor#adresse-reicht)
 
 ### Aufgabe teile-zuordnen

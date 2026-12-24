@@ -50,7 +50,7 @@ wirklich von heute und von dort stammt.
 
 So gehst du vor:
 - Schritt | So geht es
-- Querlesen | bei zwei anderen Stellen suchen, die nicht voneinander abschreiben
+- Querlesen | die Meldung verlassen und bei anderen Stellen suchen, die nicht voneinander abschreiben
 - Bild prüfen | Woher stammt es? Wann wurde es gemacht? Zeigt es, was die Meldung behauptet?
 
 **Merke: Vorsicht**
@@ -72,8 +72,8 @@ jahrealt sein oder aus einem anderen Land stammen.
 
 - Aufgabe: Du siehst ein Foto mit „Heute in Flussdorf!“. In welcher Reihenfolge gehst du vor?
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. stutzen und nicht sofort weiterleiten, 2. suchen, wann und wo das Foto zuerst auftauchte, 3. bei einer zweiten, unabhängigen Stelle nachsehen, 4. erst dann urteilen und entscheiden, ob ich es teile
-- Erklärung: Erst innehalten, dann prüfen, dann handeln.
+- Lösung: 1. stutzen und nicht sofort weiterleiten, 2. bei anderen Stellen und zur Herkunft des Fotos suchen, 3. vergleichen, ob Ort, Zeit und Inhalt zur Meldung passen, 4. erst dann urteilen und entscheiden, ob ich es teile
+- Erklärung: Erst innehalten, dann suchen, vergleichen und zuletzt urteilen.
 - Link: [../?via=tutor#bild-schritte](../?via=tutor#bild-schritte)
 
 ### Aufgabe was-bestaetigt

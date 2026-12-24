@@ -48,6 +48,11 @@ Zeile. Ohne Beleg kann niemand prüfen, ob sie stimmt.
 
 Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie tanzt vor den anderen (vgl. Z. 4 f.).
 
+**Merke: Zwei Abkürzungen**
+
+**Z. 4 f.** heißt: Zeile 4 und die folgende. **vgl.** (vergleiche) steht davor, wenn du die Stelle nicht wörtlich
+übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du gleich liest.
+
 Kurztest: Jemand schreibt: „Bei weiten Zielen tanzt die Biene anders. Das steht im Text.“ Was macht das nachprüfbar?
 - (vgl. Z. 8 f.) ✓: Mit den Zeilen findet jede Person die Stelle sofort.
 - Das habe ich genau gelesen.: Dass du gelesen hast, hilft niemandem beim Nachsehen.

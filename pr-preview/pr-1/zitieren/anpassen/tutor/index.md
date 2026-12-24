@@ -83,10 +83,15 @@ und der Satz sagt nun etwas anderes.
 
 ### Aufgabe sinn-aendern
 
-- Aufgabe: Ein Zitat darf man so kürzen, dass es etwas anderes sagt, wenn man […] setzt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Auch mit Kennzeichnung muss der Sinn gleich bleiben.
+- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Sinn ist verändert, denn die Bedingung fehlt – Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger.
+  - ✗ Alles ist gut, denn jede Lücke ist gekennzeichnet – Kennzeichnen reicht nicht, der Sinn muss gleich bleiben.
+  - ✗ Nur die eckigen Klammern müssten rund sein – Eigene Änderungen stehen in eckigen Klammern.
+  - ✗ Ein Zitat darf man überhaupt nicht kürzen – Kürzen ist erlaubt, wenn der Sinn bleibt.
+- Lösung: Der Sinn ist verändert, denn die Bedingung fehlt
+- Erklärung: Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern.
 - Link: [../?via=tutor#sinn-aendern](../?via=tutor#sinn-aendern)
 
 ### Aufgabe zeichen-zuordnen
@@ -104,7 +109,7 @@ und der Satz sagt nun etwas anderes.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Bei […] Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.). – Ohne „weiteren“ klingt es, als tanze die Biene so bei allen Zielen. Der Sinn ist verändert.
   - ✗ „Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.). – Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben.
-  - ✗ „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 9 f.). – Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
+  - ✗ „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 8–10). – Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
   - ✓ „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin. – Die Bedingung bleibt erhalten, die Lücke ist gekennzeichnet, der eigene Satz führt das Zitat weiter.
 - Lösung: „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.
 - Erklärung: Eine Kürzung ist nur dann in Ordnung, wenn der Leser das Gleiche versteht wie beim Original.

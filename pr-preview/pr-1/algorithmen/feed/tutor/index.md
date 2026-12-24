@@ -50,6 +50,8 @@ Reaktionen ein Feed wird.
 
 - **Algorithmus**: Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
 
+Je mehr Punkte ein Thema hat, desto größer ist sein Anteil an den nächsten 10 Beiträgen. Dabei wird gerundet.
+
 Punkte je Thema (Start 2, nie unter 1):
 - Reaktion | Punkte
 - Like | +3
@@ -70,7 +72,7 @@ Punkte je Thema (Start 2, nie unter 1):
 
 - Aufgabe: So entsteht der nächste Feed. Ordne die Schritte.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Du reagierst auf Beiträge., 2. Jede Reaktion gibt oder nimmt Punkte., 3. Aus den Punkten je Thema entsteht ein Gewicht., 4. Die nächsten Beiträge werden nach dem Gewicht ausgewählt.
+- Lösung: 1. Du reagierst auf Beiträge., 2. Jede Reaktion gibt oder nimmt Punkte., 3. Aus den Punkten je Thema ergibt sich sein Anteil am Feed., 4. Die nächsten Beiträge werden nach diesen Anteilen ausgewählt.
 - Erklärung: Aus Reaktionen werden Punkte, aus Punkten wird die Auswahl.
 - Link: [../?via=tutor#ablauf-ordnen](../?via=tutor#ablauf-ordnen)
 
@@ -146,13 +148,13 @@ Punkte je Thema (Start 2, nie unter 1):
 
 ### Aufgabe punkte-rechnen
 
-- Aufgabe: Ein Thema startet mit 2 Punkten. Du gibst ihm zwei Likes und siehst einen weiteren Beitrag dazu bis zum Ende an. Wie viele Punkte hat es?
+- Aufgabe: Das Thema Musik startet mit 2 Punkten. Nacheinander: überspringen, überspringen, Like, bis zum Ende ansehen. Wie viele Punkte hat Musik danach? Denk an die Untergrenze.
 - Antwortformat: eine Zahl eintippen
-- Lösung: 9
-- Erklärung: 2 Start, zweimal +3 und einmal +1 ergibt 9.
+- Lösung: 5
+- Erklärung: 2, dann 1, dann wieder 1 (nie weniger), mit Like 4, mit Ansehen 5.
 - Typische Fehler und was die App sagt:
-  - 7: Ansehen zählt auch: +1.
-  - 8: Du hast den Start mit 2 Punkten vergessen oder einmal Ansehen wie Like gezählt.
+  - 4: Ein Thema hat nie weniger als 1 Punkt. Rechne Schritt für Schritt.
+  - 6: Überspringen kostet 1 Punkt, solange mehr als 1 übrig ist.
 - Link: [../?via=tutor#punkte-rechnen](../?via=tutor#punkte-rechnen)
 
 ### Aufgabe was-ohne-like

@@ -54,6 +54,8 @@ Was für und was gegen Personalisierung spricht:
 - neue Dinge entdecken, die zu dir passen | man bleibt länger als geplant
 - weniger Unpassendes | andere Sichtweisen kommen seltener vor
 
+- **Personalisierung**: Der Feed wird auf eine Person zugeschnitten: Aus ihren Reaktionen wird ausgewählt, was sie als Nächstes sieht.
+
 **Merke: „Filterblase“**
 
 Der Begriff meint: Man sieht nur noch, was zur eigenen Meinung passt. Ob das in großem Umfang so ist, ist
@@ -69,6 +71,8 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 - Aufgabe `erklaeren-und-abwaegen` (unten)
 
+- Aufgabe `alles-zusammen` (unten)
+
 ### Aufgabe vor-nachteil
 
 - Aufgabe: Ordne jedem Beispiel zu, was es ist.
@@ -79,10 +83,15 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 ### Aufgabe blase-bewiesen
 
-- Aufgabe: Es ist eindeutig bewiesen, dass alle Menschen online in einer Filterblase sitzen.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die Forschung sieht das unterschiedlich. Die starke Behauptung ist nicht belegt.
+- Aufgabe: Kim behauptet: „Ich sehe nur noch Skatevideos. Also ist bewiesen, dass alle in einer Filterblase leben.“ Was ist daran falsch?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ein einzelner Feed belegt nichts über alle Menschen – Aus einem Fall folgt nichts Allgemeines, und die Forschung ist sich uneinig.
+  - ✗ Ein Feed kann gar nicht einseitig werden – Doch, das kann passieren.
+  - ✗ Skatevideos zählen nicht als Meinung, also stimmt alles – Der Fehler liegt im Schluss auf alle.
+  - ✗ Richtig ist, dass niemand in einer Filterblase lebt – Auch das ist nicht belegt.
+- Lösung: Ein einzelner Feed belegt nichts über alle Menschen
+- Erklärung: Starke Behauptungen brauchen mehr als eine eigene Beobachtung.
 - Link: [../?via=tutor#blase-bewiesen](../?via=tutor#blase-bewiesen)
 
 ### Aufgabe gegensteuern
@@ -100,7 +109,7 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 ### Aufgabe erklaeren-und-abwaegen
 
-- Aufgabe: Erkläre in vier bis sechs Sätzen, warum Mara ein anderes Bild ihres Feeds hat als Jonas. Nenne einen Vorteil, einen Nachteil und was du selbst tun kannst.
+- Aufgabe: Mara gibt oft Tiervideos ein Like, Jonas hört Musikvideos bis zum Ende. Erkläre in vier bis sechs Sätzen, warum ihre Feeds verschieden aussehen. Nenne einen Vorteil, einen Nachteil und was du selbst tun kannst.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Ich erkläre, dass Reaktionen Signale sind, aus denen der Feed Themen auswählt. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
@@ -110,3 +119,30 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 - Musterantwort: Ein Feed nutzt Signale wie Likes und wie lange man etwas ansieht. Mara gibt Tieren Likes, deshalb bekommt sie mehr Tierbeiträge; Jonas mag Musik und sieht mehr davon. Das kann praktisch sein, weil man Passendes findet, es kann aber dazu führen, dass man länger bleibt und anderes selten sieht. Ich kann gezielt andere Quellen aufsuchen und mir eine Zeitgrenze setzen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#erklaeren-und-abwaegen](../?via=tutor#erklaeren-und-abwaegen)
+
+### Aufgabe alles-zusammen
+
+- Aufgabe: Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed solche Beiträge öfter zeigen kann.
+- Material:
+  - Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026):
+  - - Zeile | Text
+  - - 11 | Dabei brauchen Jugendliche viel Schlaf.
+  - - 12 | Eine Gruppe von Fachleuten aus der
+  - - 13 | Schlafmedizin empfiehlt für das Alter von 13
+  - - 14 | bis 18 Jahren 8 bis 10 Stunden in 24 Stunden.
+  - - 15 | Wer an Schultagen zu wenig schläft, holt den
+  - - 16 | Schlaf oft am Wochenende nach.
+  - - 17 | Dann liegen die Schlafzeiten an freien Tagen
+  - - 18 | ganz anders als an Schultagen. Fachleute
+  - - 19 | nennen das „sozialen Jetlag“: Der Körper lebt
+  - - 20 | gewissermaßen in zwei Zeitzonen. Bei
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Meine Frage passt zur Behauptung, und jede Stelle hat eine Zeile. Quelle: [/exzerpieren/woertlich-oder-eigen/#regel](../../../exzerpieren/woertlich-oder-eigen/#regel)
+  - P2 (Inhalt) Mein Zitat steht im Wortlaut, in Anführungszeichen und mit Zeile. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
+  - P3 (Inhalt) Die Quellenangabe nennt, was man zum Finden braucht. Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
+  - P4 (Inhalt) Mein Urteil passt zu den Belegen. Quelle: [/falschmeldungen/falsch-meinung-unbestaetigt/#regel](../../../falschmeldungen/falsch-meinung-unbestaetigt/#regel)
+  - P5 (Inhalt) Ich erkläre, dass Reaktionen auf solche Beiträge ihnen Punkte geben. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
+- Musterantwort: Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis 10 Stunden (vgl. Z. 14 f.). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“ (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. 2026. Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche Beiträge ansieht oder liket, gibt dem Thema Punkte.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#alles-zusammen](../?via=tutor#alles-zusammen)

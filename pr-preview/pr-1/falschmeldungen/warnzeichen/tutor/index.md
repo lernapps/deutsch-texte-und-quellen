@@ -56,6 +56,17 @@ Was auffällt und was du dann tust:
 - ein Kaufknopf neben der Meldung | Verdient jemand daran? (Wozu)
 - kein Datum | Ist das noch aktuell? (Wann)
 
+Von den vier Antworten zum Urteil über eine Quelle:
+- Urteil | Wann
+- verlässlich | alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt
+- nicht verlässlich | drei schlechte Antworten, oder kein Beleg und dazu niemand bekannt oder ein Verkauf
+- mit Vorsicht | alles dazwischen
+
+**Merke: So liest du die Meldung**
+
+**Fachbezug:** Die Person kennt sich mit dem Thema durch Beruf oder Amt aus. **Nachweis:** Hier steht, woher
+die Angabe stammt. **Rand:** was neben der Meldung steht, etwa Werbung oder ein Kaufknopf.
+
 **Merke: Ton ist kein Beweis**
 
 Eine Meldung mit „UNFASSBAR!“ kann trotzdem wahr sein, eine ruhige kann falsch sein. Der Ton ist ein
@@ -73,10 +84,15 @@ Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
 
 ### Aufgabe ruhig-wahr
 
-- Aufgabe: Eine Meldung in ruhigem Ton und ohne Ausrufezeichen ist sicher wahr.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Auch ruhige Meldungen können falsch sein. Entscheidend sind Absender, Datum, Zweck und Belege.
+- Aufgabe: „Der Sportverein bietet ab Montag kostenloses Training an.“ Ruhiger Ton, kein Name, kein Datum, kein Nachweis. Was tust du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Beim Verein selbst nachsehen, bevor ich es weitergebe – Auch ruhige Meldungen brauchen Absender, Datum und Beleg.
+  - ✗ Weiterleiten, denn ruhige Meldungen sind wahr – Der Ton beweist nichts.
+  - ✗ „Falsch“ darunter schreiben, denn der Name fehlt – Ein fehlender Name beweist nicht, dass es falsch ist.
+  - ✗ Nichts prüfen, denn es geht nur um Sport – Wer weiterleitet, trägt auch hier dazu bei, was andere glauben.
+- Lösung: Beim Verein selbst nachsehen, bevor ich es weitergebe
+- Erklärung: Entscheidend sind Absender, Datum, Zweck und Belege, nicht der Ton.
 - Link: [../?via=tutor#ruhig-wahr](../?via=tutor#ruhig-wahr)
 
 ### Aufgabe zeichen-frage
@@ -169,6 +185,4 @@ Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
   - Nr. 56: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: Der Riesenfisch muss sofort raus! - Von: Weitergeleitet, ohne Namen - Datum: Teilen · Drucken - Meldung: Ich meine, so ein Fisch gehört nicht in einen Badesee. Jeder sollte jetzt Alarm schlagen! - Nachweis: Ein Bild ohne Angabe, woher es stammt - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Teilen · Antworten → Lösung: - Wer? unbekannt (Stelle: Von) – Es steht nirgends ein Name einer Person. - Wann? kein Datum (Stelle: Datum) - Wozu? überzeugen (Stelle: Meldung) - Belege? keine (Stelle: Nachweis) - Urteil: nicht verlässlich
   - Nr. 57: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: UNFASSBAR: Monsterfisch im Stadtsee! - Von: Von Theo Lang, Gewässerwartin im Angelverein - Datum: Gepostet: vor 6 Jahren - Meldung: Angler haben im Stadtsee einen Wels gefangen, 1,60 Meter lang. Er wurde vermessen und zurückgesetzt. - Nachweis: Angler sagen das. - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Verantwortlich: Theo Lang, Marktplatz 2, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Von) – Wer die Gewässer des Vereins betreut, kennt die Fänge und misst nach. - Wann? passt zum Thema (Stelle: Datum) - Wozu? informieren (Stelle: Meldung) - Belege? nur „Fachleute sagen“ oder Ähnliches (Stelle: Nachweis) - Urteil: mit Vorsicht
   - Nr. 58: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Fällt am Freitag in Musterstadt der Unterricht aus? Beitrag (musterstadt-nachrichten.example/schule) - Überschrift: Freitag: Die Sonne macht Ferien - Von: Weitergeleitet, ohne Namen - Datum: Gepostet: vor 3 Tagen - Meldung: Die Hefte schwitzen, die Kreide schmilzt, und am Freitag ist um 12 Uhr Schluss. - Nachweis: Quelle: Schreiben des Schulamts vom Dienstag, auch das Lokalradio berichtet - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Teilen · Antworten → Lösung: - Wer? unbekannt (Stelle: Von) – Es steht nirgends ein Name einer Person. - Wann? passt zum Thema (Stelle: Datum) - Wozu? unterhalten (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: mit Vorsicht
-  - Nr. 59: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: UNFASSBAR: Monsterfisch im Stadtsee! - Von: Von Mira Sauer, Gewässerwartin im Angelverein - Datum: Gepostet: vor 6 Jahren - Meldung: Angler haben im Stadtsee einen Wels gefangen, 1,60 Meter lang. Er wurde vermessen und zurückgesetzt. - Nachweis: Quelle: Fangprotokoll des Angelvereins mit Foto vom Maßband - Rand: Weitere Meldungen: Wetter · Sport · Termine - Unten auf der Seite: Verantwortlich: Mira Sauer, Marktplatz 2, Musterstadt → Lösung: - Wer? Name mit Fachbezug (Stelle: Von) – Wer die Gewässer des Vereins betreut, kennt die Fänge und misst nach. - Wann? passt zum Thema (Stelle: Datum) - Wozu? informieren (Stelle: Meldung) - Belege? Quellen genannt (Stelle: Nachweis) - Urteil: verlässlich
-  - Nr. 60: Prüfe die Meldung: Wähle deine Antwort und zeig die Stelle. Die Frage: Wurde im Stadtsee wirklich ein riesiger Fisch gefangen? Beitrag (seeblatt.example/fisch) - Überschrift: Fang auch du den Riesen: Unsere Angel! - Von: Von Jonas Pohl, Betreiber einer Eisdiele am See - Datum: Teilen · Drucken - Meldung: Angler haben im Stadtsee einen Wels gefangen, 1,60 Meter lang. Er wurde vermessen und zurückgesetzt. - Nachweis: Ein Bild ohne Angabe, woher es stammt - Rand: Anzeige: Angelset Riesenfang, heute nur 49 €. - Unten auf der Seite: Verantwortlich: Jonas Pohl, Marktplatz 2, Musterstadt → Lösung: - Wer? Name ohne Fachbezug (Stelle: Von) – Eine Eisdiele am See macht niemanden zum Fachmann für Fische. - Wann? kein Datum (Stelle: Datum) - Wozu? verkaufen (Stelle: Rand) - Belege? keine (Stelle: Nachweis) - Urteil: nicht verlässlich
-- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
