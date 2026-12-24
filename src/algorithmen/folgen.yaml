@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Folgen abwägen
+description: Was der Feed mit dir macht und was du selbst tun kannst.
+competencies: [algorithmen-und-soziale-medien]
+scope: |
+  Personalisierung kann praktisch sein, sie kann aber auch die Zeit am Bildschirm verlängern und das Bild der Welt
+  verengen. Ob es „Filterblasen“ in starker Form gibt, ist in der Forschung umstritten. Man kann selbst
+  gegensteuern: andere Quellen aufsuchen, Einstellungen ansehen, Pausen machen.
+blocks:
+  - type: text
+    text: |
+      Mal ehrlich: Manchmal will man nur kurz schauen, und eine halbe Stunde ist weg. Danach kannst du Vor- und
+      Nachteile abwägen und eine eigene Strategie nennen.
+  - type: section
+    id: regel
+    title: Zwei Seiten
+    blocks:
+      - type: table
+        caption: Was für und was gegen Personalisierung spricht
+        header: [Das kann helfen, Das kann schaden]
+        rows:
+          - [passende Treffer schneller finden, immer mehr vom Gleichen]
+          - ["neue Dinge entdecken, die zu dir passen", man bleibt länger als geplant]
+          - [weniger Unpassendes, andere Sichtweisen kommen seltener vor]
+      - type: note
+        title: „Filterblase“
+        blocks:
+          - type: text
+            text: |
+              Der Begriff meint: Man sieht nur noch, was zur eigenen Meinung passt. Ob das in großem Umfang so ist, ist
+              in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Meinungen.
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: true-false
+        id: blase-bewiesen
+        text: Es ist eindeutig bewiesen, dass alle Menschen online in einer Filterblase sitzen.
+        answer: false
+        explanation: Die Forschung sieht das unterschiedlich. Die starke Behauptung ist nicht belegt.
+      - type: single-choice
+        id: gegensteuern
+        text: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
+        options:
+          - text: Selbst gezielt eine andere, verlässliche Quelle aufsuchen.
+            correct: true
+            info: Du entscheidest dann selbst, was du liest.
+          - text: Mehr Beiträge derselben Art liken und so weiterschauen.
+            correct: false
+            info: Damit verstärkst du das, was schon kommt.
+          - text: Die App öfter am Abend öffnen und länger dabeibleiben.
+            correct: false
+            info: Mehr Zeit liefert mehr Signale in dieselbe Richtung.
+          - text: Alle Beiträge mit anderer Meinung sofort wegwischen.
+            correct: false
+            info: Dann kommen andere Sichten noch seltener.
+        explanation: Wer selbst sucht, verlässt die Auswahl des Feeds.
+      - type: open-task
+        id: erklaeren-und-abwaegen
+        task: |
+          Erkläre in vier bis sechs Sätzen, warum Mara ein anderes Bild ihres Feeds hat als Jonas. Nenne einen Vorteil,
+          einen Nachteil und was du selbst tun kannst.
+        points:
+          - text: Ich erkläre, dass Reaktionen Signale sind, aus denen der Feed Themen auswählt.
+            source: /algorithmen/feed/#regel
+          - text: Ich nenne je einen Vorteil und einen Nachteil.
+            source: /algorithmen/folgen/#regel
+          - text: Ich sage, was ich selbst tun kann.
+            source: /algorithmen/folgen/#regel
+          - { text: "Ich behaupte nicht, dass etwas bewiesen ist, was umstritten ist.", kind: form }
+        solution: |
+          Ein Feed nutzt Signale wie Likes und wie lange man etwas ansieht. Mara gibt Tieren Likes, deshalb bekommt sie
+          mehr Tierbeiträge; Jonas mag Musik und sieht mehr davon. Das kann praktisch sein, weil man Passendes findet,
+          es kann aber dazu führen, dass man länger bleibt und anderes selten sieht. Ich kann gezielt andere Quellen
+          aufsuchen und mir eine Zeitgrenze setzen.

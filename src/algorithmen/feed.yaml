@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie ein Feed auswählt
+description: Deine Reaktionen verändern, was als Nächstes kommt.
+competencies: [algorithmen-und-soziale-medien]
+scope: |
+  Ein Algorithmus ist eine Folge von Regeln. Ein Feed berechnet aus Reaktionen (Like, Verweildauer, Überspringen),
+  welche Themen wie oft erscheinen. In dieser App gibt es eine einfache offene Regel; echte Plattformen nutzen viele
+  weitere Signale und legen ihre Regeln nicht offen.
+blocks:
+  - type: text
+    text: |
+      Zwei Freunde öffnen dieselbe App und sehen ganz Verschiedenes. Warum? Danach kannst du erklären, wie aus
+      Reaktionen ein Feed wird.
+  - type: section
+    id: regel
+    title: Die Regel dieses Feeds
+    blocks:
+      - type: definition
+        term: Algorithmus
+        explanation: |
+          Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
+      - type: table
+        caption: Punkte je Thema (Start 2, nie unter 1)
+        header: [Reaktion, Punkte]
+        rows:
+          - [Like, "+3"]
+          - [bis zum Ende ansehen, "+1"]
+          - [überspringen, "−1"]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: feed-steuern
+        component: FeedSimulator
+        props:
+          themen: { data: feed-themen }
+          beitraege: { data: feed-beitraege }
+          profile: { data: feed-profile }
+          texte:
+            auftrag: "Spiel diese Person nach:"
+            regel: "Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1."
+            like: "Like"
+            ansehen: "ansehen"
+            ueberspringen: "überspringen"
+            vorhersage: "Welches Thema kommt danach am häufigsten?"
+            nachher: nach deinen Reaktionen
+            vorher: vorher
+            danach: "So sieht der Feed danach aus (10 neue Beiträge):"
+            thema: Thema
+            gewicht: Punkte
+            anteil: Beiträge
+            unbeantwortet: "Reagiere auf jeden Beitrag und tippe deine Vorhersage an."
+            falschReaktion: "Schau noch einmal auf die Person: Wie reagiert sie auf „{titel}“?"
+            falschVorhersage: "Deine Reaktionen passen. Zähle die Punkte je Thema: Wer hat die meisten?"
+            hinweisEcht: "Echte Plattformen nutzen viel mehr Signale als diese drei und sagen nicht, nach welchen Regeln sie rechnen."
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "reaktion":
+                      {
+                        "m1": "ueberspringen",
+                        "t3": "like",
+                        "m2": "ueberspringen",
+                        "s1": "ansehen",
+                        "t1": "like",
+                        "k2": "ueberspringen",
+                      },
+                    "vorhersage": "tiere",
+                  },
+              }
+          rejected:
+            - { seed: 1, answer: { reaktion: {}, vorhersage: tiere } }
+      - type: number
+        id: punkte-rechnen
+        text: |
+          Ein Thema startet mit 2 Punkten. Du gibst ihm zwei Likes und siehst einen weiteren Beitrag dazu bis zum
+          Ende an. Wie viele Punkte hat es?
+        answer: 9
+        tolerance: 0
+        mistakes:
+          - { answer: 7, message: "Ansehen zählt auch: +1." }
+          - { answer: 8, message: "Du hast den Start mit 2 Punkten vergessen oder einmal Ansehen wie Like gezählt." }
+        explanation: 2 Start, zweimal +3 und einmal +1 ergibt 9.
+      - type: single-choice
+        id: was-ohne-like
+        text: Du gibst nie ein Like, siehst aber jedes Lama-Video bis zum Ende. Was passiert in diesem Feed?
+        options:
+          - text: Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.
+            correct: true
+            info: Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.
+          - text: Nichts, weil ohne Likes gar nichts gezählt wird.
+            correct: false
+            info: Die Regel zählt auch das Ansehen.
+          - text: Das Thema Tiere verschwindet, weil du nichts bewertest.
+            correct: false
+            info: Überspringen senkt Punkte, Ansehen erhöht sie.
+          - text: Alle Themen bekommen gleich viele Punkte dazu.
+            correct: false
+            info: Punkte gibt es nur für das Thema, auf das du reagierst.
+        explanation: Auch Verweildauer ist ein Signal.

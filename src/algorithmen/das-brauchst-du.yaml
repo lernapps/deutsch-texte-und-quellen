@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du
+description: Wiederholung vor dem Blick in den Feed.
+recap: [deutsch/privatsphaere-im-netz, deutsch/recherchieren]
+scope: |
+  Wiederholung: Wer etwas im Netz tut, hinterlässt Spuren. Ein Treffer weit oben ist nicht automatisch der beste.
+blocks:
+  - type: text
+    text: |
+      Du weißt schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
+      nicht automatisch der beste.
+  - type: self-test
+    question: "Ein Treffer steht ganz oben. Was heißt das sicher?"
+    options:
+      - text: Er steht oben, mehr nicht. Ob er gut ist, musst du prüfen.
+        correct: true
+        info: Die Reihenfolge ergibt sich aus Regeln, die du nicht kennst.
+      - text: Er ist die verlässlichste Quelle, die es gibt.
+        correct: false
+        info: Oben stehen auch Anzeigen und Seiten, die gut für Suchmaschinen gemacht sind.
+      - text: Er ist wahr, sonst stünde er nicht dort.
+        correct: false
+        info: Die Position prüft nicht den Inhalt.

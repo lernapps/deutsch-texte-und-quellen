@@ -1,0 +1,51 @@
+# Erfundene Suchtreffer.
+- id: turnschuhe
+  auftrag: "Du suchst: Turnschuhe."
+  faecher:
+    - { id: anzeige, name: Anzeige }
+    - { id: treffer, name: kein Werbeplatz }
+  karten:
+    - {
+        id: a,
+        text: "Anzeige · Sneaker Flitz: jetzt 30 % günstiger.",
+        fach: anzeige,
+        hinweis: "Steht „Anzeige“ oder „gesponsert“ dabei?",
+      }
+    - {
+        id: b,
+        text: "gesponsert · Die besten Laufschuhe für dich.",
+        fach: anzeige,
+        hinweis: "Was bedeutet „gesponsert“?",
+        grenzfall: "„Gesponsert“ heißt: Dafür wurde bezahlt, auch wenn das Wort „Anzeige“ fehlt.",
+      }
+    - {
+        id: c,
+        text: "Turnschuhe richtig waschen – Anleitung vom Verbraucherrat",
+        fach: treffer,
+        hinweis: "Ist hier etwas als bezahlt gekennzeichnet?",
+      }
+    - {
+        id: d,
+        text: "Wikipedia: Sportschuh – Aufbau und Geschichte",
+        fach: treffer,
+        hinweis: "Wirbt jemand für ein Produkt?",
+      }
+    - {
+        id: e,
+        text: "Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)",
+        fach: treffer,
+        hinweis: "Ist das als bezahlt gekennzeichnet?",
+        grenzfall: "Ein Test ist kein Werbeplatz. Ob er unabhängig ist, prüfst du mit Wer und Wozu.",
+      }
+    - {
+        id: f,
+        text: "Anzeige · Schuhwelt am Markt: heute Sonderverkauf.",
+        fach: anzeige,
+        hinweis: "Achte auf das erste Wort.",
+      }
+    - {
+        id: g,
+        text: "Fragenforum: Welche Schuhe tragt ihr beim Sport?",
+        fach: treffer,
+        hinweis: "Steht „Anzeige“ dabei?",
+      }

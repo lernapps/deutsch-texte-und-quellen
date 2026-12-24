@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Profil und Werbung
+description: Was sich aus deinen Spuren ergibt und woran du Anzeigen erkennst.
+competencies: [algorithmen-und-soziale-medien]
+scope: |
+  Aus vielen Signalen entsteht ein Nutzerprofil: Vermutungen über Interessen. Suchmaschinen und Netzwerke nutzen es,
+  um Treffer und Werbung auszuwählen. Werbung ist gekennzeichnet, oft klein („Anzeige“, „gesponsert“) und sieht wie
+  ein normaler Treffer aus.
+blocks:
+  - type: text
+    text: |
+      Du suchst einmal nach Turnschuhen, und am Abend sind überall Turnschuhe. Danach kannst du sagen, woher das kommt,
+      und Anzeigen von echten Treffern unterscheiden.
+  - type: section
+    id: regel
+    title: Signale und Anzeigen
+    blocks:
+      - type: definition
+        term: Nutzerprofil
+        explanation: |
+          Eine Sammlung von Vermutungen über eine Person, zum Beispiel „mag Tiere“, berechnet aus ihren Spuren.
+      - type: table
+        caption: Mögliche Signale
+        header: [Signal, Was der Dienst daraus schließen kann]
+        rows:
+          - [Suchbegriffe, Interessen und Fragen]
+          - [wie lange du bei etwas bleibst, was dich fesselt]
+          - [was du likst oder teilst, was dir gefällt]
+          - [Ort und Uhrzeit, wo du bist und wann du Zeit hast]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: vue-component
+        id: treffer-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-treffer }
+          anzahl: 6
+          texte:
+            karte: "Anzeige oder normaler Treffer?"
+            falsch: "„{karte}“ passt nicht zu „{gewaehlt}“. {hinweis}"
+            unbeantwortet: "Ordne jeden Treffer zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "d": "treffer", "b": "anzeige", "f": "anzeige", "c": "treffer", "e": "treffer", "g": "treffer" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
+      - type: multiple-choice
+        id: signale-waehlen
+        text: Du siehst plötzlich viele Anzeigen für Fahrräder. Welche Spuren könnten das ausgelöst haben?
+        options:
+          - text: Du hast nach „Fahrrad reparieren“ gesucht.
+            correct: true
+            info: Suchbegriffe sind ein Signal.
+          - text: Du hast Videos über Radtouren lange angesehen.
+            correct: true
+            info: Die Verweildauer ist ein Signal.
+          - text: Du hast ein Buch aus Papier im Regal gelesen.
+            correct: false
+            info: Davon erfährt ein Online-Dienst nichts.
+          - text: Du warst mit dem Rad im Park, ohne Handy.
+            correct: false
+            info: Ohne Gerät entsteht keine Spur für den Dienst.
+        explanation: Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.

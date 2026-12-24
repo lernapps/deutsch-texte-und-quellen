@@ -178,7 +178,7 @@ Einstieg, Wechsel, Lohn, Geschichte (je Seite gleich gebaut): Einstieg ist eine 
 - [x] K2 Zusammenfassen
 - [x] K4 Quellenangaben mit QuellenCheck Modus quellenangabe
 - [x] K5 Falschmeldungen
-- [ ] K6 Algorithmen mit FeedSimulator
+- [x] K6 Algorithmen mit FeedSimulator
 - [ ] Selbsteinschätzungen, Glossar, Prüfer Kind und Fach, Fable-Prüfer, Korrekturen
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

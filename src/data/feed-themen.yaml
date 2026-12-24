@@ -1,0 +1,4 @@
+- { id: tiere, name: Tiere }
+- { id: sport, name: Sport }
+- { id: kochen, name: Kochen }
+- { id: musik, name: Musik }

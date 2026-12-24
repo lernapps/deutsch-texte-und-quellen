@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Algorithmen und soziale Medien
+summary: Du erklärst, warum dir gerade diese Beiträge und Treffer angezeigt werden.
+pages: [das-brauchst-du, feed, profil-und-werbung, folgen]
