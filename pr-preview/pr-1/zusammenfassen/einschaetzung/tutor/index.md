@@ -51,7 +51,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du“
 - „Der Basissatz“ · Aufgaben A1, A2
 - „Kernaussagen finden“ · Aufgaben A3, A4
-- „In eigenen Worten“ · Aufgaben A5, A6
+- „In eigenen Worten“ · nicht abgefragt
 
 ### Kapitel „Zitieren“
 
@@ -86,9 +86,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe basissatz-pruefen der Seite „Der Basissatz“
+- A1: Aufgabe thema-waehlen der Seite „Der Basissatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe basissatz-bauen der Seite „Der Basissatz“
 - A3: Aufgabe saetze-sortieren der Seite „Kernaussagen finden“
-- A4: Aufgabe weglassen der Seite „Kernaussagen finden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe umformulieren der Seite „In eigenen Worten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe saetze-ordnen der Seite „In eigenen Worten“
+- A4: Aufgabe fassung-vergleich der Seite „Kernaussagen finden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

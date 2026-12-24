@@ -64,7 +64,7 @@ Die vier Zwecke (Wozu):
 - verkaufen | Preis, Kaufknopf, Werbung für etwas
 - überzeugen | „Alle müssen …“, du sollst etwas denken oder tun
 
-Von den vier Antworten zum Urteil über eine Quelle:
+Aus den vier Antworten wird das Urteil über eine Quelle:
 - Urteil | Wann
 - verlässlich | alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt
 - nicht verlässlich | drei Antworten sind schlecht. Oder: kein Beleg und dazu kein Name oder ein Verkauf

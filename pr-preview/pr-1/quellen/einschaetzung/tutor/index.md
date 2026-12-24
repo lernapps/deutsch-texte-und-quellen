@@ -66,7 +66,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
 - „So baust du eine Quellenangabe“ · Aufgaben A1, A2
-- „Liste führen und prüfen“ · Aufgaben A3, A4, A5
+- „Liste führen und prüfen“ · Aufgaben A3, A4
 
 ### Kapitel „Falschmeldungen erkennen“
 
@@ -87,7 +87,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe angabe-bauen der Seite „So baust du eine Quellenangabe“
-- A2: Aufgabe teile-zuordnen der Seite „So baust du eine Quellenangabe“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe was-fehlt der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe zwei-formen der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe liste-ordnen der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe seite-noetig der Seite „So baust du eine Quellenangabe“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe einheitlich der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe liste-ordnen der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

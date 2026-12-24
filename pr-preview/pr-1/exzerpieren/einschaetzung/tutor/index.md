@@ -42,8 +42,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
-- „Erst die Frage, dann die Stellen“ · Aufgaben A1, A2, A3
-- „Wörtlich, sinngemäß oder dein Gedanke“ · Aufgaben A4, A5
+- „Erst die Frage, dann die Stellen“ · Aufgaben A1, A2
+- „Wörtlich, sinngemäß oder dein Gedanke“ · Aufgaben A3, A4
 
 ### Kapitel „Zusammenfassen“
 
@@ -87,7 +87,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe passt-zur-frage der Seite „Erst die Frage, dann die Stellen“
-- A2: Aufgabe schritte-exzerpt der Seite „Erst die Frage, dann die Stellen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe frage-markieren der Seite „Erst die Frage, dann die Stellen“
-- A4: Aufgabe notizen-sortieren der Seite „Wörtlich, sinngemäß oder dein Gedanke“
-- A5: Aufgabe was-gehoert-oben der Seite „Wörtlich, sinngemäß oder dein Gedanke“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe frage-markieren der Seite „Erst die Frage, dann die Stellen“
+- A3: Aufgabe notizen-sortieren der Seite „Wörtlich, sinngemäß oder dein Gedanke“
+- A4: Aufgabe eintraege-pruefen der Seite „Wörtlich, sinngemäß oder dein Gedanke“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

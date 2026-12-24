@@ -42,81 +42,71 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
-- „Erst die Frage, dann die Stellen“ · Aufgaben A1, A2, A3
-- „Wörtlich, sinngemäß oder dein Gedanke“ · Aufgaben A4, A5
+- „Erst die Frage, dann die Stellen“ · Aufgaben A1, A2
+- „Wörtlich, sinngemäß oder dein Gedanke“ · Aufgaben A3, A4
 
 ### Kapitel „Zusammenfassen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
-- „Der Basissatz“ · Aufgaben A6, A7
-- „Kernaussagen finden“ · Aufgaben A8, A9
-- „In eigenen Worten“ · Aufgaben A10, A11
+- „Der Basissatz“ · Aufgaben A5, A6
+- „Kernaussagen finden“ · Aufgaben A7, A8
+- „In eigenen Worten“ · nicht abgefragt
 
 ### Kapitel „Zitieren“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Belegen mit Zitat“ · Aufgaben A12, A13
-- „Zitate anpassen“ · Aufgaben A14, A15
-- „Fehler im Zitat finden“ · Aufgaben A16, A17
+- „Belegen mit Zitat“ · Aufgaben A9, A10
+- „Zitate anpassen“ · Aufgaben A11, A12
+- „Fehler im Zitat finden“ · nicht abgefragt
 
 ### Kapitel „Quellen angeben“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
-- „So baust du eine Quellenangabe“ · Aufgaben A18, A19
-- „Liste führen und prüfen“ · Aufgaben A20, A21, A22
+- „So baust du eine Quellenangabe“ · Aufgaben A13, A14
+- „Liste führen und prüfen“ · Aufgaben A15, A16
 
 ### Kapitel „Falschmeldungen erkennen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
-- „Die vier Fragen an eine Meldung“ · Aufgaben A23, A24
-- „Querlesen und Bilder prüfen“ · Aufgaben A25, A26
-- „Falsch, Meinung oder unbestätigt“ · Aufgaben A27, A28
+- „Die vier Fragen an eine Meldung“ · Aufgaben A17, A18
+- „Querlesen und Bilder prüfen“ · nicht abgefragt
+- „Falsch, Meinung oder unbestätigt“ · Aufgaben A19, A20
 
 ### Kapitel „Algorithmen und soziale Medien“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
-- „Wie ein Feed auswählt“ · Aufgaben A29, A30
-- „Profil und Werbung“ · Aufgaben A31, A32
-- „Folgen abwägen“ · Aufgaben A33, A34
+- „Wie ein Feed auswählt“ · Aufgaben A21, A22
+- „Profil und Werbung“ · Aufgaben A23, A24
+- „Folgen abwägen“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe passt-zur-frage der Seite „Erst die Frage, dann die Stellen“
-- A2: Aufgabe schritte-exzerpt der Seite „Erst die Frage, dann die Stellen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe frage-markieren der Seite „Erst die Frage, dann die Stellen“
-- A4: Aufgabe notizen-sortieren der Seite „Wörtlich, sinngemäß oder dein Gedanke“
-- A5: Aufgabe was-gehoert-oben der Seite „Wörtlich, sinngemäß oder dein Gedanke“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe basissatz-pruefen der Seite „Der Basissatz“
-- A7: Aufgabe basissatz-bauen der Seite „Der Basissatz“
-- A8: Aufgabe saetze-sortieren der Seite „Kernaussagen finden“
-- A9: Aufgabe weglassen der Seite „Kernaussagen finden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A10: Aufgabe umformulieren der Seite „In eigenen Worten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A11: Aufgabe saetze-ordnen der Seite „In eigenen Worten“
-- A12: Aufgabe zitat-schreiben der Seite „Belegen mit Zitat“
-- A13: Aufgabe form-waehlen der Seite „Belegen mit Zitat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A14: Aufgabe zitat-anpassen der Seite „Zitate anpassen“
-- A15: Aufgabe sinn-waehlen der Seite „Zitate anpassen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A16: Aufgabe zitat-pruefen der Seite „Fehler im Zitat finden“
-- A17: Aufgabe fehler-zuordnen der Seite „Fehler im Zitat finden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A18: Aufgabe angabe-bauen der Seite „So baust du eine Quellenangabe“
-- A19: Aufgabe teile-zuordnen der Seite „So baust du eine Quellenangabe“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A20: Aufgabe was-fehlt der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A21: Aufgabe zwei-formen der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A22: Aufgabe liste-ordnen der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A23: Aufgabe meldung-pruefen der Seite „Die vier Fragen an eine Meldung“
-- A24: Aufgabe zeichen-frage der Seite „Die vier Fragen an eine Meldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A25: Aufgabe was-bestaetigt der Seite „Querlesen und Bilder prüfen“
-- A26: Aufgabe bild-pruefen der Seite „Querlesen und Bilder prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A27: Aufgabe urteile-sortieren der Seite „Falsch, Meinung oder unbestätigt“
-- A28: Aufgabe urteil-zuordnen der Seite „Falsch, Meinung oder unbestätigt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A29: Aufgabe feed-steuern der Seite „Wie ein Feed auswählt“
-- A30: Aufgabe punkte-rechnen der Seite „Wie ein Feed auswählt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A31: Aufgabe treffer-sortieren der Seite „Profil und Werbung“
-- A32: Aufgabe signale-waehlen der Seite „Profil und Werbung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A33: Aufgabe vor-nachteil der Seite „Folgen abwägen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A34: Aufgabe gegensteuern der Seite „Folgen abwägen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe frage-markieren der Seite „Erst die Frage, dann die Stellen“
+- A3: Aufgabe notizen-sortieren der Seite „Wörtlich, sinngemäß oder dein Gedanke“
+- A4: Aufgabe eintraege-pruefen der Seite „Wörtlich, sinngemäß oder dein Gedanke“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe thema-waehlen der Seite „Der Basissatz“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe basissatz-bauen der Seite „Der Basissatz“
+- A7: Aufgabe saetze-sortieren der Seite „Kernaussagen finden“
+- A8: Aufgabe fassung-vergleich der Seite „Kernaussagen finden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe zitat-schreiben der Seite „Belegen mit Zitat“
+- A10: Aufgabe form-waehlen der Seite „Belegen mit Zitat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe zitat-anpassen der Seite „Zitate anpassen“
+- A12: Aufgabe sinn-waehlen der Seite „Zitate anpassen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe angabe-bauen der Seite „So baust du eine Quellenangabe“
+- A14: Aufgabe seite-noetig der Seite „So baust du eine Quellenangabe“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe einheitlich der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe liste-ordnen der Seite „Liste führen und prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe meldung-pruefen der Seite „Die vier Fragen an eine Meldung“
+- A18: Aufgabe ton-beweis der Seite „Die vier Fragen an eine Meldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe urteile-sortieren der Seite „Falsch, Meinung oder unbestätigt“
+- A20: Aufgabe urteil-zuordnen der Seite „Falsch, Meinung oder unbestätigt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe anteil-rechnen der Seite „Wie ein Feed auswählt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A22: Aufgabe vorhersage-vergleich der Seite „Wie ein Feed auswählt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A23: Aufgabe treffer-sortieren der Seite „Profil und Werbung“
+- A24: Aufgabe vermutung-sicher der Seite „Profil und Werbung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

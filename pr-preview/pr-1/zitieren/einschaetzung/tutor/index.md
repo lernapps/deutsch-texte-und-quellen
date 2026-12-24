@@ -59,7 +59,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du hier“
 - „Belegen mit Zitat“ · Aufgaben A1, A2
 - „Zitate anpassen“ · Aufgaben A3, A4
-- „Fehler im Zitat finden“ · Aufgaben A5, A6
+- „Fehler im Zitat finden“ · nicht abgefragt
 
 ### Kapitel „Quellen angeben“
 
@@ -90,5 +90,3 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A2: Aufgabe form-waehlen der Seite „Belegen mit Zitat“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe zitat-anpassen der Seite „Zitate anpassen“
 - A4: Aufgabe sinn-waehlen der Seite „Zitate anpassen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe zitat-pruefen der Seite „Fehler im Zitat finden“
-- A6: Aufgabe fehler-zuordnen der Seite „Fehler im Zitat finden“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

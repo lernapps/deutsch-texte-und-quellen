@@ -73,8 +73,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du“
 - „Die vier Fragen an eine Meldung“ · Aufgaben A1, A2
-- „Querlesen und Bilder prüfen“ · Aufgaben A3, A4
-- „Falsch, Meinung oder unbestätigt“ · Aufgaben A5, A6
+- „Querlesen und Bilder prüfen“ · nicht abgefragt
+- „Falsch, Meinung oder unbestätigt“ · Aufgaben A3, A4
 
 ### Kapitel „Algorithmen und soziale Medien“
 
@@ -87,8 +87,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe meldung-pruefen der Seite „Die vier Fragen an eine Meldung“
-- A2: Aufgabe zeichen-frage der Seite „Die vier Fragen an eine Meldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe was-bestaetigt der Seite „Querlesen und Bilder prüfen“
-- A4: Aufgabe bild-pruefen der Seite „Querlesen und Bilder prüfen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe urteile-sortieren der Seite „Falsch, Meinung oder unbestätigt“
-- A6: Aufgabe urteil-zuordnen der Seite „Falsch, Meinung oder unbestätigt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe ton-beweis der Seite „Die vier Fragen an eine Meldung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe urteile-sortieren der Seite „Falsch, Meinung oder unbestätigt“
+- A4: Aufgabe urteil-zuordnen der Seite „Falsch, Meinung oder unbestätigt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

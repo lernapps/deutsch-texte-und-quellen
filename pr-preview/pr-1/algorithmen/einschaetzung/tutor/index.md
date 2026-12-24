@@ -82,13 +82,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Das brauchst du“
 - „Wie ein Feed auswählt“ · Aufgaben A1, A2
 - „Profil und Werbung“ · Aufgaben A3, A4
-- „Folgen abwägen“ · Aufgaben A5, A6
+- „Folgen abwägen“ · nicht abgefragt
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe feed-steuern der Seite „Wie ein Feed auswählt“
-- A2: Aufgabe punkte-rechnen der Seite „Wie ein Feed auswählt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe anteil-rechnen der Seite „Wie ein Feed auswählt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe vorhersage-vergleich der Seite „Wie ein Feed auswählt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe treffer-sortieren der Seite „Profil und Werbung“
-- A4: Aufgabe signale-waehlen der Seite „Profil und Werbung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe vor-nachteil der Seite „Folgen abwägen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe gegensteuern der Seite „Folgen abwägen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe vermutung-sicher der Seite „Profil und Werbung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
