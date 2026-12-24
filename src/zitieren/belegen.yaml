@@ -69,6 +69,7 @@ blocks:
           - { left: "Du sagst mit eigenen Worten, was in Zeile 12 steht", right: "… (vgl. Z. 12)" }
           - { left: "Du übernimmst die Wörter genau, von Zeile 12 bis 13", right: "„…“ (Z. 12 f.)" }
           - { left: "Du übernimmst die Wörter genau, von Zeile 12 bis 15", right: "„…“ (Z. 12–15)" }
+        distractors: ["„…“ (vgl. Z. 12)"]
         explanation: Anführungszeichen nur beim genauen Wortlaut. f. heißt „und die folgende Zeile“.
       - type: vue-component
         component: Zitierwerkstatt
