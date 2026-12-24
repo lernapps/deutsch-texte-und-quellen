@@ -31,40 +31,16 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: true-false
-        id: vermutung-sicher
-        text: Ein Nutzerprofil weiß sicher, was du magst.
-        answer: false
-        explanation: Es berechnet Vermutungen aus Spuren. Ein Geschenk für jemand anderen kann es zum Beispiel falsch deuten.
       - type: matching
         id: signal-schluss
-        text: Was könnte ein Dienst aus diesem Signal vermuten?
+        text: "Welches Signal aus der Tabelle entsteht?"
         pairs:
-          - { left: "Du suchst oft nach Wanderwegen", right: "Du interessierst dich für Ausflüge in die Natur" }
-          - { left: "Du bleibst lange bei Kochvideos", right: "Kochen fesselt dich gerade" }
-          - { left: "Du öffnest die App nachts um zwei", right: "Du bist zu dieser Zeit wach" }
-        distractors: ["Du kannst sicher nicht kochen"]
-        explanation: Es sind Vermutungen, sie können falsch sein.
-      - type: vue-component
-        id: treffer-sortieren
-        component: Sortieren
-        props:
-          runden: { data: sortieren-treffer }
-          anzahl: 6
-          texte:
-            karte: "Anzeige oder normaler Treffer?"
-            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
-            unbeantwortet: "Ordne jeden Treffer zu."
-            grenzfall: Grenzfall
-        examples:
-          accepted:
-            - {
-                seed: 1,
-                answer:
-                  { "d": "treffer", "b": "anzeige", "f": "anzeige", "c": "treffer", "e": "treffer", "g": "treffer" },
-              }
-          rejected:
-            - { seed: 1, answer: {} }
+          - { left: "Du schaust ein Video dreimal hintereinander", right: "Verweildauer" }
+          - { left: "Du schickst jemandem ein Rezept", right: "Teilen" }
+          - { left: "Du öffnest die App jeden Morgen im Bus", right: "Ort und Uhrzeit" }
+          - { left: "Du tippst „Gitarre Anfänger“ ein", right: "Suchbegriff" }
+        distractors: ["kein Signal"]
+        explanation: "Jede Handlung in der App oder Suche kann ein Signal sein."
       - type: multiple-choice
         id: signale-waehlen
         text: Du siehst plötzlich viele Anzeigen für Fahrräder. Welche Spuren könnten das ausgelöst haben?
@@ -75,10 +51,47 @@ blocks:
           - text: Du hast Videos über Radtouren lange angesehen.
             correct: true
             info: Die Verweildauer ist ein Signal.
-          - text: Du hast ein Buch aus Papier im Regal gelesen.
+          - text: Du hast im Unterricht ein Referat über Fahrräder gehalten.
             correct: false
-            info: Davon erfährt ein Online-Dienst nichts.
-          - text: Du warst mit dem Rad im Park, ohne Handy.
+            info: Das hinterlässt keine digitale Spur.
+          - text: Du hast in der App ein Fahrradvideo sofort übersprungen.
             correct: false
-            info: Ohne Gerät entsteht keine Spur für den Dienst.
+            info: Das ist ein Signal, aber gegen das Thema.
         explanation: Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.
+      - type: single-choice
+        id: vermutung-sicher
+        text: "Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?"
+        options:
+          - text: "Der Dienst weiß, dass in deiner Familie ein Baby da ist"
+            correct: false
+            info: "Er kennt nur deine Suchbegriffe."
+          - text: "Das Profil vermutet ein Interesse und liegt hier daneben"
+            correct: true
+            info: "Vermutungen aus Spuren können falsch sein."
+          - text: "Werbung hat mit deiner Suche gar nichts zu tun"
+            correct: false
+            info: "Suchbegriffe sind ein Signal."
+          - text: "Vermutungen eines Nutzerprofils stimmen immer"
+            correct: false
+            info: "Dieses Beispiel zeigt das Gegenteil."
+        explanation: "Ein Profil besteht aus Vermutungen, nicht aus Wissen."
+      - type: vue-component
+        id: treffer-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-treffer }
+          anzahl: 6
+          texte:
+            karte: "Anzeige oder kein Werbeplatz?"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
+            unbeantwortet: "Ordne jeden Treffer zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "g": "treffer", "e": "treffer", "h": "treffer", "b": "anzeige", "c": "treffer", "f": "anzeige" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }

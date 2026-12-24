@@ -20,13 +20,13 @@
       }
     - {
         id: c,
-        text: "Jugendliche werden oft spät müde, müssen aber früh aufstehen (Z. 7–10).",
+        text: "Jugendliche werden oft spät müde, müssen aber früh aufstehen (vgl. Z. 7–10).",
         fach: sinn,
         hinweis: "Ist der Inhalt aus dem Text, aber anders formuliert?",
       }
     - {
         id: d,
-        text: "Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (Z. 17 f.).",
+        text: "Freie Tage und Schultage haben bei Jugendlichen oft ganz verschiedene Schlafzeiten (vgl. Z. 17 f.).",
         fach: sinn,
         hinweis: "Woher stammt der Inhalt?",
       }
@@ -45,7 +45,7 @@
       }
     - {
         id: g,
-        text: "Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (Z. 12–14).",
+        text: "Fachleute raten Jugendlichen zu acht bis zehn Stunden Schlaf (vgl. Z. 12–14).",
         fach: sinn,
         hinweis: "Sind das die Wörter aus dem Text?",
         grenzfall: "Die Zahlen sind gleich, aber der Satz ist neu formuliert: also sinngemäß, ohne Anführungszeichen.",

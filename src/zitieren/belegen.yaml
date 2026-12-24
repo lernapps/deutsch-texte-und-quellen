@@ -71,6 +71,23 @@ blocks:
           - { left: "Du übernimmst die Wörter genau, von Zeile 12 bis 15", right: "„…“ (Z. 12–15)" }
         distractors: ["„…“ (vgl. Z. 12)"]
         explanation: Anführungszeichen nur beim genauen Wortlaut. f. heißt „und die folgende Zeile“.
+      - type: single-choice
+        id: form-waehlen
+        text: "Du schreibst: Für ferne Ziele hat die Biene einen anderen Tanz. Im Text steht dazu in Z. 8 f.: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ Welcher Beleg ist richtig?"
+        options:
+          - text: "„Bei weiteren Zielen tanzt sie den Schwänzeltanz (Z. 8 f.).“"
+            correct: false
+            info: "Die Zeilenangabe gehört nicht ins Zitat. Sie steht nach dem Schlusszeichen, der Punkt danach."
+          - text: "„Bei weiteren Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.)."
+            correct: true
+            info: "Wortlaut, Anführungszeichen und Zeilen stimmen, der Punkt folgt nach der Klammer."
+          - text: "Bei weiteren Zielen tanzt sie den Schwänzeltanz (Z. 8 f.)."
+            correct: false
+            info: "Ohne Anführungszeichen ist nicht erkennbar, dass es der Wortlaut des Textes ist."
+          - text: "„Bei weiteren Zielen tanzt sie einen Schwänzeltanz“ (Z. 8 f.)."
+            correct: false
+            info: "Im Text steht „den“. Ein Zitat ändert kein Wort, auch kein kleines."
+        explanation: "Wortlaut, Anführungszeichen, Zeile und Punkt nach der Klammer müssen zusammenpassen."
       - type: vue-component
         component: Zitierwerkstatt
         id: stelle-waehlen
@@ -85,25 +102,6 @@ blocks:
             - { seed: 1, answer: tanzen }
           rejected:
             - { seed: 1, answer: unbekannt }
-      - type: single-choice
-        id: form-waehlen
-        text: |
-          Du schreibst: Für ferne Ziele hat die Biene einen anderen Tanz. Im Text steht dazu: „Bei weiteren Zielen
-          tanzt sie den Schwänzeltanz.“ Welcher Beleg ist richtig?
-        options:
-          - text: „Bei weiteren Zielen tanzt sie den Schwänzeltanz“ (Z. 6).
-            correct: false
-            info: Die Wörter stehen nicht in Zeile 6. Zähle, wo das Zitat beginnt und endet.
-          - text: „Bei weiteren Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.).
-            correct: true
-            info: Wortlaut, Anführungszeichen und Zeilen stimmen, der Punkt folgt nach der Klammer.
-          - text: Bei weiteren Zielen tanzt sie den Schwänzeltanz (Z. 8 f.).
-            correct: false
-            info: Ohne Anführungszeichen ist nicht erkennbar, dass es der Wortlaut des Textes ist.
-          - text: „Bei weiteren Zielen tanzt sie einen Schwänzeltanz“ (Z. 8 f.).
-            correct: false
-            info: Im Text steht „den“. Ein Zitat ändert kein Wort, auch kein kleines.
-        explanation: Wortlaut, Anführungszeichen, Zeile und Punkt nach der Klammer müssen zusammenpassen.
       - type: vue-component
         component: Zitierwerkstatt
         id: zitat-schreiben

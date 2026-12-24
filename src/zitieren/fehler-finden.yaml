@@ -55,20 +55,6 @@ blocks:
             }
         distractors: ["alles ist richtig"]
         explanation: Vergleiche Wort für Wort.
-      - type: vue-component
-        component: Zitierwerkstatt
-        id: zitat-pruefen
-        props:
-          text: { file: bienen }
-          credit: { file: bienen, as: credit }
-          aufgaben: { data: zitate-bienen }
-          modus: pruefen
-          texte: { data: zitat-texte }
-        examples:
-          accepted:
-            - { seed: 1, answer: wortlaut }
-          rejected:
-            - { answer: unbekannt }
       - type: single-choice
         id: eigene-worte
         text: "Mia schreibt: Die Biene „zeigt mit ihrem Tanz, wo Futter ist“ (Z. 4 f.). Im Text steht dieser Satz nicht. Wie verbessert sie das?"
@@ -86,6 +72,53 @@ blocks:
             correct: false
             info: "[…] kennzeichnet Auslassungen aus einem echten Zitat."
         explanation: "Anführungszeichen versprechen den Wortlaut."
+      - type: vue-component
+        component: Zitierwerkstatt
+        id: zitat-pruefen
+        props:
+          text: { file: bienen }
+          credit: { file: bienen, as: credit }
+          aufgaben: { data: zitate-bienen }
+          modus: pruefen
+          texte: { data: zitat-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: wortlaut }
+          rejected:
+            - { answer: unbekannt }
+      - type: multiple-choice
+        id: mias-absatz
+        text: "Mia schreibt einen Absatz mit vier Zitaten. Welche sind fehlerhaft?"
+        material:
+          - type: table
+            caption: "Der Text in Zeilen 6 bis 16"
+            header: [Zeile, Text]
+            rows:
+              - ["6", "Liegt das Futter nah, tanzt sie einen"]
+              - ["7", "Rundtanz. Er zeigt: Es gibt in der Nähe"]
+              - ["8", "etwas zu holen. Bei weiteren Zielen tanzt"]
+              - ["9", "sie den Schwänzeltanz. Dabei läuft sie ein"]
+              - ["10", "gerades Stück und wackelt mit dem Hinterleib."]
+              - ["11", "Die Richtung des geraden Laufs steht für die"]
+              - ["12", "Richtung zum Ziel, bezogen auf die Sonne."]
+              - ["13", "Läuft die Biene auf der Wabe senkrecht nach"]
+              - ["14", "oben, heißt das: Fliegt in Richtung der Sonne."]
+              - ["15", "Je weiter das Ziel ist, desto länger dauert"]
+              - ["16", "das Wackeln und desto öfter wackelt sie."]
+        options:
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz“ (Z. 6 f.)"
+            correct: false
+            info: "Richtig."
+          - text: "„Bei weiten Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.)"
+            correct: true
+            info: "Im Text steht „weiteren“."
+          - text: "„Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 11 f.)"
+            correct: true
+            info: "Die Zeilenangabe ist falsch."
+          - text: "Sie „wackelt [dabei] mit dem Hinterleib“ (Z. 10)."
+            correct: false
+            info: "Richtig: Die Ergänzung ist gekennzeichnet."
+        explanation: "Prüfe Wortlaut, Zeichen und Zeile."
       - type: open-task
         id: absatz-schreiben
         task: |
@@ -118,5 +151,5 @@ blocks:
         solution: |
           Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen
           Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum
-          Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 14 f.). So wissen die
+          Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.). So wissen die
           anderen, wohin und wie weit sie fliegen müssen.

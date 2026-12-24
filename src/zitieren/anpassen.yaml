@@ -39,6 +39,13 @@ blocks:
               Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“
               Angepasst: „Ohne Bestäubung wachsen […] weniger Früchte“ (Z. 26 f.).
               Mit Ergänzung: „Ohne Bestäubung wachsen an den Bäumen [der Obstbauern] weniger Früchte“ (Z. 26 f.).
+      - type: example
+        title: Zitat im Zitat und Auslassung
+        blocks:
+          - type: text
+            text: |
+              „Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
+              Und ja, du darfst kürzen, mit […]: „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22).
       - type: note
         title: So nicht
         blocks:
@@ -50,6 +57,15 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: matching
+        id: zeichen-zuordnen
+        text: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
+        pairs:
+          - { left: "Du lässt mitten im Zitat drei Wörter weg", right: "[…]" }
+          - { left: "Du erklärst, wer mit „er“ gemeint ist", right: "[Frisch] direkt nach „er“" }
+          - { left: "Im zitierten Satz stehen selbst Anführungszeichen", right: "‚…‘ innen" }
+        distractors: ["(Frisch) direkt nach „er“"]
+        explanation: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
       - type: single-choice
         id: sinn-aendern
         text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?"
@@ -67,33 +83,23 @@ blocks:
             correct: false
             info: "Kürzen ist erlaubt, wenn der Sinn bleibt."
         explanation: "Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern."
-      - type: matching
-        id: zeichen-zuordnen
-        text: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
-        pairs:
-          - { left: "Du lässt mitten im Zitat drei Wörter weg", right: "[…]" }
-          - { left: "Du erklärst, wer mit „er“ gemeint ist", right: "[Frisch] direkt nach „er“" }
-          - { left: "Im zitierten Satz stehen selbst Anführungszeichen", right: "‚…‘ innen" }
-        distractors: ["(Frisch) direkt nach „er“"]
-        explanation: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
       - type: single-choice
         id: sinn-waehlen
-        text: |
-          Im Original steht: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ Welche Kürzung ist ehrlich?
+        text: "Original (Z. 13 f.): „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“ Welche Kürzung ist ehrlich?"
         options:
-          - text: „Bei […] Zielen tanzt sie den Schwänzeltanz“ (Z. 8 f.).
+          - text: "„Läuft die Biene auf der Wabe […], heißt das: Fliegt in Richtung der Sonne“"
             correct: false
-            info: Ohne „weiteren“ klingt es, als tanze die Biene so bei allen Zielen. Der Sinn ist verändert.
-          - text: „Bei weiteren Zielen tanzt sie […] Schwänzeltanz“ (Z. 8 f.).
-            correct: false
-            info: Ohne „den“ ist der Satz kaputt. Eine Kürzung soll lesbar bleiben.
-          - text: „[…] tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück“ (Z. 8–10).
-            correct: false
-            info: Die Bedingung „bei weiteren Zielen“ fehlt. Jetzt sagt das Zitat etwas anderes.
-          - text: „Bei weiteren Zielen […] den Schwänzeltanz“ (Z. 8 f.) tanzt die Sammlerin.
+            info: "Die Bedingung „senkrecht nach oben“ fehlt. Jetzt gilt es für jeden Lauf."
+          - text: "„Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“"
             correct: true
-            info: Die Bedingung bleibt erhalten, die Lücke ist gekennzeichnet, der eigene Satz führt das Zitat weiter.
-        explanation: Eine Kürzung ist nur dann in Ordnung, wenn der Leser das Gleiche versteht wie beim Original.
+            info: "Nur „auf der Wabe“ fehlt, gekennzeichnet, der Sinn bleibt."
+          - text: "„Läuft die Biene senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“"
+            correct: false
+            info: "Die Auslassung ist nicht gekennzeichnet."
+          - text: "„Läuft die Biene nach oben, [fliegt sie] in Richtung der Sonne“"
+            correct: false
+            info: "Wörter wurden ersetzt und fehlen ohne […]. Außerdem fliegt nicht diese Biene."
+        explanation: "Eine Kürzung ist nur in Ordnung, wenn man das Gleiche versteht wie beim Original."
       - type: vue-component
         component: Zitierwerkstatt
         id: zitat-anpassen

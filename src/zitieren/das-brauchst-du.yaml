@@ -23,17 +23,17 @@ blocks:
           **Z. 4 f.** heißt: Zeile 4 und die folgende. **vgl.** (vergleiche) steht davor, wenn du die Stelle nicht wörtlich
           übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du gleich liest.
   - type: self-test
-    question: "Jemand schreibt: „Bei weiten Zielen tanzt die Biene anders. Das steht im Text.“ Was macht das nachprüfbar?"
+    question: "Du behauptest über einen Text: „Die Biene nutzt für ferne Ziele einen anderen Tanz.“ Welcher Beleg macht das nachprüfbar?"
     options:
-      - text: (vgl. Z. 8 f.)
+      - text: "Das steht so im Bienentext, ich habe ihn gelesen"
+        correct: false
+        info: "So muss man den ganzen Text durchsuchen."
+      - text: "Er beschreibt den Schwänzeltanz (vgl. Z. 8 f.)"
         correct: true
-        info: Mit den Zeilen findet jede Person die Stelle sofort.
-      - text: Das habe ich genau gelesen.
+        info: "Mit den Zeilen findet jede Person die Stelle."
+      - text: "Er beschreibt den Schwänzeltanz (vgl. Z. 1–20)"
         correct: false
-        info: Dass du gelesen hast, hilft niemandem beim Nachsehen.
-      - text: (vgl. Z. 1–27)
+        info: "Das ist fast der ganze Text."
+      - text: "Bienen tanzen bekanntlich auf verschiedene Weise"
         correct: false
-        info: Das ist der ganze Text. Die Stelle muss man dann erst suchen.
-      - text: Der Titel des Textes
-        correct: false
-        info: Der Titel nennt den Text, aber nicht die Stelle darin.
+        info: "„bekanntlich“ ist kein Beleg."

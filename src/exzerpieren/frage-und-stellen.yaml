@@ -28,15 +28,23 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: ordering
+      - type: single-choice
         id: schritte-exzerpt
-        text: Du beginnst ein Exzerpt. Ordne die Schritte.
-        items:
-          - "eine Frage an den Text formulieren"
-          - "den Text lesen und passende Stellen markieren"
-          - "die Stellen mit Quelle und Zeile herausschreiben"
-          - "prüfen, ob jede Stelle die Frage beantwortet"
-        explanation: Die Frage kommt zuerst, sonst weißt du nicht, was passt.
+        text: "Tom schreibt erst alle Sätze mit Zahlen heraus und überlegt danach eine Frage. Was geht schief?"
+        options:
+          - text: "Zahlen darf man in einem Exzerpt nie herausschreiben"
+            correct: false
+            info: "Zahlen sind erlaubt, wenn sie die Frage beantworten."
+          - text: "Er hat Stellen ohne Bezug zur Frage, und passende fehlen ihm"
+            correct: true
+            info: "Erst die Frage, dann die Stellen."
+          - text: "Ohne eigene Frage darf man einen Text gar nicht lesen"
+            correct: false
+            info: "Lesen darf man immer, nur das Auswählen braucht eine Frage."
+          - text: "Nichts, denn die Reihenfolge der Schritte ist egal"
+            correct: false
+            info: "Ohne Frage weiß er nicht, was passt."
+        explanation: "Die Frage kommt zuerst, sonst weißt du nicht, was passt."
       - type: vue-component
         id: passt-zur-frage
         component: Sortieren
@@ -53,6 +61,23 @@ blocks:
             - { seed: 1, answer: { menge: ja, spaet: nein, nachholen: ja, schule: nein, uhr: nein, jetlag: ja } }
           rejected:
             - { seed: 1, answer: {} }
+      - type: single-choice
+        id: frage-waehlen
+        text: "Neue Frage, derselbe Text: Was tun Schulen gegen die Müdigkeit? Welche Stelle gehört jetzt ins Exzerpt?"
+        options:
+          - text: "„Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“"
+            correct: false
+            info: "„Schule“ kommt vor, aber das ist eine Ursache, keine Maßnahme."
+          - text: "„Manche Schulen beginnen deshalb später“"
+            correct: true
+            info: "Der Satz nennt, was Schulen tun."
+          - text: "„Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“"
+            correct: false
+            info: "Das tun Jugendliche, nicht Schulen."
+          - text: "„Ob das hilft, wird in Studien untersucht“"
+            correct: false
+            info: "Der Satz sagt nicht, was Schulen tun."
+        explanation: "Ein Wort aus der Frage reicht nicht. Die Stelle muss die Frage beantworten."
       - type: vue-component
         id: frage-markieren
         component: MarkingExercise
@@ -77,22 +102,3 @@ blocks:
           rejected:
             - seed: 1
               answer: [{ quote: "Manche Schulen beginnen deshalb später." }]
-      - type: single-choice
-        id: frage-waehlen
-        text: |
-          Welche Frage ist für ein Exzerpt am besten, wenn dein Referat erklären soll, warum Jugendliche morgens müde
-          sind?
-        options:
-          - text: Welche Rolle spielt die innere Uhr beim Einschlafen und Aufwachen?
-            correct: true
-            info: Die Frage zielt auf einen Grund und sagt dir, was du suchst.
-          - text: Was steht in diesem Text alles Wichtige über Jugendliche und Schlaf?
-            correct: false
-            info: Damit passt fast alles dazu. Die Frage hilft dir nicht beim Auswählen.
-          - text: Finde ich frühes Aufstehen in der Schule eigentlich gut oder schlecht?
-            correct: false
-            info: Das fragt nach deiner Meinung, der Text kann dir darauf keine Antwort liefern.
-          - text: In welchem Jahr wurde der erste Wecker für das Schlafzimmer erfunden?
-            correct: false
-            info: Dazu sagt der Text nichts, und dein Referat braucht es nicht.
-        explanation: Eine gute Frage ist genau, lässt sich am Text beantworten und passt zu deinem Ziel.

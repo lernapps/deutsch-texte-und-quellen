@@ -36,6 +36,7 @@
         text: "Fachleute empfehlen für 13- bis 18-Jährige 8 bis 10 Stunden Schlaf in 24 Stunden.",
         fach: nein,
         hinweis: "Sagt der Satz, warum man morgens müde ist?",
+        grenzfall: "Der Satz nennt den Bedarf, aber keinen Grund für die Müdigkeit am Morgen.",
       }
     - {
         id: uhr,

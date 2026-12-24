@@ -8,7 +8,7 @@
   kurz: "Der Text erklärt, wie Bäume Straßen kühlen: durch Schatten und Verdunstung. Er nennt ein Beispiel aus einer Stadt."
   thema: um die Frage, wie Bäume Städte kühlen
   details: [um eine Kastanie vor dem Rathaus, um die Messung an einem heißen Tag]
-  falsch: um die Pflege von Zimmerpflanzen
+  falsch: um Bäume
 - id: fahrrad
   textsorte: Zeitungsartikel
   imSatz: dem Zeitungsartikel
@@ -18,7 +18,7 @@
   kurz: "Der Artikel berichtet, dass Radwege in vielen Städten ausgebaut werden, und erklärt, warum."
   thema: um den Ausbau von Radwegen
   details: [um eine neue Ampel an der Schulstraße, um einen Radfahrer mit rotem Helm]
-  falsch: um das Reparieren eines Fahrrads
+  falsch: um den Verkehr in Städten
 - id: wasser
   textsorte: Informationstext
   imSatz: dem Informationstext
@@ -28,7 +28,7 @@
   kurz: "Der Text beschreibt den Weg des Trinkwassers vom Grundwasser bis zum Wasserhahn."
   thema: um den Weg des Trinkwassers
   details: [um ein Wasserwerk mit blauem Tor, um die Zahl der Rohre im Keller]
-  falsch: um Schwimmen im Freibad
+  falsch: um Wasser
 - id: bienenstock
   textsorte: Bericht
   imSatz: dem Bericht
@@ -38,4 +38,4 @@
   kurz: "Der Bericht schildert, was eine Imkerin über das Jahr an ihren Bienenvölkern tut."
   thema: um die Arbeit einer Imkerin im Jahr
   details: [um einen Stich am ersten Tag, um die Farbe der Honigschleuder]
-  falsch: um die Geschichte der Honigbiene
+  falsch: um Bienen

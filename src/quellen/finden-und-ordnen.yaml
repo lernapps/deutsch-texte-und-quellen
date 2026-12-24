@@ -45,14 +45,14 @@ blocks:
         explanation: Ohne Jahr weiß man nicht, welche Ausgabe gemeint ist.
       - type: ordering
         id: liste-ordnen
-        text: Ordne die Angaben der Liste von A bis Z (nach dem ersten Wort).
+        text: Ordne die Angaben der Liste von A bis Z.
         items:
           - "Berg, Jonas: Wie Bienen reden. …"
-          - "Demir, Leyla: Schlaf und Schule. …"
+          - "Berger, Anna: Obst und Bienen. …"
           - "Imkerverein Flussdorf: So tanzen Bienen. …"
-          - "Lind, Mara: Die heimliche Sprache der Kühlschränke. …"
+          - "Roth, Mia: Schlaf verstehen. …"
           - "Schlafberatung Hafenau: Wann werden Jugendliche müde. …"
-        explanation: B vor D vor I vor L vor S.
+        explanation: Bei gleichem Anfang entscheidet der nächste Buchstabe. Einrichtungen stehen unter ihrem Namen.
       - type: multiple-choice
         id: zwei-formen
         text: |
@@ -64,13 +64,30 @@ blocks:
           - text: "Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12."
             correct: true
             info: Das Jahr steht in Klammern. Auch so ist alles da; diese Form nutzen manche Schulen.
-          - text: "Leyla Demir, Schlaf und Schule, S. 12."
+          - text: "Demir, Leyla (2023): Schlaf und Schule. Leuchtturm, S. 12."
             correct: false
-            info: Ort, Verlag und Jahr fehlen.
-          - text: "Demir, Leyla: Schlaf und Schule. Ein sehr gutes Buch, S. 12."
+            info: Der Ort fehlt.
+          - text: "Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12."
             correct: false
-            info: Verlag, Ort und Jahr fehlen, eine Meinung gehört nicht hinein.
+            info: Das Jahr fehlt.
         explanation: Zwei Formen können richtig sein. Du wählst eine und bleibst dabei.
+      - type: single-choice
+        id: einheitlich
+        text: "Deine Liste soll einheitlich sein. Welche Angabe passt nicht zu den anderen?"
+        options:
+          - text: "Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57."
+            correct: false
+            info: "Sie folgt der Form dieser App."
+          - text: "Demir, Leyla (2023): Schlaf und Schule. Hafenau: Leuchtturm, S. 12."
+            correct: true
+            info: "Vollständig, aber in einer anderen Form: Das Jahr steht in Klammern."
+          - text: "Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34."
+            correct: false
+            info: "Sie folgt der Form dieser App."
+          - text: "Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026)."
+            correct: false
+            info: "Eine Internetseite hat ihre eigene Form, sie steht so in der App."
+        explanation: "In einer Liste stehen alle Angaben in derselben Form."
       - type: open-task
         id: liste-schreiben
         task: |

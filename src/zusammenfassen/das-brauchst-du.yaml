@@ -11,14 +11,17 @@ blocks:
       Eine **Inhaltsangabe** kennst du schon: im Präsens, ohne wörtliche Rede und ohne Meinung. Und zum **Aufbau von Sachtexten**
       gehören: Überschrift, Absätze, oft Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
   - type: self-test
-    question: "Welcher Satz passt in eine sachliche Wiedergabe?"
+    question: "Welcher Satz gehört in eine Inhaltsangabe?"
     options:
-      - text: Der Text erklärt, wie Bienen den Weg zu Futter beschreiben.
+      - text: "Die Autorin fragt: „Warum heizen sich Städte so auf?“"
+        correct: false
+        info: "Wörtliche Rede gehört nicht hinein."
+      - text: "Die Autorin erklärt, warum sich Städte aufheizen."
         correct: true
-        info: Präsens, sachlich, keine Wertung.
-      - text: Der Text erklärte, dass Bienen echt toll tanzen können.
+        info: "Präsens, eigene Worte, keine Wertung."
+      - text: "Die Autorin erklärte, warum sich Städte aufheizen."
         correct: false
-        info: Präteritum und „echt toll“ ist eine Wertung.
-      - text: Ich finde, die Bienen machen das ziemlich schlau.
+        info: "Die Zeitform ist das Präteritum."
+      - text: "Die Autorin erklärt gut, warum sich Städte aufheizen."
         correct: false
-        info: Die eigene Meinung gehört nicht hinein.
+        info: "„gut“ ist eine Wertung."

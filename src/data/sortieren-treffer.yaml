@@ -7,13 +7,13 @@
   karten:
     - {
         id: a,
-        text: "Anzeige · Sneaker Flitz: jetzt 30 % günstiger.",
+        text: "Sneaker Flitz – jetzt 30 % günstiger · Anzeige",
         fach: anzeige,
-        hinweis: "Steht „Anzeige“ oder „gesponsert“ dabei?",
+        hinweis: "Ist es als bezahlt gekennzeichnet, auch klein am Ende?",
       }
     - {
         id: b,
-        text: "gesponsert · Die besten Laufschuhe für dich.",
+        text: "Die besten Laufschuhe für dich (gesponsert)",
         fach: anzeige,
         hinweis: "Was bedeutet „gesponsert“?",
         grenzfall: "„Gesponsert“ heißt: Dafür wurde bezahlt, auch wenn das Wort „Anzeige“ fehlt.",
@@ -39,13 +39,20 @@
       }
     - {
         id: f,
-        text: "Anzeige · Schuhwelt am Markt: heute Sonderverkauf.",
+        text: "Schuhwelt am Markt: heute Sonderverkauf · Gesponsert",
         fach: anzeige,
-        hinweis: "Achte auf das erste Wort.",
+        hinweis: "Lies bis zum Ende.",
       }
     - {
         id: g,
         text: "Fragenforum: Welche Schuhe tragt ihr beim Sport?",
         fach: treffer,
         hinweis: "Steht „Anzeige“ dabei?",
+      }
+    - {
+        id: h,
+        text: "Schuhwelt am Markt: Sonderverkauf – schuhwelt.example",
+        fach: treffer,
+        hinweis: "Ist es als bezahlt gekennzeichnet?",
+        grenzfall: "Es will verkaufen, ist aber nicht als bezahlt gekennzeichnet. Das prüfst du mit Wozu.",
       }

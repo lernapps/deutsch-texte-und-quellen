@@ -10,14 +10,17 @@ blocks:
       **Recherchieren** kennst du schon. Ein Tipp von dort brauchst du gleich: Notiere sofort, wo du etwas gefunden
       hast, nicht erst am Ende.
   - type: self-test
-    question: "Du hast eine gute Seite gefunden. Was notierst du zuerst?"
+    question: "Du willst eine Zahl von einer Internetseite ins Referat übernehmen. Was notierst du sofort?"
     options:
-      - text: Wer die Seite gemacht hat, den Titel, die Adresse und das Datum.
+      - text: "Die Adresse der Seite, denn darin steht alles"
+        correct: false
+        info: "Urheber und Titel fehlen oft in der Adresse."
+      - text: "Urheber, Titel, Adresse und den Tag, an dem du sie liest"
         correct: true
-        info: Damit findest du sie wieder und kannst sie angeben.
-      - text: Nur, dass du es im Internet gesehen hast.
+        info: "Seiten ändern sich, darum auch der Tag."
+      - text: "Den Namen der Suchmaschine und die Suchwörter"
         correct: false
-        info: Damit findet niemand die Stelle.
-      - text: Nichts, du merkst es dir bestimmt.
+        info: "Die führen nicht sicher zur selben Seite."
+      - text: "Titel und Zahl, den Rest suchst du am Schluss"
         correct: false
-        info: Nach ein paar Seiten weißt du es meistens nicht mehr.
+        info: "Später findest du die Seite oft nicht wieder."

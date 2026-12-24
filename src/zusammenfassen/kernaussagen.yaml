@@ -21,17 +21,48 @@ blocks:
         rows:
           - [Kernaussage, "ja: ohne sie versteht man den Text nicht"]
           - [Beispiel, "meist nein: es zeigt nur eine Aussage"]
-          - [Einzelheit, "nein: Zahlen und Namen ohne Bedeutung für den Kern"]
+          - [Einzelheit, "nein: Zahlen, Namen und genaue Beschreibungen, die der Kern nicht braucht"]
           - [eigene Wertung, "nein: sie steht nicht im Text"]
   - type: section
     id: uebung
     title: Üben
     blocks:
-      - type: true-false
-        id: weglassfrage
-        text: Wenn man den Text auch ohne einen Satz noch versteht, gehört dieser Satz eher nicht in die Zusammenfassung.
-        answer: true
-        explanation: Genau das prüft die Weglassfrage.
+      - type: single-choice
+        id: weglassen
+        text: "Vier Stellen aus dem Bienentext. Welche kannst du streichen, ohne dass man den Code nicht mehr versteht?"
+        options:
+          - text: "„Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“"
+            correct: false
+            info: "Das ist die Regel für die Richtung."
+          - text: "„Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“"
+            correct: true
+            info: "Das ist ein Beispiel für den Satz davor."
+          - text: "„Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“"
+            correct: false
+            info: "Das ist die Regel für die Entfernung."
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz. Bei weiteren Zielen tanzt sie den Schwänzeltanz.“"
+            correct: false
+            info: "Das sagt, wann welcher Tanz kommt, also gehört es hinein."
+        explanation: "Beispiele zeigen eine Regel nur. Die Regel bleibt."
+      - type: vue-component
+        id: saetze-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren-kern }
+          anzahl: 6
+          texte:
+            karte: "Was ist das für ein Satz?"
+            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
+            unbeantwortet: "Ordne jeden Satz zu."
+            grenzfall: Grenzfall
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "g": "kern", "e": "wertung", "f": "wertung", "c": "detail", "b": "kern", "d": "detail" },
+              }
+          rejected:
+            - { seed: 1, answer: {} }
       - type: vue-component
         id: kern-markieren
         component: MarkingExercise
@@ -62,40 +93,20 @@ blocks:
           rejected:
             - seed: 1
               answer: [{ quote: "Honigbienen sammeln Nektar und Pollen." }]
-      - type: vue-component
-        id: saetze-sortieren
-        component: Sortieren
-        props:
-          runden: { data: sortieren-kern }
-          anzahl: 6
-          texte:
-            karte: "Was ist das für ein Satz?"
-            falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
-            unbeantwortet: "Ordne jeden Satz zu."
-            grenzfall: Grenzfall
-        examples:
-          accepted:
-            - {
-                seed: 1,
-                answer: { "g": "kern", "e": "wertung", "f": "wertung", "c": "detail", "b": "kern", "d": "detail" },
-              }
-          rejected:
-            - { seed: 1, answer: {} }
       - type: single-choice
-        id: weglassen
-        text: |
-          Welchen Satz kannst du in der Zusammenfassung am ehesten weglassen?
+        id: fassung-vergleich
+        text: "Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?"
         options:
-          - text: Sammlerinnen teilen anderen Bienen durch Tanzen mit, wo Futter liegt.
+          - text: "noch mehr Namen und Jahreszahlen"
             correct: false
-            info: Das ist der Kern des ganzen Textes.
-          - text: Die Art des Tanzes hängt davon ab, wie weit das Futter entfernt ist.
-            correct: false
-            info: Ohne diesen Satz versteht man den Tanz nicht.
-          - text: Karl von Frisch erhielt 1973 zusammen mit zwei anderen den Nobelpreis.
+            info: "B hat schon zu viele Einzelheiten."
+          - text: "die Kernaussage, was der Tanz bedeutet"
             correct: true
-            info: Das ist eine Einzelheit. Der Text bleibt auch ohne sie verständlich.
-          - text: Die Laufrichtung zeigt, in welchem Winkel zur Sonne das Ziel liegt.
+            info: "Ohne sie weiß man nicht, wozu die Bienen tanzen."
+          - text: "eine eigene Meinung zum Tanz"
             correct: false
-            info: Das ist eine zentrale Information über den Code.
-        explanation: Zahlen, Namen und Ehrungen lassen sich oft weglassen, ohne dass der Kern verloren geht.
+            info: "Meinung gehört nicht hinein."
+          - text: "eine wörtliche Stelle aus dem Text"
+            correct: false
+            info: "Eine Zusammenfassung steht in eigenen Worten."
+        explanation: "Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes."

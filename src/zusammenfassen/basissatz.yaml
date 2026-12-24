@@ -39,7 +39,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              … geht es um eine Kastanie vor dem Rathaus. Das ist ein Beispiel aus dem Text, nicht sein Thema.
+              … geht es um eine Kastanie vor dem Rathaus. Das ist ein Beispiel aus dem Text, nicht sein Thema. „um Bäume“ ist dagegen zu weit.
   - type: section
     id: uebung
     title: Üben
@@ -49,11 +49,29 @@ blocks:
         text: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
         pairs:
           - { left: "Bericht", right: "Textsorte" }
+          - { left: "‚Ein Jahr mit Bienen‘", right: "Titel" }
           - { left: "Noah Lang", right: "Verfasser" }
           - { left: "2020", right: "Jahr" }
           - { left: "die Arbeit einer Imkerin", right: "Thema" }
         distractors: ["Meinung"]
         explanation: Zum Basissatz gehören fünf Angaben, auch der Titel.
+      - type: single-choice
+        id: thema-waehlen
+        text: "„Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?"
+        options:
+          - text: "um Lärmmessungen an einer Hauptstraße"
+            correct: false
+            info: "Das ist eine Einzelheit."
+          - text: "um die Gründe für Tempo 30 in Städten"
+            correct: true
+            info: "Das beschreibt den ganzen Text."
+          - text: "um den Verkehr in Städten"
+            correct: false
+            info: "Zu weit: Das passt auf hundert Texte."
+          - text: "um die Frage, ob Tempo 30 gerecht ist"
+            correct: false
+            info: "Der Text erklärt, er streitet nicht darüber."
+        explanation: "Das Thema ist so genau wie möglich und umfasst doch den ganzen Text."
       - type: vue-component
         id: basissatz-pruefen
         component: Basissatz
@@ -116,22 +134,3 @@ blocks:
               }
           rejected:
             - { seed: 1, answer: {} }
-      - type: single-choice
-        id: thema-waehlen
-        text: |
-          Ein Text erklärt, warum in Städten mehr Bäume gepflanzt werden sollen, und erzählt dabei von einer Linde am
-          Markt. Welches Thema gehört in den Basissatz?
-        options:
-          - text: um den Nutzen von Bäumen in der Stadt
-            correct: true
-            info: Das beschreibt den ganzen Text.
-          - text: um eine alte Linde, die am Markt steht
-            correct: false
-            info: Die Linde ist nur ein Beispiel.
-          - text: um die Bäume, die ich besonders mag
-            correct: false
-            info: Die eigene Vorliebe gehört nicht hinein.
-          - text: um die Kosten von neuen Gießkannen
-            correct: false
-            info: Davon handelt der Text nicht.
-        explanation: Das Thema ist das, was alle Absätze verbindet.

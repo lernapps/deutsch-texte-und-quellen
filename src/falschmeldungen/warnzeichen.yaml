@@ -24,12 +24,22 @@ blocks:
           - ["„Forscher beweisen“ ohne Namen", "Wer genau, und wo steht es nach? (Belege)"]
           - ["ein Kaufknopf neben der Meldung", "Verdient jemand daran? (Wozu)"]
           - ["kein Datum", "Ist das noch aktuell? (Wann)"]
+          - ["ein Datum von vor Jahren", "Ändert sich die Antwort mit der Zeit? Dann ist es zu alt. (Wann)"]
+      - type: table
+        caption: Die vier Zwecke (Wozu)
+        header: [Zweck, Daran erkennst du ihn]
+        rows:
+          - [informieren, "nüchterne Angaben: wer, was, wann"]
+          - [unterhalten, "ein Witz oder eine lustige Übertreibung"]
+          - [verkaufen, "Preis, Kaufknopf, Werbung für etwas"]
+          - [überzeugen, "„Alle müssen …“, du sollst etwas denken oder tun"]
       - type: table
         caption: Von den vier Antworten zum Urteil über eine Quelle
         header: [Urteil, Wann]
         rows:
           - [verlässlich, "alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt"]
-          - [nicht verlässlich, "drei schlechte Antworten, oder kein Beleg und dazu niemand bekannt oder ein Verkauf"]
+          - [nicht verlässlich, "drei Antworten sind schlecht, etwa kein Name, zu alt, kein Beleg"]
+          - [auch nicht verlässlich, "kein Beleg und dazu kein Name oder ein Verkauf"]
           - [mit Vorsicht, "alles dazwischen"]
       - type: note
         title: So liest du die Meldung
@@ -49,52 +59,43 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: single-choice
-        id: ruhig-wahr
-        text: "„Der Sportverein bietet ab Montag kostenloses Training an.“ Ruhiger Ton, kein Name, kein Datum, kein Nachweis. Was tust du?"
-        options:
-          - text: "Beim Verein selbst nachsehen, bevor ich es weitergebe"
-            correct: true
-            info: "Auch ruhige Meldungen brauchen Absender, Datum und Beleg."
-          - text: "Weiterleiten, denn ruhige Meldungen sind wahr"
-            correct: false
-            info: "Der Ton beweist nichts."
-          - text: "„Falsch“ darunter schreiben, denn der Name fehlt"
-            correct: false
-            info: "Ein fehlender Name beweist nicht, dass es falsch ist."
-          - text: "Nichts prüfen, denn es geht nur um Sport"
-            correct: false
-            info: "Wer weiterleitet, trägt auch hier dazu bei, was andere glauben."
-        explanation: "Entscheidend sind Absender, Datum, Zweck und Belege, nicht der Ton."
       - type: matching
         id: zeichen-frage
-        text: Welche Frage passt zu dem Warnzeichen?
+        text: "Ein Beitrag meldet „Hitzefrei am Freitag“. Welche Frage trifft welche Auffälligkeit?"
         pairs:
-          - { left: "Kein Name des Absenders", right: "Wer?" }
-          - { left: "Kein Datum", right: "Wann?" }
-          - { left: "Kaufknopf neben der Meldung", right: "Wozu?" }
-          - { left: "„Forscher sagen“ ohne Angabe", right: "Belege?" }
-        distractors: ["Wie laut?"]
-        explanation: Jedes Warnzeichen führt zu einer der vier Fragen.
+          - { left: "„Gepostet: vor 6 Jahren“", right: "Wann?" }
+          - { left: "Die Person, die das schreibt, verkauft Ventilatoren", right: "Wer?" }
+          - { left: "Darunter: „Ventilator Kühli, 29 € – in den Warenkorb“", right: "Wozu?" }
+          - { left: "„Das haben alle schon gehört.“", right: "Belege?" }
+        distractors: ["keine der vier"]
+        explanation: "Jede Auffälligkeit führt zu einer der vier Fragen."
+      - type: matching
+        id: zweck-zuordnen
+        text: Welchen Zweck hat der Satz?
+        pairs:
+          - { left: "„Das Schwimmbad öffnet ab Montag um 7 Uhr.“", right: "informieren" }
+          - { left: "„Mein Hund hat heute die Hausaufgaben gefressen. Schon wieder!“", right: "unterhalten" }
+          - { left: "„Nur heute: Kopfhörer für 19 Euro!“", right: "verkaufen" }
+          - { left: "„Alle müssen jetzt gegen die neue Regel stimmen!“", right: "überzeugen" }
+        distractors: ["beweisen"]
+        explanation: Der Zweck zeigt, warum jemand etwas schreibt.
       - type: single-choice
         id: ton-beweis
-        text: |
-          Eine Meldung beginnt mit „UNFASSBAR: Monsterfisch im Stadtsee!“ Sie nennt ein Fangprotokoll mit Foto vom
-          Maßband. Was folgt daraus?
+        text: "A: „UNFASSBAR: Monsterfisch im Stadtsee!“ Von Mira Sauer, betreut die Gewässer im Angelverein, vor 3 Tagen, Quelle: Fangprotokoll mit Foto. B: „Im Stadtsee wurde ein großer Fisch gefangen.“ Weitergeleitet, ohne Namen und Datum, „Angler sagen das.“ Welcher Meldung traust du eher?"
         options:
-          - text: Der Ton ist kein Urteil; ich prüfe Absender, Datum und Beleg.
+          - text: "B, weil sie ruhig und sachlich klingt"
+            correct: false
+            info: "Der Ton ist kein Beweis."
+          - text: "A, denn Name, Datum und Beleg sind da"
             correct: true
-            info: Ein lauter Ton kann zu einer wahren Meldung gehören.
-          - text: Weil sie reißerisch klingt, ist sie sicher falsch und erledigt.
+            info: "Entschieden wird an Wer, Wann, Wozu und Belegen."
+          - text: "Beiden gleich, denn sie sagen fast dasselbe"
             correct: false
-            info: Am Ton allein sieht man das nicht.
-          - text: Ein Foto gehört dazu, also ist sie ganz sicher wahr und fertig.
+            info: "Nur A lässt sich nachprüfen."
+          - text: "Keiner, weil A übertrieben formuliert ist"
             correct: false
-            info: Ein Foto kann alt oder aus einem anderen Zusammenhang sein.
-          - text: Sie steht im Internet, also braucht man sie nicht zu prüfen.
-            correct: false
-            info: Auch im Internet muss man prüfen.
-        explanation: Der Ton sagt, dass man hinsehen soll, nicht was wahr ist.
+            info: "Auch zugespitzt kann wahr sein."
+        explanation: "Nicht der Ton entscheidet, sondern Absender, Datum, Zweck und Belege."
       - type: vue-component
         id: meldung-pruefen
         component: QuellenCheck

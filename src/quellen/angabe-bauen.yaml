@@ -55,6 +55,16 @@ blocks:
     id: uebung
     title: Üben
     blocks:
+      - type: matching
+        id: teile-zuordnen
+        text: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.
+        pairs:
+          - { left: "Lind, Mara", right: "sagt, wer es geschrieben hat" }
+          - { left: "Musterstadt: Wolkenverlag 2021", right: "sagt, wo und wann es erschienen ist" }
+          - { left: "S. 34", right: "sagt, wo im Buch die Stelle steht" }
+          - { left: "(Abruf: 12.03.2026)", right: "sagt, wann du die Seite gesehen hast" }
+        distractors: ["sagt, wie gut das Buch ist"]
+        explanation: Jeder Teil hilft beim Wiederfinden.
       - type: single-choice
         id: adresse-reicht
         text: "Ben gibt an: „www.imkerverein.example/tanz (Abruf: 12.03.2026).“ Was fehlt, damit man Herkunft und Inhalt einschätzen kann?"
@@ -72,16 +82,23 @@ blocks:
             correct: false
             info: "Der Tag genügt."
         explanation: "Zur Internetseite gehören Urheber, Titel, Adresse und Abrufdatum."
-      - type: matching
-        id: teile-zuordnen
-        text: Was steht wofür? Ordne jedem Teil seine Aufgabe zu.
-        pairs:
-          - { left: "Lind, Mara", right: "sagt, wer es geschrieben hat" }
-          - { left: "Musterstadt: Wolkenverlag 2021", right: "sagt, wo und wann es erschienen ist" }
-          - { left: "S. 34", right: "sagt, wo im Buch die Stelle steht" }
-          - { left: "(Abruf: 12.03.2026)", right: "sagt, wann du die Seite gesehen hast" }
-        distractors: ["sagt, wie gut das Buch ist"]
-        explanation: Jeder Teil hilft beim Wiederfinden.
+      - type: single-choice
+        id: seite-noetig
+        text: "Vier Angaben zu derselben Internetseite. Welche ist vollständig?"
+        options:
+          - text: "So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026)."
+            correct: false
+            info: "Der Urheber fehlt."
+          - text: "Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026)."
+            correct: true
+            info: "Urheber, Titel, Adresse und Abruf sind da."
+          - text: "Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz."
+            correct: false
+            info: "Der Abruf fehlt."
+          - text: "Imkerverein Flussdorf: So tanzen Bienen. Internet (Abruf: 12.03.2026)."
+            correct: false
+            info: "Die Adresse fehlt: „Internet“ findet niemand."
+        explanation: "Vergleiche Teil für Teil mit der Form."
       - type: vue-component
         id: angabe-bauen
         component: QuellenCheck
@@ -122,20 +139,3 @@ blocks:
             - { seed: 1, answer: { "teile": ["urheber", "titel", "ort", "verlag", "jahr", "seite"] } }
           rejected:
             - { seed: 1, answer: { teile: [titel] } }
-      - type: single-choice
-        id: seite-noetig
-        text: Du zitierst aus einem Buch mit 200 Seiten. Warum gehört die Seitenzahl in die Angabe?
-        options:
-          - text: Damit man die Stelle im Buch findet und nachprüfen kann.
-            correct: true
-            info: Ohne Seite müsste man das ganze Buch lesen.
-          - text: Damit man sieht, wie viel du gelesen hast.
-            correct: false
-            info: Die Angabe zeigt nichts über deinen Fleiß.
-          - text: Damit der Verlag weiß, welche Seite beliebt ist.
-            correct: false
-            info: Die Angabe ist für deine Leserinnen und Leser.
-          - text: Damit die Liste länger und wichtiger aussieht.
-            correct: false
-            info: Länge macht eine Angabe nicht besser.
-        explanation: Eine Angabe dient dazu, die Stelle wiederzufinden.

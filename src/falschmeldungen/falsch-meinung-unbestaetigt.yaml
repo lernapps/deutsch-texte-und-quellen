@@ -32,15 +32,6 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: matching
-        id: urteil-zuordnen
-        text: Ordne jeder Lage das Urteil zu.
-        pairs:
-          - { left: "Die Schulseite sagt das Gegenteil der Meldung", right: "falsch" }
-          - { left: "„Das neue Logo ist hässlich“", right: "Meinung" }
-          - { left: "Nur ein Gerücht, noch kein Beleg", right: "unbestätigt" }
-        distractors: ["bewiesen wahr"]
-        explanation: Das Urteil hängt davon ab, was die Belege zeigen.
       - type: vue-component
         id: urteile-sortieren
         component: Sortieren
@@ -58,12 +49,12 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    "schule": "falsch",
-                    "laden": "offen",
-                    "fisch": "offen",
                     "socken": "falsch",
                     "eis": "meinung",
+                    "laden": "offen",
                     "bus": "meinung",
+                    "plan": "meinung",
+                    "witz": "offen",
                   },
               }
           rejected:
@@ -85,6 +76,23 @@ blocks:
             correct: false
             info: "Ob ein Bad öffnet, lässt sich prüfen."
         explanation: "Unbestätigt heißt nicht falsch."
+      - type: single-choice
+        id: urteil-zuordnen
+        text: "Ein Konto ohne Namen, das sonst Witze postet, schreibt: „Morgen fällt die erste Stunde aus.“ Auf der Schulseite steht dasselbe. Was stimmt?"
+        options:
+          - text: "Die Behauptung ist falsch, weil das Konto nicht verlässlich ist"
+            correct: false
+            info: "Eine schwache Quelle kann recht haben."
+          - text: "Die Quelle ist wenig verlässlich, die Behauptung stimmt trotzdem"
+            correct: true
+            info: "Die Schulseite belegt die Behauptung, nicht die Quelle."
+          - text: "Die Quelle ist verlässlich, weil die Behauptung stimmt"
+            correct: false
+            info: "Ein Treffer macht ein Konto nicht verlässlich."
+          - text: "Es ist eine Meinung, weil das Konto sonst Witze macht"
+            correct: false
+            info: "Ob eine Stunde ausfällt, lässt sich prüfen."
+        explanation: "Urteile über die Quelle und über die Behauptung sind zwei Dinge."
       - type: open-task
         id: urteil-schreiben
         task: |

@@ -12,7 +12,7 @@
         schreibform: Exzerpt,
       }
   karten:
-    - { id: frage, text: "Ich formuliere eine Frage an den Text.", stationen: [1] }
+    - { id: frage, text: "Ich formuliere eine Frage an den Text.", stationen: [1, 2] }
     - { id: ziel, text: "Ich überlege, wofür ich die Stellen brauche.", stationen: [1] }
     - { id: ueber, text: "Ich lese den Text einmal ganz und markiere wenige Stellen.", stationen: [2] }
     - { id: ordnen, text: "Ich überlege, in welcher Reihenfolge ich die Stellen notiere.", stationen: [2] }

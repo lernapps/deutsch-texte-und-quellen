@@ -40,10 +40,10 @@
 - { id: fueller.datum, text: "Teilen · Drucken" }
 - { id: fueller.beleg, text: "Mehr zum Thema: viele Fotos" }
 - { id: fueller.rand, text: "Weitere Meldungen: Wetter · Sport · Termine" }
-- { id: datum.neu, text: "vor 2 Wochen" }
+- { id: datum.neu, text: "heute" }
 - { id: datum.alt, text: "vor 6 Jahren" }
-- { id: datum.neu.1, text: "vor 3 Tagen" }
-- { id: datum.neu.2, text: "letzten Monat" }
+- { id: datum.neu.1, text: "gestern" }
+- { id: datum.neu.2, text: "vor 3 Tagen" }
 - { id: datum.alt.1, text: "vor 9 Jahren" }
 - { id: datum.alt.2, text: "vor 4 Jahren" }
 - { id: vage.1, text: "Das hört man oft." }

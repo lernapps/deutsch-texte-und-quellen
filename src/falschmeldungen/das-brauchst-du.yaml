@@ -11,14 +11,17 @@ blocks:
       **Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und bei **Nachricht und Kommentar** weißt du:
       Die Nachricht berichtet, der Kommentar bewertet.
   - type: self-test
-    question: "„Ich finde, der Nachtbus ist eine tolle Idee.“ Was ist das?"
+    question: "„Der neue Nachtbus fährt ab Montag. Endlich hat die Stadt einmal etwas richtig gemacht.“ Was trifft zu?"
     options:
-      - text: Eine Meinung, wie sie in einem Kommentar steht.
+      - text: "Beides ist eine Nachricht, weil es um Tatsachen geht"
+        correct: false
+        info: "Der zweite Satz bewertet."
+      - text: "Der erste Satz berichtet, der zweite kommentiert"
         correct: true
-        info: „Ich finde … toll“ bewertet.
-      - text: Eine Nachricht, weil es um eine Buslinie geht.
+        info: "Den Start kann man prüfen, „richtig gemacht“ ist eine Meinung."
+      - text: "Beides ist ein Kommentar, weil „endlich“ folgt"
         correct: false
-        info: Das Thema macht noch keine Nachricht.
-      - text: Ein Beleg, weil jemand etwas dazu sagt.
+        info: "Der erste Satz bleibt ein Bericht."
+      - text: "Der zweite Satz belegt, was der erste behauptet"
         correct: false
-        info: Eine Meinung belegt nichts.
+        info: "Eine Meinung belegt nichts."

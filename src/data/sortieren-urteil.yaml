@@ -38,3 +38,23 @@
         hinweis: "Gibt es schon Belege?",
         grenzfall: "Ein Gerücht kann stimmen. Solange kein Beleg da ist, ist es offen.",
       }
+    - {
+        id: mensa,
+        text: "Das Essen kostet ab Montag 5 €. Der Aushang der Mensa nennt 4,20 €.",
+        fach: falsch,
+        hinweis: "Gibt es einen Beleg dagegen?",
+      }
+    - {
+        id: buecherei,
+        text: "Angeblich zieht die Bücherei um. Auf Nachfrage hat sie noch nicht geantwortet.",
+        fach: offen,
+        hinweis: "Gibt es schon einen Beleg?",
+      }
+    - {
+        id: witz,
+        text: "Ein Witzkonto meldet den Rücktritt des Bürgermeisters. Sonst steht nirgends etwas.",
+        fach: offen,
+        hinweis: "Spricht etwas dagegen, oder fehlt nur ein Beleg?",
+        grenzfall: "Eine schlechte Quelle heißt noch nicht falsch.",
+      }
+    - { id: plan, text: "Der neue Stundenplan ist ungerecht.", fach: meinung, hinweis: "Kann man das messen?" }

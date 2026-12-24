@@ -16,7 +16,7 @@
   vage: "Das haben alle schon gehört."
   fachName: Kira Holm
   fachName2: Sami Beck
-  fachRolle: Sprecherin beim Schulamt
+  fachRolle: arbeitet in der Pressestelle beim Schulamt
   ohneName: Ben Kluge
   ohneName2: Ida Fröhlich
   ohneRolle: verkauft Ventilatoren
@@ -38,10 +38,10 @@
   vage: "Angler sagen das."
   fachName: Mira Sauer
   fachName2: Theo Lang
-  fachRolle: Gewässerwartin im Angelverein
+  fachRolle: betreut die Gewässer im Angelverein
   ohneName: Jonas Pohl
   ohneName2: Lea Stern
-  ohneRolle: Betreiber einer Eisdiele am See
+  ohneRolle: führt eine Eisdiele am See
   fachGrund: "Wer die Gewässer des Vereins betreut, kennt die Fänge und misst nach."
   ohneGrund: "Eine Eisdiele am See macht niemanden zum Fachmann für Fische."
 - id: socken
@@ -82,7 +82,7 @@
   vage: "Viele sagen das im Chat."
   fachName: Deniz Arik
   fachName2: Hanna Vogt
-  fachRolle: Planerin bei den Verkehrsbetrieben
+  fachRolle: plant die Buslinien bei den Verkehrsbetrieben
   ohneName: Mats Krüger
   ohneName2: Ella Frost
   ohneRolle: führt einen Fahrradladen

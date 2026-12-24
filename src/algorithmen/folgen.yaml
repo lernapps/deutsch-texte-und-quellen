@@ -22,6 +22,12 @@ blocks:
           - [passende Treffer schneller finden, immer mehr vom Gleichen]
           - ["neue Dinge entdecken, die zu dir passen", man bleibt länger als geplant]
           - [weniger Unpassendes, andere Sichtweisen kommen seltener vor]
+      - type: note
+        title: Das kannst du tun
+        blocks:
+          - type: text
+            text: |
+              Selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine Zeitgrenze setzen.
       - type: definition
         term: Personalisierung
         explanation: |
@@ -37,15 +43,40 @@ blocks:
     id: uebung
     title: Üben
     blocks:
-      - type: matching
+      - type: single-choice
         id: vor-nachteil
-        text: Ordne jedem Beispiel zu, was es ist.
-        pairs:
-          - { left: "Ich finde schneller Videos zu meinem Hobby", right: "ein Vorteil" }
-          - { left: "Ich sehe fast nur noch eine Meinung", right: "ein Nachteil" }
-          - { left: "Ich suche selbst eine zweite Quelle", right: "etwas, das ich tun kann" }
-        distractors: ["ein Beweis für die Filterblase"]
-        explanation: Vorteil, Nachteil und eigenes Handeln gehören zum Abwägen dazu.
+        text: "Lenas Feed zeigt seit Wochen nur Beiträge gegen Windräder. Sie schreibt ein Referat über Windkraft. Was ist das Problem, und was hilft?"
+        options:
+          - text: "Kein Problem, denn der Feed zeigt das Wichtigste"
+            correct: false
+            info: "Er zeigt, worauf Lena reagiert hat."
+          - text: "Andere Sichten fehlen: Sie sucht selbst eine zweite Quelle"
+            correct: true
+            info: "So kommt sie an andere Argumente."
+          - text: "Der Feed lügt, deshalb löscht sie am besten die App"
+            correct: false
+            info: "Einseitig heißt nicht gelogen."
+          - text: "Sie likt noch viel mehr Beiträge, dann wird die Auswahl ausgewogener"
+            correct: false
+            info: "Damit verstärkt sie das, was schon kommt."
+        explanation: "Was der Feed auswählt, ist nicht alles, was es gibt."
+      - type: single-choice
+        id: gegensteuern
+        text: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
+        options:
+          - text: Selbst gezielt eine andere, verlässliche Quelle aufsuchen.
+            correct: true
+            info: Du entscheidest dann selbst, was du liest.
+          - text: Den Feed neu laden und alles noch einmal in Ruhe durchsehen.
+            correct: false
+            info: Die Punkte bleiben gleich, also auch die Auswahl.
+          - text: Nur noch ansehen, was Freunde mit dir teilen.
+            correct: false
+            info: Freunde sehen die Dinge oft ähnlich.
+          - text: Die App löschen und gar nichts mehr dazu lesen.
+            correct: false
+            info: Dein Bild wird dadurch nicht breiter.
+        explanation: Wer selbst sucht, verlässt die Auswahl des Feeds.
       - type: single-choice
         id: blase-bewiesen
         text: "Kim behauptet: „Ich sehe nur noch Skatevideos. Also ist bewiesen, dass alle in einer Filterblase leben.“ Was ist daran falsch?"
@@ -63,23 +94,6 @@ blocks:
             correct: false
             info: "Auch das ist nicht belegt."
         explanation: "Starke Behauptungen brauchen mehr als eine eigene Beobachtung."
-      - type: single-choice
-        id: gegensteuern
-        text: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
-        options:
-          - text: Selbst gezielt eine andere, verlässliche Quelle aufsuchen.
-            correct: true
-            info: Du entscheidest dann selbst, was du liest.
-          - text: Mehr Beiträge derselben Art liken und so weiterschauen.
-            correct: false
-            info: Damit verstärkst du das, was schon kommt.
-          - text: Die App öfter am Abend öffnen und länger dabeibleiben.
-            correct: false
-            info: Mehr Zeit liefert mehr Signale in dieselbe Richtung.
-          - text: Alle Beiträge mit anderer Meinung sofort wegwischen.
-            correct: false
-            info: Dann kommen andere Sichten noch seltener.
-        explanation: Wer selbst sucht, verlässt die Auswahl des Feeds.
       - type: open-task
         id: erklaeren-und-abwaegen
         task: |
@@ -133,6 +147,7 @@ blocks:
             source: /algorithmen/feed/#regel
         solution: |
           Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis
-          10 Stunden (vgl. Z. 14 f.). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“
-          (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. 2026. Die Behauptung ist falsch,
-          denn die Empfehlung liegt deutlich höher. Wer solche Beiträge ansieht oder liket, gibt dem Thema Punkte.
+          10 Stunden (vgl. Z. 12–14). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“
+          (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen
+          (Abruf: Tag, an dem du liest). Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche
+          Beiträge ansieht oder likt, gibt dem Thema Punkte.
