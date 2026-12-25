@@ -1,0 +1,158 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "exzerpieren/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/markieren-und-gliedern"
+    },
+    {
+      "path": "exzerpieren/frage-und-stellen/",
+      "title": "Erst die Frage, dann die Stellen",
+      "competencies": [
+        "exzerpt"
+      ]
+    },
+    {
+      "path": "exzerpieren/woertlich-oder-eigen/",
+      "title": "Wörtlich, sinngemäß oder dein Gedanke",
+      "competencies": [
+        "exzerpt"
+      ]
+    },
+    {
+      "path": "zusammenfassen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": [
+        "deutsch/inhaltsangabe",
+        "deutsch/sachtext-aufbau"
+      ]
+    },
+    {
+      "path": "zusammenfassen/basissatz/",
+      "title": "Der Basissatz",
+      "competencies": [
+        "sachtext-zusammenfassen"
+      ]
+    },
+    {
+      "path": "zusammenfassen/kernaussagen/",
+      "title": "Kernaussagen finden",
+      "competencies": [
+        "sachtext-zusammenfassen"
+      ]
+    },
+    {
+      "path": "zusammenfassen/eigene-worte/",
+      "title": "In eigenen Worten",
+      "competencies": [
+        "sachtext-zusammenfassen"
+      ]
+    },
+    {
+      "path": "zitieren/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/textbelege-angeben"
+    },
+    {
+      "path": "zitieren/belegen/",
+      "title": "Belegen mit Zitat",
+      "competencies": [
+        "zitieren"
+      ]
+    },
+    {
+      "path": "zitieren/anpassen/",
+      "title": "Zitate anpassen",
+      "competencies": [
+        "zitieren"
+      ]
+    },
+    {
+      "path": "zitieren/fehler-finden/",
+      "title": "Fehler im Zitat finden",
+      "competencies": [
+        "zitieren"
+      ]
+    },
+    {
+      "path": "quellen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": "deutsch/recherchieren"
+    },
+    {
+      "path": "quellen/angabe-bauen/",
+      "title": "So baust du eine Quellenangabe",
+      "competencies": [
+        "quellen-angeben"
+      ]
+    },
+    {
+      "path": "quellen/finden-und-ordnen/",
+      "title": "Liste führen und prüfen",
+      "competencies": [
+        "quellen-angeben"
+      ]
+    },
+    {
+      "path": "falschmeldungen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": [
+        "deutsch/quellen-pruefen",
+        "deutsch/nachricht-und-kommentar"
+      ]
+    },
+    {
+      "path": "falschmeldungen/warnzeichen/",
+      "title": "Die vier Fragen an eine Meldung",
+      "competencies": [
+        "falschmeldungen-erkennen"
+      ]
+    },
+    {
+      "path": "falschmeldungen/querlesen-und-bild/",
+      "title": "Querlesen und Bilder prüfen",
+      "competencies": [
+        "falschmeldungen-erkennen"
+      ]
+    },
+    {
+      "path": "falschmeldungen/falsch-meinung-unbestaetigt/",
+      "title": "Falsch, Meinung oder unbestätigt",
+      "competencies": [
+        "falschmeldungen-erkennen"
+      ]
+    },
+    {
+      "path": "algorithmen/das-brauchst-du/",
+      "title": "Das brauchst du",
+      "recap": [
+        "deutsch/privatsphaere-im-netz",
+        "deutsch/recherchieren"
+      ]
+    },
+    {
+      "path": "algorithmen/feed/",
+      "title": "Wie ein Feed auswählt",
+      "competencies": [
+        "algorithmen-und-soziale-medien"
+      ]
+    },
+    {
+      "path": "algorithmen/profil-und-werbung/",
+      "title": "Profil und Werbung",
+      "competencies": [
+        "algorithmen-und-soziale-medien"
+      ]
+    },
+    {
+      "path": "algorithmen/folgen/",
+      "title": "Folgen abwägen",
+      "competencies": [
+        "algorithmen-und-soziale-medien"
+      ]
+    }
+  ]
+}
