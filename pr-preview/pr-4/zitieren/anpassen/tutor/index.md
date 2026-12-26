@@ -64,7 +64,7 @@ zitierten Satz selbst ein **Zitat**, bekommt es halbe Anführungszeichen ‚…�
 
 **Beispiel: Am Bienentext**
 
-„Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22).
+„Für seine Arbeit erhielt er […] gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis“ (Z. 20–22).
 „Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
 
 ### Kürzen und ergänzen
@@ -77,7 +77,7 @@ zitierten Satz selbst ein **Zitat**, bekommt es halbe Anführungszeichen ‚…�
 
 ### Aufgabe sinn-aendern
 
-- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?
+- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Der Sinn ist verändert, denn die Bedingung fehlt – Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger.
@@ -123,6 +123,6 @@ zitierten Satz selbst ein **Zitat**, bekommt es halbe Anführungszeichen ‚…�
   - Nr. 1: Zitiere „Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe.“ ohne die Wörter „auf der senkrechten Wabe“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen […]“ (Z. 4 f.)
   - Nr. 2: Zitiere „Liegt das Futter nah, tanzt sie einen Rundtanz.“ und ergänze nach „sie“ in eckigen Klammern: die Sammlerin. Gib die Zeile an. → Lösung: „Liegt das Futter nah, tanzt sie [die Sammlerin] einen Rundtanz“ (Z. 6 f.)
   - Nr. 3: Zitiere „Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume.“ ohne die Wörter „von Blüte zu Blüte“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Beim Sammeln tragen sie Pollen […] und bestäuben so viele Obstbäume“ (Z. 24 f.)
-  - Nr. 4: Zitiere „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“ ohne die Wörter „gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22)
+  - Nr. 4: Zitiere „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“ ohne die Wörter „1973“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Für seine Arbeit erhielt er […] gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis“ (Z. 20–22)
   - Nr. 5: Zitiere die ganze Stelle mit Zeilenangabe. Sie enthält selbst ein Zitat: Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. → Lösung: „Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20)
   - Nr. 6: Zitiere „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“ und ergänze nach „sie“ in eckigen Klammern: die Biene. Gib die Zeile an. → Lösung: „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie [die Biene]“ (Z. 15 f.)

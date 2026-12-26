@@ -93,7 +93,7 @@ hilft derselbe Satz nicht, denn er nennt keine Menge. Ein Wort aus deiner Frage 
 
 - Aufgabe: Drei Leute lesen den Text mit je einer Frage. Welchen Satz schreibt jede Person heraus?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Warum wird man im Jugendalter erst spät müde? – „Im Jugendalter geht sie am spätesten“; Wie nennt man den Unterschied der Schlafzeiten? – Fachleute nennen das „sozialen Jetlag“; Was weiß man noch nicht sicher? – „Ob das hilft, wird in Studien untersucht“
+- Lösung: Warum wird man im Jugendalter erst spät müde? – „Im Jugendalter geht sie am spätesten“; Wie nennt man den Unterschied der Schlafzeiten? – Fachleute nennen das ‚sozialen Jetlag‘; Was weiß man noch nicht sicher? – „Ob das hilft, wird in Studien untersucht“
 - Erklärung: Zu jeder Frage passt nur der Satz, der sie beantwortet, nicht jeder Satz zum Thema.
 - Link: [../?via=tutor#fragen-zuordnen](../?via=tutor#fragen-zuordnen)
 

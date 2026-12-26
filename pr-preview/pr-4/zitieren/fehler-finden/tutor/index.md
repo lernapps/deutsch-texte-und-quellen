@@ -186,7 +186,9 @@ weiter.
 - Aufgabe: Ben schreibt am Bienenreferat und schickt dir einen Absatz: „Schau mal drüber, bevor ich abgebe!“ Schreib ihm zurück: Welche Sätze kann er so lassen, welche nicht, warum, und wie es richtig heißt.
 - Material:
   - > (1) Für nahes Futter hat die Biene eine eigene Tanzform, dann „tanzt sie einen Rundtanz“ (Z. 6 f.).
+  - >
   - > (2) Dieser Rundtanz zeigt auch den Weg, denn er „steht für die Richtung zum Ziel“ (Z. 11 f.).
+  - >
   - > (3) Außerdem gilt: „Je weiter das Ziel ist, desto länger wackelt sie“ (Z. 15 f.).
   - >
   - > – ausgedachter Absatz eines Mitschülers, Übungsmaterial dieser App, 2026
@@ -209,6 +211,6 @@ weiter.
   - P2 (Inhalt) Satz 2 ist richtig abgeschrieben, aber falsch zugeordnet: Die Stelle spricht vom geraden Lauf beim Schwänzeltanz, nicht vom Rundtanz. Quelle: [/zitieren/fehler-finden/#regel](../../../zitieren/fehler-finden/#regel)
   - P3 (Inhalt) Satz 3 gibt den Wortlaut falsch wieder: Im Text steht „desto länger dauert das Wackeln“. Quelle: [/zitieren/fehler-finden/#regel](../../../zitieren/fehler-finden/#regel)
   - P4 (Inhalt) Ich habe zu Satz 2 und 3 eine Fassung vorgeschlagen, die zum Text passt, mit Zeile. Quelle: [/zitieren/anpassen/#regel](../../../zitieren/anpassen/#regel)
-- Musterantwort: Hallo Ben, Satz 1 passt. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür nicht. Schreib also: Beim Schwänzeltanz „steht für die Richtung zum Ziel“ (Z. 11 f.) der gerade Lauf. Satz 3 steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.).
+- Musterantwort: Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür nicht. Schreib also: Beim Schwänzeltanz „steht für die Richtung zum Ziel“ (Z. 11 f.) der gerade Lauf. Satz 3 steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#absatz-schreiben](../?via=tutor#absatz-schreiben)

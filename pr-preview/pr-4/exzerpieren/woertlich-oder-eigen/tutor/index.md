@@ -67,9 +67,13 @@ worauf die Zeilen antworten und wo sie stehen.
 **Beispiel: Ein kurzes Exzerpt**
 
 **Frage:** Warum sind Jugendliche morgens müde?
+
 **Quelle:** „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
+
 „Im Jugendalter geht sie am spätesten“ (Z. 7).
+
 Die innere Uhr lässt Jugendliche also erst spät müde werden (vgl. Z. 7 f.).
+
 Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
 
 ### Prüfen, planen, selbst exzerpieren
@@ -109,7 +113,7 @@ Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrp
   - ✓ sagen, aus welchem Text es stammt, und es belegen – Dafür fehlt die Quelle oben auf dem Blatt.
   - ✗ die Zeile wiederfinden, wenn du den Text noch hast – Die Zeile steht dabei.
 - Lösung: sagen, aus welchem Text es stammt, und es belegen
-- Erklärung: Frage, Quelle und Datum stehen oben, darunter die Stellen mit Zeile.
+- Erklärung: Frage und Quelle stehen oben, darunter die Stellen mit Zeile.
 - Link: [../?via=tutor#was-gehoert-oben](../?via=tutor#was-gehoert-oben)
 
 ### Aufgabe notizen-sortieren
@@ -154,7 +158,7 @@ Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrp
   - ✓ „Jugendliche brauchen sehr viel Schlaf“ (Z. 11) – Falsch: In Anführungszeichen steht nicht der Wortlaut des Textes.
   - ✓ Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.) – Falsch: Ein eigener Gedanke wird als Textstelle ausgegeben.
   - ✗ „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.) – Richtig: Wortlaut, Zeichen und Zeile stimmen.
-  - ✓ Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.) – Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen.
+  - ✓ Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.) – Falsch: Wörtlich übernommen, das braucht Anführungszeichen.
 - Lösung: „Jugendliche brauchen sehr viel Schlaf“ (Z. 11); Am Wochenende schlafe ich auch immer bis elf (vgl. Z. 15 f.); Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)
 - Erklärung: Vergleiche jeden Eintrag mit dem Text.
 - Link: [../?via=tutor#eintraege-pruefen](../?via=tutor#eintraege-pruefen)
@@ -224,6 +228,6 @@ Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrp
   - P2 (Inhalt) Dafür spricht: Die innere Uhr macht Jugendliche erst spät müde, die Schule beginnt trotzdem früh (Z. 7–10). Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
   - P3 (Inhalt) Dafür spricht: Jugendliche brauchen viel Schlaf, und an Schultagen bekommen viele zu wenig (Z. 11–16). Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
   - P4 (Inhalt) Offen ist: Ob ein späterer Beginn hilft, wird erst untersucht (Z. 24). Aylin darf nicht sagen, es sei bewiesen. Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
-- Musterantwort: Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen? Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026. „Im Jugendalter geht sie am spätesten“ (Z. 7), gemeint ist die innere Uhr. „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.). Jugendliche brauchen viel Schlaf, kommen an Schultagen aber oft zu kurz (vgl. Z. 11–16). „Ob das hilft, wird in Studien untersucht“ (Z. 24). Mein Gedanke: Aylin sollte vorschlagen, es zu erproben, und nicht versprechen, dass es wirkt.
+- Musterantwort: Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen? Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026. Die innere Uhr geht im Jugendalter am spätesten (vgl. Z. 7). „Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“ (Z. 8–10). Jugendliche brauchen viel Schlaf, kommen an Schultagen aber oft zu kurz (vgl. Z. 11–16). „Ob das hilft, wird in Studien untersucht“ (Z. 24). Mein Gedanke: Aylin sollte vorschlagen, es zu erproben, und nicht versprechen, dass es wirkt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#exzerpt-schreiben](../?via=tutor#exzerpt-schreiben)
