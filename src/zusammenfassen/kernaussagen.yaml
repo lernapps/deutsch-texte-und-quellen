@@ -65,7 +65,7 @@ blocks:
                 ]
               - ["B", "Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib."]
         options:
-          - text: "noch mehr Namen und Jahreszahlen"
+          - text: "noch mehr Namen, Jahreszahlen und Preise"
             correct: false
             info: "B hat schon zu viele Einzelheiten."
           - text: "eine Aussage, was der Tanz bedeutet"

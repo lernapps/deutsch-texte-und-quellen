@@ -20,7 +20,7 @@ blocks:
         id: vermutung-sicher
         text: "Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?"
         options:
-          - text: "Der Dienst weiß, dass in deiner Familie ein Baby da ist"
+          - text: "Der Dienst weiß nun, dass in deiner Familie ein Baby da ist"
             correct: false
             info: "Er kennt nur deine Suchbegriffe."
           - text: "Der Dienst vermutet ein Interesse und liegt hier daneben"

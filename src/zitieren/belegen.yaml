@@ -32,7 +32,7 @@ blocks:
           - text: "Sicher wissen, dass Bienen wirklich so tanzen."
             correct: false
             info: "Ein Zitat zeigt, was im Text steht. Ob der Text recht hat, ist eine zweite Frage."
-          - text: "Erkennen, was du selbst vom Tanz der Bienen hältst."
+          - text: "Herausfinden, was du selbst vom Tanz der Bienen eigentlich hältst."
             correct: false
             info: "Keiner der beiden Sätze sagt deine Meinung."
           - text: "Die Stelle aufschlagen und Wort für Wort vergleichen."
