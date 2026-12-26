@@ -23,7 +23,7 @@ blocks:
         text: "Deine Mitschülerin will nachprüfen, was du sagst. Was kann sie nur mit Beleg B tun?"
         material:
           - type: table
-            caption: Zwei Sätze aus dem Referat (ausgedacht)
+            caption: Zwei Sätze aus dem Referat zum Text „Wie Bienen den Weg beschreiben“ (ausgedacht)
             header: [Beleg, Satz im Referat]
             rows:
               - ["A", "Im Bienentext steht auch irgendwo, dass die Biene tanzt."]

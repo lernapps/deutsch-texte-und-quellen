@@ -126,9 +126,9 @@ Muster des Leitfadens und vorhandene Komponenten, unverändert. Neu ist nur der 
 - [x] Kapitel Algorithmen umbauen (Anschluss, Fund, Erklärung, offene Aufgabe)
 <!-- tasks: slices (6 added): one per competency, as written in Plan -->
 - [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).

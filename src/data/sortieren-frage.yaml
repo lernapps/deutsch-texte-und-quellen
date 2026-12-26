@@ -70,10 +70,10 @@
       }
     - {
         id: jetlag,
-        text: "Dann liegen die Schlafzeiten an freien Tagen ganz anders als an Schultagen.",
+        text: "Nach dem Nachholen liegen die Schlafzeiten an freien Tagen ganz anders als an Schultagen.",
         fach: ja,
         hinweis: "Ist das eine Folge von zu wenig Schlaf?",
-        grenzfall: "„Dann“ verweist auf das Nachholen: Es ist eine Folge des Schlafmangels.",
+        grenzfall: "Das Nachholen verschiebt die Zeiten: Auch das ist eine Folge des Schlafmangels.",
       }
     - {
         id: spaet,

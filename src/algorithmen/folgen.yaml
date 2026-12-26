@@ -126,8 +126,8 @@ blocks:
         task: |
           Zum Schluss alles zusammen. Im Klassenchat steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist
           bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben. Antworte in fünf bis sieben Sätzen: dein Urteil mit
-          Begründung, ein wörtliches Zitat mit Zeile, die Quellenangabe und warum manche solche Beiträge immer wieder
-          sehen. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse
+          Begründung, ein wörtliches Zitat mit Zeile und die Quellenangabe. Der Satz stammt aus einem Video: Erkläre
+          auch, warum jemand, der solche Videos ansieht, immer mehr davon sieht. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse
           lernapps.net/deutsch-texte-und-quellen, Abruf: heute.
         material:
           - type: table
@@ -147,11 +147,11 @@ blocks:
             source: /zitieren/belegen/#regel
           - text: "Meine Quellenangabe nennt Urheber, Titel, Adresse und den Tag des Abrufs."
             source: /quellen/angabe-bauen/#regel
-          - text: "Ich erkläre, dass Ansehen und Liken solcher Beiträge dem Thema Punkte gibt, sodass mehr davon kommt."
+          - text: "Ich erkläre, dass Ansehen und Liken Signale sind, nach denen ein Feed mehr solche Videos zeigt."
             source: /algorithmen/feed/#regel
         solution: |
           Das stimmt nicht. „Eine Gruppe von Fachleuten aus der Schlafmedizin empfiehlt für das Alter von 13 bis 18
           Jahren 8 bis 10 Stunden in 24 Stunden“ (Z. 12–14). Fünf Stunden liegen weit darunter, und dass drei „Stimmt!“
           schreiben, beweist nichts. Quelle: Text für diese App: Warum Jugendliche morgens müde sind.
           lernapps.net/deutsch-texte-und-quellen (Abruf: 14.12.2026). Wer solche Beiträge ansieht oder
-          likt, gibt dem Thema Punkte und bekommt mehr davon gezeigt.
+          likt, gibt dem Feed Signale und bekommt mehr davon gezeigt. (Beim Abruf steht bei dir das heutige Datum.)

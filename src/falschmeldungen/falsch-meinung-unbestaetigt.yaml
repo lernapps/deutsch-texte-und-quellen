@@ -44,7 +44,7 @@ blocks:
 
           Eine Nachricht kann alles zugleich enthalten. Deshalb teilst du sie in ihre Behauptungen und urteilst über
           jede für sich. Trenne dabei: „verlässlich“ sagst du über eine **Quelle**, „falsch“ oder „unbestätigt“ über
-          eine **Behauptung**. Auch eine wenig verlässliche Quelle kann recht haben.
+          eine **Behauptung**. Auch eine Quelle, die nicht verlässlich ist, kann recht haben.
 
           **Merke: Urteile über jede Behauptung einzeln und nur so sicher, wie deine Belege sind.**
   - type: section
@@ -85,7 +85,7 @@ blocks:
           - text: "Die Behauptung ist falsch, weil das Konto nicht verlässlich ist"
             correct: false
             info: "Eine schwache Quelle kann recht haben."
-          - text: "Die Quelle ist wenig verlässlich, die Behauptung stimmt trotzdem"
+          - text: "Die Quelle ist nicht verlässlich, die Behauptung stimmt trotzdem"
             correct: true
             info: "Die Schulseite belegt die Behauptung, nicht die Quelle."
           - text: "Die Quelle ist verlässlich, weil die Behauptung stimmt"

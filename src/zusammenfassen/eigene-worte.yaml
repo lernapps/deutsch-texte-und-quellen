@@ -43,7 +43,8 @@ blocks:
 
           Deine Sätze folgen der Reihenfolge des Textes: erst der Basissatz, dann die Kernaussagen. Sie stehen im
           **Präsens** („Der Text erklärt …“), denn den Text kann man jetzt lesen. Deine Meinung bleibt draußen, denn
-          wer dich fragt, will wissen, was im Text steht.
+          wer dich fragt, will wissen, was im Text steht. Zeilenangaben brauchst du
+          anders als im Exzerpt nicht, denn du gibst den ganzen Text wieder und nennst ihn im Basissatz.
 
           **Merke: Lies die Stelle, decke sie ab und sag sie neu.**
   - type: section
@@ -111,17 +112,18 @@ blocks:
             source: eigener Text nach Paruthi u. a. 2016 und Ghotbi u. a. 2024
             licence: CC-BY-4.0
         points:
-          - text: "Mein erster Satz nennt Sachtext, Titel, Verfasser („Text für diese App“), Jahr und als Thema, warum Jugendliche morgens müde sind."
+          - text: "Mein erster Satz nennt Sachtext, Titel, als Verfasser, was beim Text steht („Text für diese App“), Jahr und als Thema, warum Jugendliche morgens müde sind."
             source: /zusammenfassen/basissatz/#regel
           - text: "Ich nenne den Grund: Die innere Uhr macht erst spät müde, die Schule beginnt trotzdem früh."
             source: /zusammenfassen/kernaussagen/#regel
-          - text: "Ich nenne die Folge: An Schultagen fehlt oft Schlaf, am Wochenende liegen die Schlafzeiten ganz anders."
+          - text: "Ich nenne die Folge: Wer an Schultagen zu wenig schläft, holt das oft am Wochenende nach, die Schlafzeiten liegen dann ganz anders."
             source: /zusammenfassen/kernaussagen/#regel
           - text: "Ich sage, dass manche Schulen später beginnen und dass noch untersucht wird, ob das hilft."
             source: /zusammenfassen/eigene-worte/#regel
+          - { text: "Ich schreibe im Präsens, in eigenen Worten und ohne meine Meinung.", kind: form }
         solution: |
           In dem Sachtext „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)
           geht es darum, warum viele Jugendliche morgens schwer aus dem Bett kommen. Ein Grund ist die innere Uhr: Im
           Jugendalter werden viele erst spät müde, die Schule fängt aber früh an. Weil Jugendliche viel Schlaf brauchen,
-          fehlt ihnen dann an Schultagen oft etwas, und am Wochenende schlafen sie zu ganz anderen Zeiten. Manche Schulen
+          holt, wer unter der Woche zu wenig schläft, den Schlaf oft am Wochenende nach, und die Schlafzeiten verschieben sich. Manche Schulen
           fangen deshalb später an; ob das nützt, wird noch untersucht.

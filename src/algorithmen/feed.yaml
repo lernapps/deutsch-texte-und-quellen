@@ -42,8 +42,8 @@ blocks:
           Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
       - type: text
         text: |
-          Mira hat der App also doch etwas verraten, nämlich beim Zuschauen. Ein Algorithmus zählt solche **Signale**
-          und wählt danach aus. Echte Plattformen nutzen viele Signale und sagen nicht, wie sie rechnen. Damit du es
+          Mira hat der App also doch etwas verraten, nämlich beim Zuschauen. Ein Algorithmus zählt solche **Signale**,
+          messbare Spuren deines Verhaltens, und wählt danach aus. Echte Plattformen nutzen viele Signale und sagen nicht, wie sie rechnen. Damit du es
           nachvollziehen kannst, hat der Feed in dieser App eine offene Regel mit drei Reaktionen.
 
           Jede Reaktion gibt oder nimmt einem Thema Punkte. Die Punkte aller Themen zusammen sind das Ganze: Hat ein
@@ -86,7 +86,7 @@ blocks:
           - text: Alle Themen bekommen gleich viele Punkte dazu.
             correct: false
             info: Punkte gibt es nur für das Thema, auf das du reagierst.
-        explanation: Auch Verweildauer ist ein Signal.
+        explanation: Auch wie lange du zuschaust, zählt.
       - type: number
         id: punkte-rechnen
         text: |

@@ -149,7 +149,9 @@ blocks:
         explanation: "Vergleiche jeden Eintrag mit dem Text."
       - type: text
         text: |
-          Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrplan, den du vom Schreiben kennst.
+          Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher. Wer schreibt, klärt zuerst den **Anlass** (warum?), den
+          **Adressaten** (für wen?) und die **Schreibform** (was für ein Text?) und geht dann vier Schritte: Ziel, Plan,
+          Schreiben, Überarbeiten. Das heißt Schreibfahrplan.
       - type: vue-component
         id: fahrplan-exzerpt
         component: Schreibfahrplan
@@ -213,10 +215,14 @@ blocks:
             source: /exzerpieren/woertlich-oder-eigen/#regel
           - text: "Dafür spricht: Die innere Uhr macht Jugendliche erst spät müde, die Schule beginnt trotzdem früh (Z. 7–10)."
             source: /exzerpieren/frage-und-stellen/#regel
-          - text: "Dafür spricht: Jugendliche brauchen viel Schlaf, und an Schultagen bekommen viele zu wenig (Z. 11–16)."
+          - text: "Dafür spricht: Jugendliche brauchen viel Schlaf, und wer an Schultagen zu wenig bekommt, holt ihn oft am Wochenende nach (Z. 11–16)."
             source: /exzerpieren/frage-und-stellen/#regel
           - text: "Offen ist: Ob ein späterer Beginn hilft, wird erst untersucht (Z. 24). Aylin darf nicht sagen, es sei bewiesen."
             source: /exzerpieren/frage-und-stellen/#regel
+          - {
+              text: "Wörtliches steht in „…“, Sinngemäßes hat „vgl.“, mein Gedanke ist als solcher gekennzeichnet, jede Stelle hat eine Zeile.",
+              kind: form,
+            }
         solution: |
           Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen?
 
@@ -226,7 +232,7 @@ blocks:
 
           „Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“ (Z. 8–10).
 
-          Jugendliche brauchen viel Schlaf, kommen an Schultagen aber oft zu kurz (vgl. Z. 11–16).
+          Jugendliche brauchen viel Schlaf; wer an Schultagen zu wenig bekommt, holt ihn oft am Wochenende nach (vgl. Z. 11–16).
 
           „Ob das hilft, wird in Studien untersucht“ (Z. 24).
 

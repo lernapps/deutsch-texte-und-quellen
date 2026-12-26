@@ -54,7 +54,7 @@ blocks:
     blocks:
       - type: single-choice
         id: weglassen
-        text: "Vier Stellen aus dem Bienentext. Welche kannst du streichen, und man versteht den Code trotzdem?"
+        text: "Vier Stellen aus einem Text darüber, wie Bienen mit Tänzen den Weg zu Futter zeigen. Welche kannst du streichen, und man versteht die Tänze trotzdem?"
         options:
           - text: "„Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“"
             correct: false
@@ -65,7 +65,7 @@ blocks:
           - text: "„Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“"
             correct: false
             info: "Das ist die Regel für die Entfernung."
-          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz. […] Bei weiteren Zielen tanzt sie den Schwänzeltanz.“"
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz.“ und „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“"
             correct: false
             info: "Das sagt, wann welcher Tanz kommt, also gehört es hinein."
         explanation: "Beispiele zeigen eine Regel nur. Die Regel bleibt."
