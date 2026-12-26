@@ -111,7 +111,7 @@ Die Regel dieses Feeds (Start 2 Punkte je Thema, nie unter 1):
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Thema Tiere bekommt trotzdem Punkte und kommt öfter. – Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.
   - ✗ Nichts, weil ohne Likes gar nichts gezählt wird. – Die Regel zählt auch das Ansehen.
-  - ✗ Das Thema Tiere verschwindet, weil du nichts bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
+  - ✗ Das Thema Tiere verschwindet, weil du nichts davon bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
   - ✗ Alle Themen bekommen gleich viele Punkte dazu. – Punkte gibt es nur für das Thema, auf das du reagierst.
 - Lösung: Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.
 - Erklärung: Auch wie lange du zuschaust, zählt.

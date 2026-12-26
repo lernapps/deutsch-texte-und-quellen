@@ -78,7 +78,7 @@ diese Wörter ist trotzdem nicht automatisch neutral.
 - Aufgabe: Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Dienst weiß, dass in deiner Familie ein Baby da ist – Er kennt nur deine Suchbegriffe.
+  - ✗ Der Dienst weiß nun, dass in deiner Familie ein Baby da ist – Er kennt nur deine Suchbegriffe.
   - ✓ Der Dienst vermutet ein Interesse und liegt hier daneben – Vermutungen aus Spuren können falsch sein.
   - ✗ Werbung hat mit deiner Suche gar nichts zu tun – Suchbegriffe sind ein Signal.
   - ✗ Was der Dienst vermutet, ist damit auch bewiesen – Dieses Beispiel zeigt das Gegenteil.

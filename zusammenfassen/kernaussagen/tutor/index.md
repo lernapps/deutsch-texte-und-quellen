@@ -77,7 +77,7 @@ gehört deshalb nie hinein.
 - Aufgabe: Zwei Leute haben den Text über die Bienen kurz zusammengefasst. Was fehlt Fassung B?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ noch mehr Namen und Jahreszahlen – B hat schon zu viele Einzelheiten.
+  - ✗ noch mehr Namen, Jahreszahlen und Preise – B hat schon zu viele Einzelheiten.
   - ✓ eine Aussage, was der Tanz bedeutet – Ohne sie weiß man nicht, wozu die Bienen tanzen.
   - ✗ eine eigene Meinung zum Tanz – Meinung gehört nicht hinein.
   - ✗ eine wörtliche Stelle aus dem Text – Eine Zusammenfassung steht in eigenen Worten.

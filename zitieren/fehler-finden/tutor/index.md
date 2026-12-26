@@ -102,7 +102,7 @@ spricht, und dann, was dein Satz behauptet.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ohne Anführungszeichen und mit „vgl.“ vor der Zeile – Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an.
-  - ✗ Mit Anführungszeichen, aber ohne Zeilenangabe – Der Wortlaut stimmt trotzdem nicht.
+  - ✗ Mit Anführungszeichen, aber ohne jede Zeilenangabe dahinter – Der Wortlaut stimmt trotzdem nicht.
   - ✗ Mit halben Anführungszeichen um dieselben Wörter – Halbe Zeichen stehen für ein Zitat im Zitat.
   - ✗ Mit […] am Anfang und am Ende des Satzes – […] kennzeichnet Auslassungen aus einem echten Zitat.
 - Lösung: Ohne Anführungszeichen und mit „vgl.“ vor der Zeile

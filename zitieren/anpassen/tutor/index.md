@@ -104,7 +104,7 @@ zitierten Satz selbst ein **Zitat**, bekommt es halbe Anführungszeichen ‚…�
   - ✗ „Läuft die Biene auf der Wabe […], heißt das: Fliegt in Richtung der Sonne“ – Die Bedingung „senkrecht nach oben“ fehlt. Jetzt gilt es für jeden Lauf.
   - ✓ „Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“ – Nur „auf der Wabe“ fehlt, gekennzeichnet, der Sinn bleibt.
   - ✗ „Läuft die Biene senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“ – Die Auslassung ist nicht gekennzeichnet.
-  - ✗ „Läuft die Biene nach oben, [fliegt sie] in Richtung der Sonne“ – Wörter wurden ersetzt und fehlen ohne […]. Außerdem fliegt nicht diese Biene.
+  - ✗ „Läuft die Biene auf der Wabe senkrecht nach oben, [fliegt sie] in Richtung der Sonne“ – [fliegt sie] ersetzt Wörter und ändert den Sinn: Der Lauf sagt den anderen, wohin sie fliegen sollen.
 - Lösung: „Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“
 - Erklärung: Eine Kürzung ist nur in Ordnung, wenn man das Gleiche versteht wie beim Original.
 - Link: [../?via=tutor#sinn-waehlen](../?via=tutor#sinn-waehlen)

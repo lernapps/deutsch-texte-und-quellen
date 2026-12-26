@@ -87,7 +87,7 @@ So sieht die Zeilenangabe in dieser App aus (Schulen nutzen leicht abweichende F
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sicher wissen, dass Bienen wirklich so tanzen. – Ein Zitat zeigt, was im Text steht. Ob der Text recht hat, ist eine zweite Frage.
-  - ✗ Erkennen, was du selbst vom Tanz der Bienen hältst. – Keiner der beiden Sätze sagt deine Meinung.
+  - ✗ Herausfinden, was du selbst vom Tanz der Bienen eigentlich hältst. – Keiner der beiden Sätze sagt deine Meinung.
   - ✓ Die Stelle aufschlagen und Wort für Wort vergleichen. – B nennt die Zeilen und die genauen Wörter.
   - ✗ Den ganzen Text weglassen und trotzdem mitreden. – Zum Nachprüfen braucht sie den Text.
 - Lösung: Die Stelle aufschlagen und Wort für Wort vergleichen.
