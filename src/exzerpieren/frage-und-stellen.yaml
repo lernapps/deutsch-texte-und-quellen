@@ -8,43 +8,107 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du schreibst ein Referat: **„Warum sind Jugendliche morgens müde?“** Der Text dazu ist lang. Alles abschreiben
-      bringt nichts. Danach kannst du mit einer Frage auswählen, welche Stellen du brauchst.
+      Beim Markieren hast du hervorgehoben, was in einem Text wichtig ist. Aber wichtig wofür? Wenn du für ein Referat
+      oder für einen Streit zu Hause („Warum komme ich morgens nicht aus dem Bett?“) etwas nachliest, willst du aus
+      einem langen Text nur das holen, was dir weiterhilft. Lies zuerst den Text unten und vergleiche dann die Zettel.
+  - type: section
+    id: fund
+    title: Zwei Zettel, ein Text
+    blocks:
+      - type: single-choice
+        id: zwei-zettel
+        text: "Tom und Mia haben denselben Text über Schlaf gelesen und völlig verschiedene Sätze herausgeschrieben. Beide haben richtig gearbeitet. Wie kann das sein?"
+        material:
+          - type: quote
+            text: |
+              Viele Jugendliche kommen abends schlecht ins
+              Bett und morgens schlecht heraus. Das liegt
+              nicht nur an der Gewohnheit. In uns läuft eine
+              innere Uhr, die mitbestimmt, wann wir müde
+              werden und wann wir wach sind.
+
+              Diese Uhr verschiebt sich im Lauf des Lebens.
+              Im Jugendalter geht sie am spätesten: Viele
+              werden erst spät am Abend müde. Der Wecker
+              klingelt aber weiterhin früh, weil die Schule
+              früh beginnt.
+
+              Dabei brauchen Jugendliche viel Schlaf.
+              Eine Gruppe von Fachleuten aus der
+              Schlafmedizin empfiehlt für das Alter von 13
+              bis 18 Jahren 8 bis 10 Stunden in 24 Stunden.
+              Wer an Schultagen zu wenig schläft, holt den
+              Schlaf oft am Wochenende nach.
+
+              Dann liegen die Schlafzeiten an freien Tagen
+              ganz anders als an Schultagen. Fachleute
+              nennen das „sozialen Jetlag“: Der Körper lebt
+              gewissermaßen in zwei Zeitzonen. Bei
+              Jugendlichen ist dieser Unterschied besonders
+              ausgeprägt.
+
+              Manche Schulen beginnen deshalb später.
+              Ob das hilft, wird in Studien untersucht.
+            origin: { author: Text für diese App, work: Warum Jugendliche morgens müde sind, year: 2026 }
+            source: "eigener Text nach Paruthi u. a., Journal of Clinical Sleep Medicine 2016, und Ghotbi u. a., Bundesgesundheitsblatt 2024"
+            licence: CC-BY-4.0
+          - type: table
+            caption: Zwei Notizzettel zum selben Text
+            header: [Tom hat notiert, Mia hat notiert]
+            rows:
+              - ["„Manche Schulen beginnen deshalb später.“", "„Im Jugendalter geht sie am spätesten“"]
+              - ["„Ob das hilft, wird in Studien untersucht.“", "„Der Wecker klingelt aber weiterhin früh“"]
+        options:
+          - text: "Einer von beiden hat den Text nicht zu Ende gelesen."
+            correct: false
+            info: "Toms Sätze stehen am Ende, Mias am Anfang, aber beide Zettel haben einen klaren Sinn."
+          - text: "Jeder hat die Sätze genommen, die er schön fand."
+            correct: false
+            info: "Auf jedem Zettel gehören die zwei Sätze inhaltlich zusammen."
+          - text: "Sie wollten aus dem Text Verschiedenes wissen."
+            correct: true
+            info: "Tom fragte, was Schulen tun. Mia fragte, warum man morgens müde ist."
+          - text: "Der Text hat zwei Teile, und jeder las nur seinen."
+            correct: false
+            info: "Lesen konnten beide den ganzen Text. Ausgewählt haben sie verschieden."
+        explanation: "Der Text ist derselbe. Die Frage, mit der man liest, ist verschieden."
   - type: section
     id: regel
-    title: So wählst du aus
+    title: Die Frage wählt aus
     blocks:
+      - type: text
+        text: |
+          Tom wollte wissen, was Schulen gegen die Müdigkeit tun. Mia wollte wissen, woher die Müdigkeit kommt. Ein Text
+          sagt dir nicht von selbst, was wichtig ist. Das entscheidet erst deine **Frage**. Darum schreibst du sie auf,
+          **bevor** du Stellen herausschreibst.
       - type: definition
         term: Exzerpt
         explanation: |
-          Ein Exzerpt sammelt die Stellen eines Textes, die **deine Frage** beantworten: mit Quelle, Seite oder Zeile.
-      - type: table
-        caption: Derselbe Satz, zwei Fragen
-        header: [Deine Frage, Gehört „Viele werden erst spät am Abend müde“ dazu?]
-        rows:
-          - [Warum sind Jugendliche morgens müde?, "Ja, er nennt einen Grund."]
-          - [Wie viel Schlaf brauchen Jugendliche?, "Nein, er sagt nichts über die Menge."]
+          Die Stellen eines Textes, die **deine Frage** beantworten, herausgeschrieben mit Quelle und Zeile.
+      - type: text
+        text: |
+          Dann prüfst du jeden Satz einzeln: Hilft er, **meine** Frage zu beantworten? „Viele werden erst spät am Abend
+          müde“ hilft bei der Frage, warum Jugendliche morgens müde sind. Bei der Frage, wie viel Schlaf sie brauchen,
+          hilft derselbe Satz nicht, denn er nennt keine Menge. Ein Wort aus deiner Frage im Satz reicht auch nicht, und
+          „interessant“ ist kein Grund.
+
+          **Merke: Erst die Frage, dann die Stellen.**
   - type: section
     id: uebung
-    title: Üben
+    title: Auswählen und begründen
     blocks:
-      - type: single-choice
-        id: schritte-exzerpt
-        text: "Tom schreibt erst alle Sätze mit Zahlen heraus und überlegt danach eine Frage. Was geht schief?"
-        options:
-          - text: "Zahlen darf man in einem Exzerpt nie herausschreiben"
-            correct: false
-            info: "Zahlen sind erlaubt, wenn sie die Frage beantworten."
-          - text: "Er hat Stellen ohne Bezug zur Frage, und passende fehlen ihm"
-            correct: true
-            info: "Erst die Frage, dann die Stellen."
-          - text: "Ohne eigene Frage darf man einen Text gar nicht lesen"
-            correct: false
-            info: "Lesen darf man immer, nur das Auswählen braucht eine Frage."
-          - text: "Nichts, denn die Reihenfolge der Schritte ist egal"
-            correct: false
-            info: "Ohne Frage weiß er nicht, was passt."
-        explanation: "Die Frage kommt zuerst, sonst weißt du nicht, was passt."
+      - type: matching
+        id: fragen-zuordnen
+        text: Drei Leute lesen den Text mit je einer Frage. Welchen Satz schreibt jede Person heraus?
+        pairs:
+          - { left: "Warum wird man im Jugendalter erst spät müde?", right: "„Im Jugendalter geht sie am spätesten“" }
+          - {
+              left: "Wie nennt man den Unterschied der Schlafzeiten?",
+              right: "„Fachleute nennen das ‚sozialen Jetlag‘“",
+            }
+          - { left: "Was weiß man noch nicht sicher?", right: "„Ob das hilft, wird in Studien untersucht“" }
+        distractors: ["„Dabei brauchen Jugendliche viel Schlaf“"]
+        explanation: Zu jeder Frage passt nur der Satz, der sie beantwortet, nicht jeder Satz zum Thema.
       - type: vue-component
         id: passt-zur-frage
         component: Sortieren

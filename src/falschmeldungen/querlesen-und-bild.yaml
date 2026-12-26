@@ -9,28 +9,47 @@ scope: |
 blocks:
   - type: text
     text: |
-      Ein Foto von einer überfluteten Straße wird geteilt: „Heute in Flussdorf!“ Danach kannst du prüfen, ob das Foto
-      wirklich von heute und von dort stammt.
+      Die vier Fragen schauen auf die Meldung selbst. Namen und Nachweise kann aber auch erfinden, wer täuschen will,
+      und ein Foto sieht immer nach Beweis aus. Was tust du, wenn alle in deiner Gruppe ein Bild weiterschicken?
+  - type: section
+    id: fund
+    title: Vierzigmal geteilt
+    blocks:
+      - type: single-choice
+        id: vierzigmal
+        text: "Ein echtes Foto einer überfluteten Straße kommt mit „Heute in Flussdorf!“ und wurde vierzigmal weitergeleitet. Was weißt du jetzt sicher über Flussdorf heute?"
+        options:
+          - text: "Die Straße ist überflutet, denn so viele können nicht irren."
+            correct: false
+            info: "Weiterleiten heißt nicht nachgesehen."
+          - text: "Noch nichts, denn alle Kopien stammen von derselben Nachricht."
+            correct: true
+            info: "Vierzig Weiterleitungen sind eine einzige Behauptung."
+          - text: "Die Meldung ist falsch, denn so etwas wird immer erfunden."
+            correct: false
+            info: "Auch das ist noch nicht gezeigt. Es kann stimmen."
+          - text: "Das Foto ist von heute, denn sonst wäre es nicht geteilt."
+            correct: false
+            info: "Alte Fotos werden genauso geteilt."
+        explanation: "Wie oft etwas geteilt wird, sagt nichts darüber, ob es stimmt."
   - type: section
     id: regel
-    title: Zwei Schritte
+    title: Verlass die Meldung
     blocks:
-      - type: table
-        caption: So gehst du vor
-        header: [Schritt, So geht es]
-        rows:
-          - [Querlesen, "die Meldung verlassen und bei anderen Stellen suchen, die nicht voneinander abschreiben"]
-          - [Bild prüfen, "Woher stammt es? Wann wurde es gemacht? Zeigt es, was die Meldung behauptet?"]
-      - type: note
-        title: Vorsicht
-        blocks:
-          - type: text
-            text: |
-              Viele Beiträge, die **dasselbe weiterleiten**, sind keine zweite Quelle. Ein echtes Foto kann
-              jahrealt sein oder aus einem anderen Land stammen.
+      - type: text
+        text: |
+          Wenn vierzig Kopien nichts beweisen, hilft nur, woanders nachzusehen. Das heißt **querlesen**: Du verlässt die
+          Meldung und suchst bei Stellen, die nicht voneinander abschreiben, etwa die Stadt, eine Zeitung mit eigener
+          Reporterin oder jemand, der es selbst sieht.
+
+          Beim Bild fragst du extra: Woher stammt es? Wann wurde es aufgenommen? Zeigt es das, was die Meldung
+          behauptet? Ein **echtes** Foto kann jahrealt sein oder aus einer anderen Stadt kommen. Dann belegt es die
+          Meldung nicht, auch wenn an ihr etwas dran sein kann.
+
+          **Merke: Frag, wer es selbst gesehen oder geprüft hat.**
   - type: section
     id: uebung
-    title: Üben
+    title: Nachprüfen
     blocks:
       - type: ordering
         id: bild-schritte
@@ -39,7 +58,7 @@ blocks:
           - "stutzen und nicht sofort weiterleiten"
           - "bei anderen Stellen und zur Herkunft des Fotos suchen"
           - "vergleichen, ob Ort, Zeit und Inhalt zur Meldung passen"
-          - "erst dann urteilen und entscheiden, ob ich es teile"
+          - "urteilen und entscheiden, ob ich es teile"
         explanation: Erst innehalten, dann suchen, vergleichen und zuletzt urteilen.
       - type: vue-component
         id: was-bestaetigt
@@ -67,44 +86,16 @@ blocks:
           Das Foto von der Straße ist echt. Eine Suche zeigt: Es wurde schon vor vier Jahren in einer anderen Stadt
           veröffentlicht. Was gilt für „Heute in Flussdorf!“?
         options:
-          - text: Das Foto belegt die Meldung nicht, denn es zeigt etwas anderes.
+          - text: "Das Foto belegt die Meldung nicht, denn es zeigt etwas anderes."
             correct: true
-            info: Echt heißt nicht passend. Ort und Zeit stimmen nicht.
-          - text: Die Meldung ist damit sicher bewiesen, weil das Foto echt ist.
+            info: "Echt heißt nicht passend. Ort und Zeit stimmen nicht."
+          - text: "Die Meldung ist damit belegt, weil das Foto nicht bearbeitet ist."
             correct: false
-            info: Das Foto stammt aus anderer Zeit und von anderem Ort.
-          - text: In Flussdorf ist damit garantiert nichts überflutet worden.
+            info: "Das Foto stammt aus anderer Zeit und von anderem Ort."
+          - text: "In Flussdorf ist heute nichts überflutet, weil das Foto alt ist."
             correct: false
-            info: Das falsche Foto sagt nichts darüber, ob heute Wasser auf den Straßen steht.
-          - text: Ein altes Foto ist bei Wetterereignissen immer in Ordnung.
+            info: "Das alte Foto sagt nichts darüber, ob heute Wasser auf den Straßen steht."
+          - text: "Das Foto passt trotzdem, weil Überflutungen überall ähnlich sind."
             correct: false
-            info: Gerade beim Wetter kommt es auf den Tag an.
+            info: "Ein ähnliches Bild zeigt nicht, was heute in Flussdorf ist."
         explanation: Ein Bild belegt nur, was es wirklich zeigt und wann.
-      - type: vue-component
-        id: meldung-knapp
-        component: QuellenCheck
-        props:
-          themen: { data: quellenthemen }
-          quellentypen: { data: quellentypen }
-          meldungen: { data: meldungen }
-          checkfragen: { data: checkfragen }
-          bisKapitel: 4
-          aktiv: "wer,wann,wozu,belege"
-          typen: beitrag
-          urteil: true
-          knapp: true
-        examples:
-          accepted:
-            - {
-                seed: 1,
-                answer:
-                  {
-                    "wer": { "wert": "fach", "stelle": "autor" },
-                    "wann": { "wert": "passt", "stelle": "datum" },
-                    "wozu": { "wert": "verkaufen", "stelle": "rand" },
-                    "belege": { "wert": "keine", "stelle": "beleg" },
-                    "urteil": "nicht",
-                  },
-              }
-          rejected:
-            - { seed: 1, answer: {} }

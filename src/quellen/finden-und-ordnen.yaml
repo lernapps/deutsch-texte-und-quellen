@@ -8,44 +8,73 @@ scope: |
 blocks:
   - type: text
     text: |
-      Dein Bienenreferat braucht am Ende eine Liste aller Quellen. Danach kannst du prüfen, ob sie vollständig und
-      ordentlich ist.
+      Eine einzelne Angabe kannst du bauen. Ein Referat hat aber mehrere Quellen, und die gehören gesammelt an den
+      Schluss. Deine Lehrkraft oder deine Zuhörer sollen dort nachsehen können, woher alles stammt.
+  - type: section
+    id: fund
+    title: Eine Angabe, zwei Ausgaben
+    blocks:
+      - type: single-choice
+        id: zwei-ausgaben
+        text: "In deiner Liste steht: „Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12.“ Vom (ausgedachten) Buch gibt es zwei Ausgaben, 2020 und 2023, mit verschiedenen Seitenzahlen. Was passiert jemandem, der nachsehen will?"
+        options:
+          - text: "Er findet das Buch nicht, weil der Name am Anfang steht."
+            correct: false
+            info: "Der Name am Anfang hilft beim Suchen."
+          - text: "Er muss nichts beachten, denn der Titel bleibt ja gleich."
+            correct: false
+            info: "Gleicher Titel, aber auf Seite 12 kann etwas anderes stehen."
+          - text: "Er weiß nicht, in welcher Ausgabe Seite 12 gemeint ist."
+            correct: true
+            info: "Ohne Jahr kann er in der falschen Ausgabe suchen."
+          - text: "Er hält das Buch für eine Seite aus dem Internet."
+            correct: false
+            info: "Ort und Verlag zeigen, dass es ein Buch ist."
+        explanation: "Fehlt ein Teil, kann die Angabe in die Irre führen."
   - type: section
     id: regel
-    title: Die Quellenliste
+    title: Die Liste am Schluss
     blocks:
-      - type: table
-        caption: Worauf du achtest
-        header: [Frage, Regel]
-        rows:
-          - [Sortierung?, nach dem Nachnamen oder dem Namen der Einrichtung von A bis Z]
-          - [Vollständig?, jede Angabe nennt alles aus der Form]
-          - [Einheitlich?, alle Angaben in derselben Form]
+      - type: definition
+        term: Quellenliste
+        explanation: |
+          Die Angaben aller Quellen, die du benutzt hast, am Ende deines Textes.
+      - type: text
+        text: |
+          Jemand will in deiner Liste nachsehen. Dafür muss jede Angabe **vollständig** sein, sonst sucht er ins Leere.
+          Die Angaben stehen **von A bis Z** nach dem Nachnamen oder dem Namen der Einrichtung, sonst muss er alles
+          durchlesen. Und sie haben **dieselbe Form**, sonst rätselt er, was das Jahr und was die Seite ist. Kleine
+          Unterschiede zwischen Schulen sind erlaubt, aber in einer Liste bleibst du bei einer Form.
+
+          Manchmal fehlt dir ein Teil. Dann such ihn an der Quelle nach. Findest du Urheber, Titel oder Adresse nicht
+          wieder, kannst du die Quelle nicht angeben. Such sie neu oder eine andere, sonst lass die Information weg.
+
+          **Merke: Was man nicht wiederfinden kann, ist kein Beleg.**
   - type: section
     id: uebung
-    title: Üben
+    title: Prüfen und ordnen
     blocks:
       - type: single-choice
         id: was-fehlt
         text: |
-          „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag, S. 57.“ Was fehlt?
+          Ein ausgedachtes Buch: „Berg, Jonas: Wie Bienen reden. Uferverlag 2019, S. 57.“ Was fehlt?
         options:
-          - text: das Erscheinungsjahr
+          - text: "der Ort des Verlags"
             correct: true
-            info: Nach dem Verlag steht in der Form das Jahr.
-          - text: der Name des Autors
+            info: "In der Form steht der Ort vor dem Verlag."
+          - text: "der Name des Autors"
             correct: false
-            info: Er steht am Anfang.
-          - text: die Seitenzahl
+            info: "Er steht am Anfang."
+          - text: "die Seitenzahl"
             correct: false
-            info: Sie steht am Ende.
-          - text: der Titel des Buches
+            info: "Sie steht am Ende."
+          - text: "der Titel des Buches"
             correct: false
-            info: Er steht nach dem Doppelpunkt.
-        explanation: Ohne Jahr weiß man nicht, welche Ausgabe gemeint ist.
+            info: "Er steht nach dem Doppelpunkt."
+        explanation: Jeder Teil der Form hilft, genau dieses Buch zu finden.
       - type: ordering
         id: liste-ordnen
-        text: Ordne die Angaben der Liste von A bis Z.
+        text: Ordne die Angaben der Liste (ausgedacht) von A bis Z.
         items:
           - "Berg, Jonas: Wie Bienen reden. …"
           - "Berger, Anna: Obst und Bienen. …"
@@ -91,26 +120,35 @@ blocks:
       - type: open-task
         id: liste-schreiben
         task: |
-          Du hast zwei Quellen benutzt: ein Buch (Karte A) und eine Internetseite (Karte B). Schreib die Quellenliste
-          für das Referat.
+          Sami hält mit dir das Referat und schickt dir abends Notizen: „Mach du die Quellenliste, passt schon alles.“
+          Schreib die Liste und eine kurze Antwort an Sami: Was kommt nicht hinein, und was soll Sami noch tun?
         material:
           - type: table
-            caption: Zwei Quellen
-            header: [Karte A, Karte B]
+            caption: Samis Notizen (ausgedacht)
+            header: [Notiz, Darauf steht]
             rows:
-              - ["Buch: „Wie Bienen reden“", "Seite: „So tanzen Bienen“"]
-              - ["von Jonas Berg", "Imkerverein Flussdorf"]
               - [
-                  "Flussdorf, Uferverlag, 2019, Seite 57",
-                  "www.imkerverein-flussdorf.example/tanz, gelesen am 12.03.2026",
+                  "1",
+                  "www.imkerverein-flussdorf.example/tanz. Imkerverein Flussdorf, „So tanzen Bienen“. Am 12.03.2026 angeschaut.",
                 ]
+              - [
+                  "2",
+                  "„Wie Bienen reden“ von Jonas Berg, 14,90 €, blauer Umschlag. Uferverlag, Flussdorf, 2019. Die Zahl steht auf Seite 57.",
+                ]
+              - ["3", "Ein Video mit Bienentanz auf irgendeinem Videoportal. Kanal und Titel weiß ich nicht mehr."]
         points:
-          - text: Beide Angaben nennen alles aus der Form.
+          - text: "Das Buch steht als „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57.“, ohne Preis und Umschlag."
             source: /quellen/angabe-bauen/#regel
-          - text: Die Angaben stehen in alphabetischer Reihenfolge.
+          - text: "Die Internetseite steht mit Urheber, Titel, Adresse und Abruf 12.03.2026 in der Liste, nach dem Buch (B vor I)."
             source: /quellen/finden-und-ordnen/#regel
-          - { text: Beide Angaben haben dieselbe Zeichensetzung wie die Form., kind: form }
+          - text: "Das Video steht nicht in der Liste, weil niemand es mit dieser Notiz wiederfindet."
+            source: /quellen/finden-und-ordnen/#regel
+          - text: "Sami soll das Video neu suchen und Urheber, Titel und Adresse notieren, sonst lassen wir die Information daraus weg."
+            source: /quellen/finden-und-ordnen/#regel
         solution: |
           Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57.
 
           Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026).
+
+          „Hi Sami, das Video habe ich weggelassen, so findet es niemand. Such es bitte noch einmal und schreib Kanal,
+          Titel, Adresse und den Tag auf. Sonst streichen wir, was wir daraus haben.“

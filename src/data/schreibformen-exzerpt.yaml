@@ -5,12 +5,7 @@
     - Hat jede Stelle eine Seiten- oder Zeilenangabe?
     - Sind Wörtliches und eigene Gedanken getrennt?
   auftraege:
-    - {
-        id: referat,
-        anlass: "Du sammelst Stellen für ein Referat.",
-        adressat: "du selbst beim Schreiben",
-        schreibform: Exzerpt,
-      }
+    - { id: referat, anlass: "Aylin braucht Stellen für die Schulkonferenz.", adressat: "Aylin", schreibform: Exzerpt }
   karten:
     - { id: frage, text: "Ich formuliere eine Frage an den Text.", stationen: [1, 2] }
     - { id: ziel, text: "Ich überlege, wofür ich die Stellen brauche.", stationen: [1] }

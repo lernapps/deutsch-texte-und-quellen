@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fehler im Zitat finden
-description: Fremde und eigene Zitate am Original prüfen und einen Absatz mit Zitaten schreiben.
+description: Fremde und eigene Zitate am Original prüfen und den Absatz eines Mitschülers gegenlesen.
 competencies: [zitieren]
 scope: |
   Ein Zitat prüft man Wort für Wort am Original: Stimmen Wortlaut, Anführungszeichen, Zeilenangabe und sind
@@ -9,39 +9,56 @@ scope: |
 blocks:
   - type: text
     text: |
-      Danach kannst du Fehler in Zitaten finden, auch in deinen eigenen. Deine Mitschülerin gibt dir ihr
-      Bienenreferat zum Gegenlesen. Ein Zitat klingt gut. Stimmt es auch?
+      Du weißt, wie ein Zitat aussieht und was du daran ändern darfst. Beim Schreiben rutschen trotzdem Fehler hinein,
+      vor allem, wenn man aus dem Kopf zitiert. Bevor du ein Referat abgibst oder das einer Mitschülerin gegenliest,
+      willst du sie finden.
+  - type: section
+    id: fund
+    title: Klingt richtig
+    blocks:
+      - type: single-choice
+        id: klingt-richtig
+        text: "Jana schreibt: „Er zeigt: Es gibt in der Nähe etwas zu trinken“ (Z. 7 f.). Was findest du beim Vergleichen?"
+        material:
+          - type: table
+            caption: "Der Text in Zeilen 6 bis 8"
+            header: [Zeile, Text]
+            rows:
+              - ["6", "Liegt das Futter nah, tanzt sie einen"]
+              - ["7", "Rundtanz. Er zeigt: Es gibt in der Nähe"]
+              - ["8", "etwas zu holen. Bei weiteren Zielen tanzt"]
+        options:
+          - text: "Die Zeilenangabe ist falsch."
+            correct: false
+            info: "Die Stelle steht in Zeile 7 und 8."
+          - text: "Ein Wort ist ausgetauscht."
+            correct: true
+            info: "Im Text steht „holen“, nicht „trinken“."
+          - text: "Alles stimmt, wie es dasteht."
+            correct: false
+            info: "Lies das letzte Wort im Text nach."
+          - text: "Die Anführungszeichen fehlen hier."
+            correct: false
+            info: "Sie stehen vor und nach den Wörtern."
+        explanation: "Ein Zitat kann gut klingen und trotzdem nicht so im Text stehen."
   - type: section
     id: regel
-    title: So prüfst du
+    title: Wort für Wort, dann der Sinn
     blocks:
-      - type: table
-        caption: Vier Fragen an jedes Zitat
-        header: [Frage, Typischer Fehler]
-        rows:
-          - [Stimmt jedes Wort?, "ein Wort ist ausgetauscht"]
-          - [Fehlt etwas?, "ein Wort fehlt ohne […]"]
-          - [Sind die Anführungszeichen da?, "es sieht aus wie eigener Text"]
-          - [Stimmt die Zeile?, "die Stelle ist nicht zu finden"]
-  - type: section
-    id: beispiel
-    title: Ein Absatz mit Zitaten
-    blocks:
-      - type: example
-        title: So ist es richtig
-        blocks:
-          - type: text
-            text: |
-              Bienen sind auch für den Obstbau wichtig. Der Text erklärt das so: „Beim Sammeln tragen sie Pollen von
-              Blüte zu Blüte“ (Z. 24 f.). Fehlt das, leidet die Ernte, denn „[o]hne Bestäubung wachsen an den Bäumen
-              weniger Früchte“ (Z. 26 f.).
-          - type: text
-            text: |
-              Jedes Zitat wird eingeführt und erklärt. Das [o] zeigt: Im Original steht ein großes „O“, hier geht der
-              eigene Satz weiter.
+      - type: text
+        text: |
+          Jana hat vermutlich aus dem Gedächtnis geschrieben. Das Gedächtnis merkt sich den Sinn ungefähr und setzt
+          passende Wörter ein. Deshalb vergleichst du jedes Zitat mit dem Original: Stimmt jedes Wort? Fehlt eines, ohne
+          dass […] dasteht? Stehen die Anführungszeichen da? Stimmt die Zeile?
+
+          Danach kommt eine zweite Prüfung. Auch ein Zitat, das Wort für Wort stimmt, kann am falschen Platz stehen: Ein
+          Satz aus dem Absatz über den Schwänzeltanz belegt nichts über den Rundtanz. Lies, wovon die Stelle im Text
+          spricht, und dann, was dein Satz behauptet.
+
+          **Merke: Erst Wort für Wort, dann: Belegt die Stelle, was ich sage?**
   - type: section
     id: uebung
-    title: Üben
+    title: Gegenlesen
     blocks:
       - type: matching
         id: fehler-zuordnen
@@ -122,9 +139,19 @@ blocks:
       - type: open-task
         id: absatz-schreiben
         task: |
-          Schreib drei bis fünf Sätze für das Bienenreferat: Wie teilt eine Sammlerin den anderen mit, wo Futter ist?
-          Nutze zwei wörtliche Zitate aus dem Text, eines davon angepasst.
+          Ben schreibt am Bienenreferat und schickt dir einen Absatz: „Schau mal drüber, bevor ich abgebe!“ Schreib ihm
+          zurück: Welche Sätze kann er so lassen, welche nicht, warum, und wie es richtig heißt.
         material:
+          - type: quote
+            text: |
+              (1) Für nahes Futter hat die Biene eine eigene Tanzform, dann „tanzt sie einen Rundtanz“ (Z. 6 f.).
+
+              (2) Dieser Rundtanz zeigt auch den Weg, denn er „steht für die Richtung zum Ziel“ (Z. 11 f.).
+
+              (3) Außerdem gilt: „Je weiter das Ziel ist, desto länger wackelt sie“ (Z. 15 f.).
+            origin: { author: ausgedachter Absatz eines Mitschülers, work: Übungsmaterial dieser App, year: 2026 }
+            source: ausgedacht für diese App
+            licence: CC-BY-4.0
           - type: table
             caption: "Ausschnitt aus „Wie Bienen den Weg beschreiben“ (Text für diese App, 2026)"
             header: [Zeile, Text]
@@ -141,15 +168,16 @@ blocks:
               - ["15", "Je weiter das Ziel ist, desto länger dauert"]
               - ["16", "das Wackeln und desto öfter wackelt sie."]
         points:
-          - text: Jedes Zitat steht im Wortlaut und in Anführungszeichen.
+          - text: "Satz 1 kann so bleiben: Wortlaut und Zeilen stimmen, und die Stelle spricht vom Rundtanz."
             source: /zitieren/belegen/#regel
-          - text: Änderungen sind mit […] oder eckigen Klammern gekennzeichnet, der Sinn bleibt gleich.
+          - text: "Satz 2 ist richtig abgeschrieben, aber falsch zugeordnet: Die Stelle spricht vom geraden Lauf beim Schwänzeltanz, nicht vom Rundtanz."
+            source: /zitieren/fehler-finden/#regel
+          - text: "Satz 3 gibt den Wortlaut falsch wieder: Im Text steht „desto länger dauert das Wackeln“."
+            source: /zitieren/fehler-finden/#regel
+          - text: "Ich habe zu Satz 2 und 3 eine Fassung vorgeschlagen, die zum Text passt, mit Zeile."
             source: /zitieren/anpassen/#regel
-          - text: Hinter jedem Zitat steht die Zeilenangabe.
-            source: /zitieren/belegen/#regel
-          - { text: Jedes Zitat ist mit eigenen Worten eingeführt oder erklärt., kind: form }
         solution: |
-          Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen
-          Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum
-          Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.). So wissen die
-          anderen, wohin und wie weit sie fliegen müssen.
+          Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der
+          Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür
+          nicht. Schreib also: Beim Schwänzeltanz gilt: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel“ (Z. 11 f.). Satz 3
+          steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).

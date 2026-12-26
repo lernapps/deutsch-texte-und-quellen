@@ -1,9 +1,9 @@
 # Erfundene Suchtreffer.
 - id: turnschuhe
-  auftrag: "Du suchst: Turnschuhe."
+  auftrag: "Du suchst: Turnschuhe. Die Treffer sind ausgedacht."
   faecher:
-    - { id: anzeige, name: Anzeige }
-    - { id: treffer, name: kein Werbeplatz }
+    - { id: anzeige, name: als Werbung gekennzeichnet }
+    - { id: treffer, name: nicht gekennzeichnet }
   karten:
     - {
         id: a,
@@ -26,7 +26,7 @@
       }
     - {
         id: d,
-        text: "Wikipedia: Sportschuh – Aufbau und Geschichte",
+        text: "Lexikon: Sportschuh – Aufbau und Geschichte",
         fach: treffer,
         hinweis: "Wirbt jemand für ein Produkt?",
       }
@@ -35,7 +35,7 @@
         text: "Test: 10 Laufschuhe im Vergleich (Redaktion Sportblatt)",
         fach: treffer,
         hinweis: "Ist das als bezahlt gekennzeichnet?",
-        grenzfall: "Ein Test ist kein Werbeplatz. Ob er unabhängig ist, prüfst du mit Wer und Wozu.",
+        grenzfall: "Er ist nicht als Werbung gekennzeichnet. Ob er unabhängig ist, prüfst du mit Wer und Wozu.",
       }
     - {
         id: f,

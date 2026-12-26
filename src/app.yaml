@@ -3,9 +3,9 @@ format: 2
 subject: deutsch
 title: Texte und Quellen
 intro: |
-  Du hast eine Frage und viele Texte, Treffer und Beiträge vor dir. Hier lernst du, woher eine Information kommt: Du
+  Du hast eine Frage und viele Texte, Treffer und Beiträge vor dir. Mit dieser App findest du heraus, woher eine Information kommt: Du
   schreibst sie heraus, fasst sie zusammen, zitierst und belegst sie, prüfst, ob sie stimmt, und erkennst, warum sie
-  dir angezeigt wird. Bei jeder Information helfen dir vier Fragen: **Wer? Wann? Wozu? Belege?**
+  dir angezeigt wird. Ob du einer Information trauen kannst, klären vier Fragen: **Wer? Wann? Wozu? Belege?**
 languages: [de]
 chapters: [exzerpieren, zusammenfassen, zitieren, quellen, falschmeldungen, algorithmen]
 scope:

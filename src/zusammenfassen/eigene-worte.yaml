@@ -8,47 +8,12 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du hast die Kernaussagen. Jetzt machst du daraus deinen eigenen kurzen Text, den auch jemand ohne das Original
-      versteht. Danach kannst du eine Zusammenfassung schreiben.
+      Du hast die Kernaussagen. Jetzt wird daraus dein eigener kurzer Text, den jemand versteht, der das Original nie
+      gesehen hat: eine Freundin, die krank war, oder dein Sitznachbar kurz vor dem Gespräch in der Klasse.
   - type: section
-    id: regel
-    title: So schreibst du
+    id: fund
+    title: Wer hat es verstanden?
     blocks:
-      - type: table
-        caption: Umformulieren, nicht abschreiben
-        header: [So nicht, Besser]
-        rows:
-          - ["einzelne Wörter tauschen", "den Gedanken verstehen und neu sagen"]
-          - ["Sätze in beliebiger Folge", "Basissatz, dann die Kernaussagen in der Reihenfolge des Textes"]
-          - ["„Er zeigt: Es gibt in der Nähe etwas zu holen.“", "Der Tanz meldet, dass Futter in der Nähe liegt."]
-          - ["„Ich finde das spannend.“", "gar nichts: eigene Meinung bleibt draußen"]
-      - type: note
-        title: Zeitform
-        blocks:
-          - type: text
-            text: |
-              Schreib im Präsens: „Der Text **erklärt** …“, nicht „erklärte“.
-  - type: section
-    id: uebung
-    title: Üben
-    blocks:
-      - type: single-choice
-        id: praesens
-        text: "Lea hat ihre Zusammenfassung so begonnen: „Der Text erklärte, wie Bienen tanzten. Ich fand das spannend.“ Was muss sie ändern?"
-        options:
-          - text: "Präsens verwenden und die eigene Meinung streichen"
-            correct: true
-            info: "Beides gehört nicht in eine Zusammenfassung: Vergangenheit und Wertung."
-          - text: "Nur die Meinung streichen, die Zeitform stimmt"
-            correct: false
-            info: "„erklärte“ und „tanzten“ stehen in der Vergangenheit."
-          - text: "Nur das Präsens verwenden, die Meinung bleibt"
-            correct: false
-            info: "„Ich fand das spannend“ ist eine Wertung."
-          - text: "Wörtliche Sätze aus dem Text ergänzen"
-            correct: false
-            info: "Eine Zusammenfassung steht in eigenen Worten."
-        explanation: "Eine Zusammenfassung steht im Präsens und ohne eigene Meinung."
       - type: single-choice
         id: umformulieren
         text: "Im Original steht: „Je weiter das Ziel ist, desto länger dauert das Wackeln.“ Welche Wiedergabe ist am besten?"
@@ -66,6 +31,50 @@ blocks:
             correct: false
             info: "Diese Begründung steht nicht im Text."
         explanation: "Eigene Worte heißt, den Sinn neu zu sagen, ohne ihn zu ändern."
+  - type: section
+    id: regel
+    title: Neu sagen statt umstellen
+    blocks:
+      - type: text
+        text: |
+          Wer nur ein Wort tauscht, muss den Satz nicht verstanden haben. „Die Dauer des Wackelns verrät, wie weit das
+          Futter entfernt ist“ kann nur schreiben, wer weiß, was gemeint ist. Probier es so: Lies die Stelle, decke sie
+          ab und sag den Gedanken neu. Vergleiche dann, ob der Sinn noch stimmt und nichts dazugekommen ist.
+
+          Deine Sätze folgen der Reihenfolge des Textes: erst der Basissatz, dann die Kernaussagen. Sie stehen im
+          **Präsens** („Der Text erklärt …“), denn den Text kann man jetzt lesen. Deine Meinung bleibt draußen, denn
+          wer dich fragt, will wissen, was im Text steht. Zeilenangaben brauchst du
+          anders als im Exzerpt nicht, denn du gibst den ganzen Text wieder und nennst ihn im Basissatz.
+
+          **Merke: Lies die Stelle, decke sie ab und sag sie neu.**
+  - type: section
+    id: uebung
+    title: Umformen, ordnen, zusammenfassen
+    blocks:
+      - type: multiple-choice
+        id: praesens
+        text: "Lea hat eine Zusammenfassung zum Bienentext geschrieben. Welche Sätze muss sie ändern?"
+        material:
+          - type: table
+            caption: Zwei Sätze aus dem Originaltext
+            header: [Original]
+            rows:
+              - ["„Liegt das Futter nah, tanzt sie einen Rundtanz.“"]
+              - ["„Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“"]
+        options:
+          - text: "„Der Text erklärte, wie Bienen einander Futter melden.“"
+            correct: true
+            info: "Er steht im Präteritum. Den Text kann man jetzt lesen, also „erklärt“."
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz.“"
+            correct: true
+            info: "Der Satz ist wörtlich aus dem Text abgeschrieben."
+          - text: "„Zum Glück haben Bienen dafür so kluge Tänze.“"
+            correct: true
+            info: "„Zum Glück“ und „klug“ sind Leas Wertung."
+          - text: "„Bei fernen Zielen zeigt der Tanz auch die Richtung.“"
+            correct: false
+            info: "Eigene Worte, Präsens, keine Wertung."
+        explanation: "Eine Zusammenfassung steht im Präsens, in eigenen Worten und ohne Meinung."
       - type: vue-component
         id: saetze-ordnen
         component: Ordnen
@@ -85,27 +94,42 @@ blocks:
       - type: open-task
         id: zusammenfassung-schreiben
         task: |
-          Fasse den Ausschnitt in vier bis sechs Sätzen zusammen. Beginne mit einem Basissatz.
+          Deine Mitschülerin Nele war krank. Morgen sprecht ihr in der Klasse über den Text „Warum Jugendliche morgens
+          müde sind“, und sie schreibt dir: „Ich habe den Text nicht. Worum geht es?“ Antworte ihr mit einer
+          Zusammenfassung in vier bis sechs Sätzen.
         material:
           - type: quote
             text: |
-              Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie
-              etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie
-              einen Rundtanz. […] Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück
-              und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen
-              auf die Sonne. […] Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.
-            origin: { author: Text für diese App, work: "Wie Bienen den Weg beschreiben (gekürzt)", year: 2026 }
-            source: eigener Text nach R. Menzel, Biologie in unserer Zeit 1/2024
+              Viele Jugendliche kommen abends schlecht ins Bett und morgens schlecht heraus. Das liegt nicht nur an der
+              Gewohnheit. In uns läuft eine innere Uhr, die mitbestimmt, wann wir müde werden und wann wir wach sind.
+
+              Diese Uhr verschiebt sich im Lauf des Lebens. Im Jugendalter geht sie am spätesten: Viele werden erst
+              spät am Abend müde. Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt.
+
+              Dabei brauchen Jugendliche viel Schlaf. Eine Gruppe von Fachleuten aus der Schlafmedizin empfiehlt für das
+              Alter von 13 bis 18 Jahren 8 bis 10 Stunden in 24 Stunden. Wer an Schultagen zu wenig schläft, holt den
+              Schlaf oft am Wochenende nach.
+
+              Dann liegen die Schlafzeiten an freien Tagen ganz anders als an Schultagen. Fachleute nennen das „sozialen
+              Jetlag“: Der Körper lebt gewissermaßen in zwei Zeitzonen. Bei Jugendlichen ist dieser Unterschied
+              besonders ausgeprägt.
+
+              Manche Schulen beginnen deshalb später. Ob das hilft, wird in Studien untersucht.
+            origin: { author: Text für diese App, work: Warum Jugendliche morgens müde sind, year: 2026 }
+            source: eigener Text nach Paruthi u. a. 2016 und Ghotbi u. a. 2024
             licence: CC-BY-4.0
         points:
-          - text: Der erste Satz nennt Textsorte, Titel, Verfasser (falls genannt), Jahr und Thema.
+          - text: "Mein erster Satz nennt Sachtext, Titel, als Verfasser, was beim Text steht („Text für diese App“), Jahr und als Thema, warum Jugendliche morgens müde sind."
             source: /zusammenfassen/basissatz/#regel
-          - text: Alle Kernaussagen stehen drin, Beispiele und Meinungen nicht.
+          - text: "Ich nenne den Grund: Die innere Uhr macht erst spät müde, die Schule beginnt trotzdem früh."
             source: /zusammenfassen/kernaussagen/#regel
-          - text: Der Inhalt steht in eigenen Worten, ohne abgeschriebene Sätze und im Präsens.
+          - text: "Ich nenne die Folge: Wer an Schultagen zu wenig schläft, holt das oft am Wochenende nach, die Schlafzeiten liegen dann ganz anders."
+            source: /zusammenfassen/kernaussagen/#regel
+          - text: "Ich sage, dass manche Schulen später beginnen und dass noch untersucht wird, ob das hilft."
             source: /zusammenfassen/eigene-worte/#regel
         solution: |
-          In dem Sachtext „Wie Bienen den Weg beschreiben“ aus dem Jahr 2026, für den kein Verfasser genannt ist, geht es um die
-          Verständigung der Bienen über Futter. Eine Sammlerin meldet den Fundort, indem sie auf der Wabe tanzt. Ist
-          das Futter nah, genügt ein Rundtanz. Bei größerer Entfernung gibt der Schwänzeltanz die Richtung im
-          Verhältnis zur Sonne und über seine Dauer auch die Entfernung an.
+          In dem Sachtext „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)
+          geht es darum, warum viele Jugendliche morgens schwer aus dem Bett kommen. Ein Grund ist die innere Uhr: Im
+          Jugendalter werden viele erst spät müde, die Schule fängt aber früh an. Weil Jugendliche viel Schlaf brauchen,
+          holt, wer unter der Woche zu wenig schläft, den Schlaf oft am Wochenende nach, und die Schlafzeiten verschieben sich. Manche Schulen
+          fangen deshalb später an; ob das nützt, wird noch untersucht.

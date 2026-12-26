@@ -4,7 +4,7 @@
   saetze:
     - {
         id: basis,
-        text: "In dem Sachtext „Wie Bienen den Weg beschreiben“ aus dem Jahr 2026 geht es darum, wie Honigbienen einander Futterplätze mitteilen.",
+        text: "In dem Sachtext „Wie Bienen den Weg beschreiben“ (Text für diese App, 2026) geht es darum, wie Honigbienen einander Futterplätze mitteilen.",
         platz: 1,
         hinweis: "Welcher Satz sagt, worum es überhaupt geht?",
       }

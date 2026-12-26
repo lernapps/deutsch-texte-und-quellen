@@ -11,7 +11,7 @@
 - { id: q.stelle, text: "Stelle:" }
 - { id: q.keineStelle, text: "noch keine" }
 - { id: q.urteil, text: "Dein Urteil" }
-- { id: q.quelle, text: "Die Meldung" }
+- { id: q.quelle, text: "Die Meldung (ausgedacht)" }
 - { id: q.quelleA, text: "Quelle A" }
 - { id: q.quelleB, text: "Quelle B" }
 - { id: q.adresse, text: "Adresse:" }

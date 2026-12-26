@@ -8,8 +8,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      **Markieren und gliedern** kennst du schon: Du hebst nur das Wichtige hervor und gibst jedem Absatz einen
-      Kerngedanken. Beim Exzerpieren schreibst du das Wichtige jetzt heraus.
+      Gleich liest du für eine eigene Frage in einem Sachtext, etwa: Warum bin ich morgens so müde? Damit du nicht den
+      ganzen Text abschreibst, brauchst du **Markieren und gliedern**: nur das Wichtige hervorheben und jedem Absatz
+      einen Kerngedanken geben.
   - type: self-test
     question: "Ein Absatz beginnt mit einem Beispiel und endet mit dem Satz, für den das Beispiel steht. Was markierst du?"
     options:
