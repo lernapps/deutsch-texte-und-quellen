@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Aussage mit einem wörtlichen Zitat und der Zeilenangabe belegen.
 
-In der Zusammenfassung sprichst du mit eigenen Worten. Manchmal reicht das nicht: Du sagst im Referat „Bienen
+Eine Stelle mit Zeile angeben kannst du schon. Manchmal reicht das nicht: Du sagst im Referat „Bienen
 können sehr genau mitteilen, wo Futter ist“, und jemand fragt: „Woher weißt du das? Steht das wirklich so da?“
 Dann brauchst du die Stelle selbst.
 

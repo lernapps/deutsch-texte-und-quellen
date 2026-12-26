@@ -119,7 +119,7 @@ Zeitgrenze setzen.
 
 ### Aufgabe erklaeren-und-abwaegen
 
-- Aufgabe: Dein Bruder Milo zeigt dir sein Handy: „Alle tragen jetzt Flitz-Sneaker, ich sehe nichts anderes mehr! Die müssen super sein.“ Er hat dir aufgeschrieben, was er gemacht hat. Schreib ihm vier bis sechs Sätze zurück.
+- Aufgabe: Dein Bruder Milo zeigt dir sein Handy: „Alle tragen jetzt Flitz-Sneaker, ich sehe nichts anderes mehr! Die müssen super sein.“ Er hat dir aufgeschrieben, was er gemacht hat. Schreib ihm vier bis sechs Sätze zurück: Erkläre ihm, warum er das sieht und was das beweist und was nicht.
 - Material:
   - Milos letzte Woche (ausgedacht):
   - - Was | Eintrag
@@ -139,7 +139,7 @@ Zeitgrenze setzen.
 
 ### Aufgabe alles-zusammen
 
-- Aufgabe: Zum Schluss alles zusammen. Im Klassenchat steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben. Antworte in fünf bis sieben Sätzen: dein Urteil mit Begründung, ein wörtliches Zitat mit Zeile und die Quellenangabe. Der Satz stammt aus einem Video: Erkläre auch, warum jemand, der solche Videos ansieht, immer mehr davon sieht. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse lernapps.net/deutsch-texte-und-quellen, Abruf: heute.
+- Aufgabe: Zum Schluss alles zusammen. Im Klassenchat steht ein Satz aus einem Video: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben, und eine schreibt: „Solche Videos sehe ich dauernd, da muss was dran sein.“ Antworte in fünf bis sieben Sätzen: Stimmt der Satz, was steht dazu wörtlich im Text, woher stammt der Text, und warum sieht sie solche Videos so oft? Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse lernapps.net/deutsch-texte-und-quellen, Abruf heute.
 - Material:
   - Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026, nach Paruthi u. a. 2016 und Ghotbi u. a. 2024):
   - - Zeile | Text
@@ -152,8 +152,8 @@ Zeitgrenze setzen.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Die Behauptung ist falsch: Fachleute empfehlen für 13 bis 18 Jahre 8 bis 10 Stunden. Drei „Stimmt!“ sind kein Beleg. Quelle: [/falschmeldungen/falsch-meinung-unbestaetigt/#regel](../../../falschmeldungen/falsch-meinung-unbestaetigt/#regel)
-  - P2 (Inhalt) Mein Zitat gibt den Wortlaut wieder, in Anführungszeichen und mit Zeile. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
-  - P3 (Inhalt) Meine Quellenangabe nennt Urheber, Titel, Adresse und den Tag des Abrufs. Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
+  - P2 (Inhalt) Ich zitiere die Empfehlung aus den Zeilen 12 bis 14 wörtlich, in Anführungszeichen und mit Zeile. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
+  - P3 (Inhalt) Meine Angabe lautet: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: heutiges Datum). Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
   - P4 (Inhalt) Ich erkläre, dass Ansehen und Liken Signale sind, nach denen ein Feed mehr solche Videos zeigt. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
 - Musterantwort: Das stimmt nicht. „Eine Gruppe von Fachleuten aus der Schlafmedizin empfiehlt für das Alter von 13 bis 18 Jahren 8 bis 10 Stunden in 24 Stunden“ (Z. 12–14). Fünf Stunden liegen weit darunter, und dass drei „Stimmt!“ schreiben, beweist nichts. Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: 14.12.2026). Wer solche Beiträge ansieht oder likt, gibt dem Feed Signale und bekommt mehr davon gezeigt. (Beim Abruf steht bei dir das heutige Datum.)
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.

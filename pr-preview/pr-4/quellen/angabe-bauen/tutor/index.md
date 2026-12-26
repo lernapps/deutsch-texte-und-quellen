@@ -43,8 +43,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Teile einer Angabe in der richtigen Reihenfolge.
 
-Ein Zitat hat eine Zeile. Die nützt aber nur, wenn man weiß, **in welchem Text** diese Zeile steht. Du kennst
-das aus dem Alltag: Jemand sagt „Das habe ich irgendwo gelesen“, und nachsehen kann es niemand.
+Du hast dir gemerkt, woher etwas stammt. Aber was genau musst du aufschreiben, damit auch jemand anders es findet?
+Du kennst das aus dem Alltag: Jemand sagt „Das habe ich irgendwo gelesen“, und nachsehen kann es niemand.
 
 ### Zwei Zettel in der Bücherei
 

@@ -77,14 +77,14 @@ zitierten Satz selbst ein **Zitat**, bekommt es halbe Anführungszeichen ‚…�
 
 ### Aufgabe sinn-aendern
 
-- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Was stimmt?
+- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Die Klammer […] heißt: Hier hat Tom Wörter weggelassen. Sagt sein Zitat noch dasselbe?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Sinn ist verändert, denn die Bedingung fehlt – Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger.
-  - ✗ Alles ist gut, denn jede Lücke ist gekennzeichnet – Kennzeichnen reicht nicht, der Sinn muss gleich bleiben.
-  - ✗ Nur die eckigen Klammern müssten rund sein – Eigene Änderungen stehen in eckigen Klammern.
-  - ✗ Ein Zitat darf man überhaupt nicht kürzen – Kürzen ist erlaubt, wenn der Sinn bleibt.
-- Lösung: Der Sinn ist verändert, denn die Bedingung fehlt
+  - ✓ Nein, denn die Bedingung fehlt jetzt – Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger.
+  - ✗ Ja, denn die Lücke ist gekennzeichnet – Kennzeichnen reicht nicht, der Sinn muss gleich bleiben.
+  - ✗ Ja, denn alle übrigen Wörter stimmen – Die Wörter stimmen, aber zusammen sagen sie nun etwas anderes.
+  - ✗ Nein, denn man darf nichts weglassen – Kürzen ist erlaubt, wenn der Sinn bleibt.
+- Lösung: Nein, denn die Bedingung fehlt jetzt
 - Erklärung: Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern.
 - Link: [../?via=tutor#sinn-aendern](../?via=tutor#sinn-aendern)
 

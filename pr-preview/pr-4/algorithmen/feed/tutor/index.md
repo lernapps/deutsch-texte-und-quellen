@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Deine Reaktionen verändern, was als Nächstes kommt.
 
-Bisher hast du geprüft, ob eine Meldung stimmt. Aber warum bekommst du gerade diese Meldungen und Videos zu
+Was du im Netz tust, kann gespeichert werden. Warum also bekommst du gerade diese Meldungen und Videos zu
 sehen und deine Freundin ganz andere? Wenn du das weißt, merkst du, was dir ein Feed **nicht** zeigt.
 
 ### Nie ein Like, trotzdem Tiere
@@ -207,13 +207,13 @@ Die Regel dieses Feeds (Start 2 Punkte je Thema, nie unter 1):
 
 ### Aufgabe vorhersage-vergleich
 
-- Aufgabe: Mara gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Jonas sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.
+- Aufgabe: Nora gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Paul sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bei Mara, denn ein Like zählt am meisten – 2 + 3 − 3 ergibt 2.
-  - ✓ Bei Jonas, mit 6 gegen 2 Punkte – Viermal Ansehen summiert sich, das Überspringen frisst das Like auf.
-  - ✗ Bei beiden gleich viele Punkte – Rechne Schritt für Schritt.
-  - ✗ Bei beiden bleibt nur 1 Punkt – Keiner fällt so tief.
-- Lösung: Bei Jonas, mit 6 gegen 2 Punkte
+  - ✗ Bei Nora, denn ein Like zählt am meisten – 2 + 3 − 3 ergibt 2.
+  - ✓ Bei Paul, denn viermal Ansehen zählt mehr – Paul hat 6 Punkte, Nora 2: Das Überspringen frisst ihr Like auf.
+  - ✗ Bei beiden gleich, denn beide reagieren viermal – Es zählt, wie man reagiert, nicht nur wie oft.
+  - ✗ Bei keinem, denn Kochen verliert bei beiden – Ansehen gibt Punkte dazu.
+- Lösung: Bei Paul, denn viermal Ansehen zählt mehr
 - Erklärung: Viele kleine Signale können ein großes übertreffen.
 - Link: [../?via=tutor#vorhersage-vergleich](../?via=tutor#vorhersage-vergleich)

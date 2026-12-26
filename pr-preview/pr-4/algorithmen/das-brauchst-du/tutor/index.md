@@ -49,6 +49,6 @@ dabei: Von **Privatsphäre im Netz** weißt du, dass gespeichert werden kann, wa
 
 Kurztest: Zwei Personen suchen dasselbe Wort und sehen oben verschiedene Treffer. Was erklärt das am besten?
 - Eine der beiden hat sich beim Suchen vertippt: Es wurde dasselbe Wort gesucht.
-- Die Reihenfolge wird nach Regeln und Signalen berechnet ✓: Zum Beispiel Ort oder frühere Suchen.
+- Die Reihenfolge wird nach Regeln und deinen Spuren berechnet ✓: Zum Beispiel dein Ort oder frühere Suchen.
 - Eine Suchmaschine würfelt die Reihenfolge jedes Mal: Sie folgt Regeln, die du nicht kennst.
 - Die Treffer oben sind für jede Person die wahrsten: Die Position prüft keinen Inhalt.

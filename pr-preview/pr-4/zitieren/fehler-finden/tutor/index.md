@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Fehler im Zitat finden“
 
-Fremde und eigene Zitate am Original prüfen und einen Absatz mit Zitaten schreiben.
+Fremde und eigene Zitate am Original prüfen und den Absatz eines Mitschülers gegenlesen.
 
 Du weißt, wie ein Zitat aussieht und was du daran ändern darfst. Beim Schreiben rutschen trotzdem Fehler hinein,
 vor allem, wenn man aus dem Kopf zitiert. Bevor du ein Referat abgibst oder das einer Mitschülerin gegenliest,
@@ -62,13 +62,6 @@ Satz aus dem Absatz über den Schwänzeltanz belegt nichts über den Rundtanz. L
 spricht, und dann, was dein Satz behauptet.
 
 **Merke: Erst Wort für Wort, dann: Belegt die Stelle, was ich sage?**
-
-**Beispiel: Ein Absatz, in dem jedes Zitat eingeführt und erklärt wird**
-
-Bienen sind auch für den Obstbau wichtig. Der Text erklärt das so: „Beim Sammeln tragen sie Pollen von
-Blüte zu Blüte“ (Z. 24 f.). Fehlt das, leidet die Ernte, denn „[o]hne Bestäubung wachsen an den Bäumen
-weniger Früchte“ (Z. 26 f.). Das [o] zeigt: Im Original steht ein großes „O“, hier geht der eigene Satz
-weiter.
 
 ### Gegenlesen
 
@@ -211,6 +204,6 @@ weiter.
   - P2 (Inhalt) Satz 2 ist richtig abgeschrieben, aber falsch zugeordnet: Die Stelle spricht vom geraden Lauf beim Schwänzeltanz, nicht vom Rundtanz. Quelle: [/zitieren/fehler-finden/#regel](../../../zitieren/fehler-finden/#regel)
   - P3 (Inhalt) Satz 3 gibt den Wortlaut falsch wieder: Im Text steht „desto länger dauert das Wackeln“. Quelle: [/zitieren/fehler-finden/#regel](../../../zitieren/fehler-finden/#regel)
   - P4 (Inhalt) Ich habe zu Satz 2 und 3 eine Fassung vorgeschlagen, die zum Text passt, mit Zeile. Quelle: [/zitieren/anpassen/#regel](../../../zitieren/anpassen/#regel)
-- Musterantwort: Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür nicht. Schreib also: Beim Schwänzeltanz „steht für die Richtung zum Ziel“ (Z. 11 f.) der gerade Lauf. Satz 3 steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).
+- Musterantwort: Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür nicht. Schreib also: Beim Schwänzeltanz gilt: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel“ (Z. 11 f.). Satz 3 steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#absatz-schreiben](../?via=tutor#absatz-schreiben)

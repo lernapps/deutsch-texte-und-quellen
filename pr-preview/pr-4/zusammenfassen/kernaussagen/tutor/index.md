@@ -74,14 +74,14 @@ gehört deshalb nie hinein.
 
 ### Aufgabe fassung-vergleich
 
-- Aufgabe: Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?
+- Aufgabe: Zwei Leute haben den Text über die Bienen kurz zusammengefasst. Was fehlt Fassung B?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ noch mehr Namen und Jahreszahlen – B hat schon zu viele Einzelheiten.
-  - ✓ die Kernaussage, was der Tanz bedeutet – Ohne sie weiß man nicht, wozu die Bienen tanzen.
+  - ✓ eine Aussage, was der Tanz bedeutet – Ohne sie weiß man nicht, wozu die Bienen tanzen.
   - ✗ eine eigene Meinung zum Tanz – Meinung gehört nicht hinein.
   - ✗ eine wörtliche Stelle aus dem Text – Eine Zusammenfassung steht in eigenen Worten.
-- Lösung: die Kernaussage, was der Tanz bedeutet
+- Lösung: eine Aussage, was der Tanz bedeutet
 - Erklärung: Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes.
 - Link: [../?via=tutor#fassung-vergleich](../?via=tutor#fassung-vergleich)
 

@@ -66,8 +66,6 @@ weit, denn das passt auf hundert Texte. „Wie Bäume Städte kühlen“ deckt d
 
 ### Basissätze prüfen und bauen
 
-- Aufgabe `angaben-finden` (unten)
-
 - Aufgabe `thema-waehlen` (unten)
 
 - Aufgabe `basissatz-pruefen` (unten)
@@ -87,17 +85,9 @@ weit, denn das passt auf hundert Texte. „Wie Bäume Städte kühlen“ deckt d
 - Erklärung: Wer nicht gelesen hat, braucht zuerst das Ganze, nicht eine Einzelheit.
 - Link: [../?via=tutor#zwei-antworten](../?via=tutor#zwei-antworten)
 
-### Aufgabe angaben-finden
-
-- Aufgabe: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Bericht – Textsorte; ‚Ein Jahr mit Bienen‘ – Titel; Noah Lang – Verfasser; 2020 – Jahr; die Arbeit einer Imkerin – Thema
-- Erklärung: Zum Basissatz gehören fünf Angaben, auch der Titel.
-- Link: [../?via=tutor#angaben-finden](../?via=tutor#angaben-finden)
-
 ### Aufgabe thema-waehlen
 
-- Aufgabe: „Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?
+- Aufgabe: „Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. (Text ausgedacht.) Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ um Lärmmessungen an einer Hauptstraße – Das ist eine Einzelheit.

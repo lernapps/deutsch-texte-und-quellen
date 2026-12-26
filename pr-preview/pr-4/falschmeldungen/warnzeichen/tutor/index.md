@@ -63,16 +63,12 @@ was, wann), zu unterhalten (ein Witz), zu verkaufen (Preis, Kaufknopf) oder zu �
 **Belege:** Steht da, woher das Wissen kommt, etwa als **Nachweis** unter der Meldung? „Forscher beweisen“ ohne
 Namen ist keiner. Schau auch an den **Rand**: Ein Kaufknopf neben der Meldung verrät, wer daran verdient.
 
+Aus den vier Antworten wird dein Urteil über die Meldung. Gut ist: ein Name mit Fachbezug, ein Datum, das zum
+Thema passt, der Zweck informieren und genannte Quellen. Sind alle vier gut, ist die Meldung **verlässlich**.
+Sie ist **nicht verlässlich**, wenn drei Antworten nicht gut sind, oder wenn ein Beleg fehlt und dazu kein Name
+dasteht oder jemand verkaufen will. Alles dazwischen heißt **mit Vorsicht**.
+
 **Merke: Nicht der Ton entscheidet, sondern Wer, Wann, Wozu und Belege.**
-
-„Schlecht“ ist eine Antwort, wenn sie nicht zur ersten Zeile der Tabelle passt, etwa ein Name ohne Fachbezug,
-ein altes Datum, ein anderer Zweck als informieren oder nur „Fachleute sagen“.
-
-Aus den vier Antworten wird dein Urteil über eine Quelle:
-- Urteil | Wann
-- verlässlich | alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt
-- nicht verlässlich | drei Antworten sind schlecht. Oder: kein Beleg und dazu kein Name oder ein Verkauf
-- mit Vorsicht | alles dazwischen
 
 ### Meldungen prüfen
 
@@ -84,7 +80,7 @@ Aus den vier Antworten wird dein Urteil über eine Quelle:
 
 ### Aufgabe ton-beweis
 
-- Aufgabe: A: „UNFASSBAR: Monsterfisch im Stadtsee!“ Von Mira Sauer, betreut die Gewässer im Angelverein, vor 3 Tagen, Quelle: Fangprotokoll mit Foto. B: „Im Stadtsee wurde ein großer Fisch gefangen.“ Weitergeleitet, ohne Namen und Datum, „Angler sagen das.“ Welcher Meldung traust du eher?
+- Aufgabe: A: „UNFASSBAR: Monsterfisch im Stadtsee!“ Von Mira Sauer, betreut die Gewässer im Angelverein, vor 3 Tagen, Quelle: Fangprotokoll mit Foto. B: „Im Stadtsee wurde ein großer Fisch gefangen.“ Weitergeleitet, ohne Namen und Datum, „Angler sagen das.“ (Beide sind ausgedacht.) Welcher Meldung traust du eher?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ B, weil sie ruhig und sachlich klingt – Der Ton ist kein Beweis.

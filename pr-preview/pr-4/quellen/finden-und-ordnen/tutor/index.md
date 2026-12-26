@@ -78,7 +78,7 @@ wieder, kannst du die Quelle nicht angeben. Such sie neu oder eine andere, sonst
 
 ### Aufgabe zwei-ausgaben
 
-- Aufgabe: In deiner Liste steht: „Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12.“ Vom Buch gibt es zwei Ausgaben, 2020 und 2023, mit verschiedenen Seitenzahlen. Was passiert jemandem, der nachsehen will?
+- Aufgabe: In deiner Liste steht: „Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12.“ Vom (ausgedachten) Buch gibt es zwei Ausgaben, 2020 und 2023, mit verschiedenen Seitenzahlen. Was passiert jemandem, der nachsehen will?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er findet das Buch nicht, weil der Name am Anfang steht. – Der Name am Anfang hilft beim Suchen.
@@ -91,20 +91,20 @@ wieder, kannst du die Quelle nicht angeben. Such sie neu oder eine andere, sonst
 
 ### Aufgabe was-fehlt
 
-- Aufgabe: „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag, S. 57.“ Was fehlt?
+- Aufgabe: Ein ausgedachtes Buch: „Berg, Jonas: Wie Bienen reden. Uferverlag 2019, S. 57.“ Was fehlt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ das Erscheinungsjahr – Nach dem Verlag steht in der Form das Jahr.
+  - ✓ der Ort des Verlags – In der Form steht der Ort vor dem Verlag.
   - ✗ der Name des Autors – Er steht am Anfang.
   - ✗ die Seitenzahl – Sie steht am Ende.
   - ✗ der Titel des Buches – Er steht nach dem Doppelpunkt.
-- Lösung: das Erscheinungsjahr
-- Erklärung: Ohne Jahr weiß man nicht, welche Ausgabe gemeint ist.
+- Lösung: der Ort des Verlags
+- Erklärung: Jeder Teil der Form hilft, genau dieses Buch zu finden.
 - Link: [../?via=tutor#was-fehlt](../?via=tutor#was-fehlt)
 
 ### Aufgabe liste-ordnen
 
-- Aufgabe: Ordne die Angaben der Liste von A bis Z.
+- Aufgabe: Ordne die Angaben der Liste (ausgedacht) von A bis Z.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Berg, Jonas: Wie Bienen reden. …, 2. Berger, Anna: Obst und Bienen. …, 3. Imkerverein Flussdorf: So tanzen Bienen. …, 4. Roth, Mia: Schlaf verstehen. …, 5. Schlafberatung Hafenau: Wann werden Jugendliche müde. …
 - Erklärung: Bei gleichem Anfang entscheidet der nächste Buchstabe. Einrichtungen stehen unter ihrem Namen.
