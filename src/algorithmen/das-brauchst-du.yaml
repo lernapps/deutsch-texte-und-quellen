@@ -16,9 +16,9 @@ blocks:
       - text: "Eine der beiden hat sich beim Suchen vertippt"
         correct: false
         info: "Es wurde dasselbe Wort gesucht."
-      - text: "Die Reihenfolge wird nach Regeln und Signalen berechnet"
+      - text: "Die Reihenfolge wird nach Regeln und deinen Spuren berechnet"
         correct: true
-        info: "Zum Beispiel Ort oder frühere Suchen."
+        info: "Zum Beispiel dein Ort oder frühere Suchen."
       - text: "Eine Suchmaschine würfelt die Reihenfolge jedes Mal"
         correct: false
         info: "Sie folgt Regeln, die du nicht kennst."

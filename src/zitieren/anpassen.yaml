@@ -17,18 +17,18 @@ blocks:
     blocks:
       - type: single-choice
         id: sinn-aendern
-        text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Was stimmt?"
+        text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Die Klammer […] heißt: Hier hat Tom Wörter weggelassen. Sagt sein Zitat noch dasselbe?"
         options:
-          - text: "Der Sinn ist verändert, denn die Bedingung fehlt"
+          - text: "Nein, denn die Bedingung fehlt jetzt"
             correct: true
             info: "Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger."
-          - text: "Alles ist gut, denn jede Lücke ist gekennzeichnet"
+          - text: "Ja, denn die Lücke ist gekennzeichnet"
             correct: false
             info: "Kennzeichnen reicht nicht, der Sinn muss gleich bleiben."
-          - text: "Nur die eckigen Klammern müssten rund sein"
+          - text: "Ja, denn alle übrigen Wörter stimmen"
             correct: false
-            info: "Eigene Änderungen stehen in eckigen Klammern."
-          - text: "Ein Zitat darf man überhaupt nicht kürzen"
+            info: "Die Wörter stimmen, aber zusammen sagen sie nun etwas anderes."
+          - text: "Nein, denn man darf nichts weglassen"
             correct: false
             info: "Kürzen ist erlaubt, wenn der Sinn bleibt."
         explanation: "Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern."

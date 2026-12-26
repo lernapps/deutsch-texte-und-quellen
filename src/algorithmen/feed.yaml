@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Bisher hast du geprüft, ob eine Meldung stimmt. Aber warum bekommst du gerade diese Meldungen und Videos zu
+      Was du im Netz tust, kann gespeichert werden. Warum also bekommst du gerade diese Meldungen und Videos zu
       sehen und deine Freundin ganz andere? Wenn du das weißt, merkst du, was dir ein Feed **nicht** zeigt.
   - type: section
     id: fund
@@ -153,18 +153,18 @@ blocks:
             - { seed: 1, answer: { reaktion: {}, vorhersage: tiere } }
       - type: single-choice
         id: vorhersage-vergleich
-        text: "Mara gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Jonas sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2."
+        text: "Nora gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Paul sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2."
         options:
-          - text: "Bei Mara, denn ein Like zählt am meisten"
+          - text: "Bei Nora, denn ein Like zählt am meisten"
             correct: false
             info: "2 + 3 − 3 ergibt 2."
-          - text: "Bei Jonas, mit 6 gegen 2 Punkte"
+          - text: "Bei Paul, denn viermal Ansehen zählt mehr"
             correct: true
-            info: "Viermal Ansehen summiert sich, das Überspringen frisst das Like auf."
-          - text: "Bei beiden gleich viele Punkte"
+            info: "Paul hat 6 Punkte, Nora 2: Das Überspringen frisst ihr Like auf."
+          - text: "Bei beiden gleich, denn beide reagieren viermal"
             correct: false
-            info: "Rechne Schritt für Schritt."
-          - text: "Bei beiden bleibt nur 1 Punkt"
+            info: "Es zählt, wie man reagiert, nicht nur wie oft."
+          - text: "Bei keinem, denn Kochen verliert bei beiden"
             correct: false
-            info: "Keiner fällt so tief."
+            info: "Ansehen gibt Punkte dazu."
         explanation: "Viele kleine Signale können ein großes übertreffen."

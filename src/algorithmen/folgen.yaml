@@ -97,7 +97,7 @@ blocks:
         id: erklaeren-und-abwaegen
         task: |
           Dein Bruder Milo zeigt dir sein Handy: „Alle tragen jetzt Flitz-Sneaker, ich sehe nichts anderes mehr! Die
-          müssen super sein.“ Er hat dir aufgeschrieben, was er gemacht hat. Schreib ihm vier bis sechs Sätze zurück.
+          müssen super sein.“ Er hat dir aufgeschrieben, was er gemacht hat. Schreib ihm vier bis sechs Sätze zurück: Erkläre ihm, warum er das sieht und was das beweist und was nicht.
         material:
           - type: table
             caption: "Milos letzte Woche (ausgedacht)"
@@ -124,11 +124,11 @@ blocks:
       - type: open-task
         id: alles-zusammen
         task: |
-          Zum Schluss alles zusammen. Im Klassenchat steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist
-          bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben. Antworte in fünf bis sieben Sätzen: dein Urteil mit
-          Begründung, ein wörtliches Zitat mit Zeile und die Quellenangabe. Der Satz stammt aus einem Video: Erkläre
-          auch, warum jemand, der solche Videos ansieht, immer mehr davon sieht. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse
-          lernapps.net/deutsch-texte-und-quellen, Abruf: heute.
+          Zum Schluss alles zusammen. Im Klassenchat steht ein Satz aus einem Video: „Jugendliche brauchen nur 5 Stunden
+          Schlaf, das ist bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben, und eine schreibt: „Solche Videos sehe
+          ich dauernd, da muss was dran sein.“ Antworte in fünf bis sieben Sätzen: Stimmt der Satz, was steht dazu
+          wörtlich im Text, woher stammt der Text, und warum sieht sie solche Videos so oft? Den Text gibst du wie eine
+          Internetseite an: Urheber „Text für diese App“, Adresse lernapps.net/deutsch-texte-und-quellen, Abruf heute.
         material:
           - type: table
             caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026, nach Paruthi u. a. 2016 und Ghotbi u. a. 2024)"
@@ -143,9 +143,9 @@ blocks:
         points:
           - text: "Die Behauptung ist falsch: Fachleute empfehlen für 13 bis 18 Jahre 8 bis 10 Stunden. Drei „Stimmt!“ sind kein Beleg."
             source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
-          - text: "Mein Zitat gibt den Wortlaut wieder, in Anführungszeichen und mit Zeile."
+          - text: "Ich zitiere die Empfehlung aus den Zeilen 12 bis 14 wörtlich, in Anführungszeichen und mit Zeile."
             source: /zitieren/belegen/#regel
-          - text: "Meine Quellenangabe nennt Urheber, Titel, Adresse und den Tag des Abrufs."
+          - text: "Meine Angabe lautet: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: heutiges Datum)."
             source: /quellen/angabe-bauen/#regel
           - text: "Ich erkläre, dass Ansehen und Liken Signale sind, nach denen ein Feed mehr solche Videos zeigt."
             source: /algorithmen/feed/#regel

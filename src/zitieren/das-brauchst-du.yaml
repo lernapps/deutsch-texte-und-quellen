@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Das brauchst du hier
+title: Das brauchst du
+description: Wiederholung vor dem Zitieren.
 recap: deutsch/textbelege-angeben
 scope: |
   Wiederholung: Wer etwas über einen Text behauptet, belegt es mit einer Textstelle oder einer Zeilenangabe, damit
@@ -16,13 +17,12 @@ blocks:
       - type: text
         text: |
           Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie bewegt sich tanzend vor den übrigen Bienen (vgl. Z. 4 f.).
-  - type: note
-    title: Zur Erinnerung
-    blocks:
-      - type: text
-        text: |
-          **Z. 4 f.** heißt: Zeile 4 und die folgende. **vgl.** (vergleiche) steht davor, wenn du die Stelle nicht wörtlich
-          übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du aus den letzten Seiten kennst.
+  - type: table
+    caption: "Die Zeilen 4 und 5 aus „Wie Bienen den Weg beschreiben“"
+    header: [Zeile, Text]
+    rows:
+      - ["4", "Dafür nutzt sie etwas Besonderes: Sie tanzt"]
+      - ["5", "vor den anderen auf der senkrechten Wabe."]
   - type: self-test
     question: "Du behauptest über einen Text: „Die Biene nutzt für ferne Ziele einen anderen Tanz.“ Welcher Beleg macht das nachprüfbar?"
     options:

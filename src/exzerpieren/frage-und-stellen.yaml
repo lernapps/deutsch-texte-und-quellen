@@ -10,7 +10,7 @@ blocks:
     text: |
       Beim Markieren hast du hervorgehoben, was in einem Text wichtig ist. Aber wichtig wofür? Wenn du für ein Referat
       oder für einen Streit zu Hause („Warum komme ich morgens nicht aus dem Bett?“) etwas nachliest, willst du aus
-      einem langen Text nur das holen, was dir weiterhilft.
+      einem langen Text nur das holen, was dir weiterhilft. Lies zuerst den Text unten und vergleiche dann die Zettel.
   - type: section
     id: fund
     title: Zwei Zettel, ein Text
@@ -19,6 +19,39 @@ blocks:
         id: zwei-zettel
         text: "Tom und Mia haben denselben Text über Schlaf gelesen und völlig verschiedene Sätze herausgeschrieben. Beide haben richtig gearbeitet. Wie kann das sein?"
         material:
+          - type: quote
+            text: |
+              Viele Jugendliche kommen abends schlecht ins
+              Bett und morgens schlecht heraus. Das liegt
+              nicht nur an der Gewohnheit. In uns läuft eine
+              innere Uhr, die mitbestimmt, wann wir müde
+              werden und wann wir wach sind.
+
+              Diese Uhr verschiebt sich im Lauf des Lebens.
+              Im Jugendalter geht sie am spätesten: Viele
+              werden erst spät am Abend müde. Der Wecker
+              klingelt aber weiterhin früh, weil die Schule
+              früh beginnt.
+
+              Dabei brauchen Jugendliche viel Schlaf.
+              Eine Gruppe von Fachleuten aus der
+              Schlafmedizin empfiehlt für das Alter von 13
+              bis 18 Jahren 8 bis 10 Stunden in 24 Stunden.
+              Wer an Schultagen zu wenig schläft, holt den
+              Schlaf oft am Wochenende nach.
+
+              Dann liegen die Schlafzeiten an freien Tagen
+              ganz anders als an Schultagen. Fachleute
+              nennen das „sozialen Jetlag“: Der Körper lebt
+              gewissermaßen in zwei Zeitzonen. Bei
+              Jugendlichen ist dieser Unterschied besonders
+              ausgeprägt.
+
+              Manche Schulen beginnen deshalb später.
+              Ob das hilft, wird in Studien untersucht.
+            origin: { author: Text für diese App, work: Warum Jugendliche morgens müde sind, year: 2026 }
+            source: "eigener Text nach Paruthi u. a., Journal of Clinical Sleep Medicine 2016, und Ghotbi u. a., Bundesgesundheitsblatt 2024"
+            licence: CC-BY-4.0
           - type: table
             caption: Zwei Notizzettel zum selben Text
             header: [Tom hat notiert, Mia hat notiert]
@@ -69,9 +102,12 @@ blocks:
         text: Drei Leute lesen den Text mit je einer Frage. Welchen Satz schreibt jede Person heraus?
         pairs:
           - { left: "Warum wird man im Jugendalter erst spät müde?", right: "„Im Jugendalter geht sie am spätesten“" }
-          - { left: "Wie nennt man den Unterschied der Schlafzeiten?", right: "Fachleute nennen das ‚sozialen Jetlag‘" }
+          - {
+              left: "Wie nennt man den Unterschied der Schlafzeiten?",
+              right: "„Fachleute nennen das ‚sozialen Jetlag‘“",
+            }
           - { left: "Was weiß man noch nicht sicher?", right: "„Ob das hilft, wird in Studien untersucht“" }
-        distractors: ["„In uns läuft eine innere Uhr“"]
+        distractors: ["„Dabei brauchen Jugendliche viel Schlaf“"]
         explanation: Zu jeder Frage passt nur der Satz, der sie beantwortet, nicht jeder Satz zum Thema.
       - type: vue-component
         id: passt-zur-frage

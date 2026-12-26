@@ -1,6 +1,6 @@
 # Erfundene Suchtreffer.
 - id: turnschuhe
-  auftrag: "Du suchst: Turnschuhe."
+  auftrag: "Du suchst: Turnschuhe. Die Treffer sind ausgedacht."
   faecher:
     - { id: anzeige, name: als Werbung gekennzeichnet }
     - { id: treffer, name: nicht gekennzeichnet }
@@ -26,7 +26,7 @@
       }
     - {
         id: d,
-        text: "Wikipedia: Sportschuh – Aufbau und Geschichte",
+        text: "Lexikon: Sportschuh – Aufbau und Geschichte",
         fach: treffer,
         hinweis: "Wirbt jemand für ein Produkt?",
       }

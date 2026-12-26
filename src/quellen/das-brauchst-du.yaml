@@ -16,7 +16,7 @@ blocks:
       - text: "Die Adresse der Seite, denn darin steht alles"
         correct: false
         info: "Urheber und Titel fehlen oft in der Adresse."
-      - text: "Wer sie gemacht hat, Titel, Adresse und den Tag, an dem du liest"
+      - text: "Wer sie gemacht hat, Titel, Adresse und Tag"
         correct: true
         info: "Seiten ändern sich, darum auch der Tag."
       - text: "Den Namen der Suchmaschine und die Suchwörter"

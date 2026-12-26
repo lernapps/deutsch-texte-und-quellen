@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: single-choice
         id: zwei-ausgaben
-        text: "In deiner Liste steht: „Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12.“ Vom Buch gibt es zwei Ausgaben, 2020 und 2023, mit verschiedenen Seitenzahlen. Was passiert jemandem, der nachsehen will?"
+        text: "In deiner Liste steht: „Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12.“ Vom (ausgedachten) Buch gibt es zwei Ausgaben, 2020 und 2023, mit verschiedenen Seitenzahlen. Was passiert jemandem, der nachsehen will?"
         options:
           - text: "Er findet das Buch nicht, weil der Name am Anfang steht."
             correct: false
@@ -57,24 +57,24 @@ blocks:
       - type: single-choice
         id: was-fehlt
         text: |
-          „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag, S. 57.“ Was fehlt?
+          Ein ausgedachtes Buch: „Berg, Jonas: Wie Bienen reden. Uferverlag 2019, S. 57.“ Was fehlt?
         options:
-          - text: das Erscheinungsjahr
+          - text: "der Ort des Verlags"
             correct: true
-            info: Nach dem Verlag steht in der Form das Jahr.
-          - text: der Name des Autors
+            info: "In der Form steht der Ort vor dem Verlag."
+          - text: "der Name des Autors"
             correct: false
-            info: Er steht am Anfang.
-          - text: die Seitenzahl
+            info: "Er steht am Anfang."
+          - text: "die Seitenzahl"
             correct: false
-            info: Sie steht am Ende.
-          - text: der Titel des Buches
+            info: "Sie steht am Ende."
+          - text: "der Titel des Buches"
             correct: false
-            info: Er steht nach dem Doppelpunkt.
-        explanation: Ohne Jahr weiß man nicht, welche Ausgabe gemeint ist.
+            info: "Er steht nach dem Doppelpunkt."
+        explanation: Jeder Teil der Form hilft, genau dieses Buch zu finden.
       - type: ordering
         id: liste-ordnen
-        text: Ordne die Angaben der Liste von A bis Z.
+        text: Ordne die Angaben der Liste (ausgedacht) von A bis Z.
         items:
           - "Berg, Jonas: Wie Bienen reden. …"
           - "Berger, Anna: Obst und Bienen. …"

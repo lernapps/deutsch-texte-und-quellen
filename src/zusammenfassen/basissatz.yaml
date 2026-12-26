@@ -64,20 +64,9 @@ blocks:
     id: uebung
     title: Basissätze prüfen und bauen
     blocks:
-      - type: matching
-        id: angaben-finden
-        text: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
-        pairs:
-          - { left: "Bericht", right: "Textsorte" }
-          - { left: "‚Ein Jahr mit Bienen‘", right: "Titel" }
-          - { left: "Noah Lang", right: "Verfasser" }
-          - { left: "2020", right: "Jahr" }
-          - { left: "die Arbeit einer Imkerin", right: "Thema" }
-        distractors: ["Meinung"]
-        explanation: Zum Basissatz gehören fünf Angaben, auch der Titel.
       - type: single-choice
         id: thema-waehlen
-        text: "„Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?"
+        text: "„Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. (Text ausgedacht.) Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?"
         options:
           - text: "um Lärmmessungen an einer Hauptstraße"
             correct: false

@@ -41,7 +41,7 @@
         id: f,
         text: "Zum Glück sorgen Bienen dafür, dass wir Obst haben.",
         fach: wertung,
-        hinweis: "Achte auf „zum Glück“.",
+        hinweis: "Steht das so im Text, oder urteilt hier jemand?",
         grenzfall: "Bestäubung steht im Text, aber „zum Glück“ ist eine Wertung.",
       }
     - {

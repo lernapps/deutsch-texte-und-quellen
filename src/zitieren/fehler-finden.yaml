@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fehler im Zitat finden
-description: Fremde und eigene Zitate am Original prüfen und einen Absatz mit Zitaten schreiben.
+description: Fremde und eigene Zitate am Original prüfen und den Absatz eines Mitschülers gegenlesen.
 competencies: [zitieren]
 scope: |
   Ein Zitat prüft man Wort für Wort am Original: Stimmen Wortlaut, Anführungszeichen, Zeilenangabe und sind
@@ -56,15 +56,6 @@ blocks:
           spricht, und dann, was dein Satz behauptet.
 
           **Merke: Erst Wort für Wort, dann: Belegt die Stelle, was ich sage?**
-      - type: example
-        title: Ein Absatz, in dem jedes Zitat eingeführt und erklärt wird
-        blocks:
-          - type: text
-            text: |
-              Bienen sind auch für den Obstbau wichtig. Der Text erklärt das so: „Beim Sammeln tragen sie Pollen von
-              Blüte zu Blüte“ (Z. 24 f.). Fehlt das, leidet die Ernte, denn „[o]hne Bestäubung wachsen an den Bäumen
-              weniger Früchte“ (Z. 26 f.). Das [o] zeigt: Im Original steht ein großes „O“, hier geht der eigene Satz
-              weiter.
   - type: section
     id: uebung
     title: Gegenlesen
@@ -188,5 +179,5 @@ blocks:
         solution: |
           Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der
           Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür
-          nicht. Schreib also: Beim Schwänzeltanz „steht für die Richtung zum Ziel“ (Z. 11 f.) der gerade Lauf. Satz 3
+          nicht. Schreib also: Beim Schwänzeltanz gilt: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel“ (Z. 11 f.). Satz 3
           steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).

@@ -1,10 +1,23 @@
 - id: urteile
-  auftrag: "Was ist mit diesen Aussagen?"
+  auftrag: "Was ist mit diesen Aussagen? Alle sind ausgedacht."
   faecher:
+    - { id: belegt, name: belegt }
     - { id: falsch, name: falsch }
     - { id: meinung, name: Meinung }
     - { id: offen, name: unbestätigt }
   karten:
+    - {
+        id: nachtbus,
+        text: "Ab Montag fährt ein Nachtbus. Der Fahrplan der Verkehrsbetriebe nennt ihn.",
+        fach: belegt,
+        hinweis: "Spricht ein Beleg dafür oder dagegen?",
+      }
+    - {
+        id: bad,
+        text: "Das Freibad öffnet am 1. Mai. So steht es auf der Seite der Stadt.",
+        fach: belegt,
+        hinweis: "Wer sagt das, und kann man es nachlesen?",
+      }
     - {
         id: schule,
         text: "Die Schule bleibt morgen geschlossen. Auf der Schulseite steht: Unterricht wie immer.",
@@ -13,7 +26,7 @@
       }
     - {
         id: socken,
-        text: "Socken links herum machen schlauer. Mehrere große Tests mit zusammen 2000 Erwachsenen fanden keinen Unterschied.",
+        text: "Socken links herum machen schlauer. Mehrere große Tests mit zusammen 2000 Erwachsenen zeigen: Beide Gruppen schnitten gleich ab.",
         fach: falsch,
         hinweis: "Spricht ein Test dagegen?",
       }

@@ -9,8 +9,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Ein Zitat hat eine Zeile. Die nützt aber nur, wenn man weiß, **in welchem Text** diese Zeile steht. Du kennst
-      das aus dem Alltag: Jemand sagt „Das habe ich irgendwo gelesen“, und nachsehen kann es niemand.
+      Du hast dir gemerkt, woher etwas stammt. Aber was genau musst du aufschreiben, damit auch jemand anders es findet?
+      Du kennst das aus dem Alltag: Jemand sagt „Das habe ich irgendwo gelesen“, und nachsehen kann es niemand.
   - type: section
     id: fund
     title: Zwei Zettel in der Bücherei

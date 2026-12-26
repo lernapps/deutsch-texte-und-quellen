@@ -39,8 +39,9 @@ blocks:
       - type: text
         text: |
           Nichts zu finden heißt nur: Du weißt es noch nicht. Dann ist die Behauptung **unbestätigt**. **Falsch** ist sie
-          erst, wenn zuverlässige Belege zeigen, dass sie nicht stimmt. Sagt ein Satz, wie jemand etwas findet („zu
-          teuer“, „eine Frechheit“), ist er eine **Meinung**: Man kann sie teilen oder nicht, aber nicht messen.
+          erst, wenn zuverlässige Belege zeigen, dass sie nicht stimmt. **Belegt** ist sie, wenn zuverlässige Belege
+          zeigen, dass sie stimmt. Sagt ein Satz, wie jemand etwas findet („zu teuer“, „eine Frechheit“), ist er eine
+          **Meinung**: Man kann sie teilen oder nicht, aber nicht messen.
 
           Eine Nachricht kann alles zugleich enthalten. Deshalb teilst du sie in ihre Behauptungen und urteilst über
           jede für sich. Trenne dabei: „verlässlich“ sagst du über eine **Quelle**, „falsch“ oder „unbestätigt“ über
@@ -68,11 +69,11 @@ blocks:
                 seed: 1,
                 answer:
                   {
-                    "socken": "falsch",
-                    "eis": "meinung",
+                    "bad": "belegt",
                     "laden": "offen",
-                    "bus": "meinung",
                     "plan": "meinung",
+                    "fisch": "offen",
+                    "socken": "falsch",
                     "witz": "offen",
                   },
               }
@@ -99,7 +100,7 @@ blocks:
         id: urteil-schreiben
         task: |
           Dein Onkel hat in den Familienchat eine Nachricht weitergeleitet. Du hast auf der Seite der Bücherei
-          nachgesehen. Antworte ihm freundlich in vier bis sechs Sätzen.
+          nachgesehen. Antworte ihm freundlich in vier bis sechs Sätzen und sag ihm zu jeder Behauptung der Nachricht, was du weißt.
         material:
           - type: quote
             text: |
@@ -110,7 +111,7 @@ blocks:
             licence: CC-BY-4.0
           - type: table
             caption: "Seite der Stadtbücherei Flussdorf, 1. Dezember 2026 (ausgedacht)"
-            header: [Aushang]
+            header: [Auf der Seite steht]
             rows:
               - ["Ab 1. Januar 2027 zahlen Erwachsene 20 Euro im Jahr."]
               - ["Für Kinder und Jugendliche bleibt die Ausleihe kostenlos."]
@@ -119,12 +120,12 @@ blocks:
             source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
           - text: "„Eine Frechheit“ ist eine Meinung. Die darf man haben, aber man kann sie nicht prüfen."
             source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
-          - text: "Dass die Bücherei bald schließt, ist unbestätigt: Der Aushang sagt nichts dazu."
+          - text: "Dass die Bücherei bald schließt, ist unbestätigt: Die Seite der Bücherei sagt nichts dazu."
             source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
           - text: "Ich bitte darum, nicht weiterzuleiten, und schlage vor, wegen der Schließung bei der Bücherei nachzufragen."
             source: /falschmeldungen/querlesen-und-bild/#regel
         solution: |
           Hallo Onkel, ich habe nachgeschaut: Die Bücherei nimmt ab Januar 20 Euro im Jahr, nicht im Monat, und das nur
           von Erwachsenen. Ob man das frech findet, ist Geschmackssache. Dass sie bald zumacht, habe ich nirgends
-          bestätigt gefunden, auf dem Aushang steht davon nichts. Ich frage bei der Bücherei nach. Bitte leite die
+          bestätigt gefunden, auf der Seite der Bücherei steht davon nichts. Ich frage bei der Bücherei nach. Bitte leite die
           Nachricht solange nicht weiter.

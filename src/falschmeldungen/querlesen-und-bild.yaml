@@ -58,7 +58,7 @@ blocks:
           - "stutzen und nicht sofort weiterleiten"
           - "bei anderen Stellen und zur Herkunft des Fotos suchen"
           - "vergleichen, ob Ort, Zeit und Inhalt zur Meldung passen"
-          - "erst dann urteilen und entscheiden, ob ich es teile"
+          - "urteilen und entscheiden, ob ich es teile"
         explanation: Erst innehalten, dann suchen, vergleichen und zuletzt urteilen.
       - type: vue-component
         id: was-bestaetigt
@@ -86,44 +86,16 @@ blocks:
           Das Foto von der Straße ist echt. Eine Suche zeigt: Es wurde schon vor vier Jahren in einer anderen Stadt
           veröffentlicht. Was gilt für „Heute in Flussdorf!“?
         options:
-          - text: Das Foto belegt die Meldung nicht, denn es zeigt etwas anderes.
+          - text: "Das Foto belegt die Meldung nicht, denn es zeigt etwas anderes."
             correct: true
-            info: Echt heißt nicht passend. Ort und Zeit stimmen nicht.
-          - text: Die Meldung ist damit sicher bewiesen, weil das Foto echt ist.
+            info: "Echt heißt nicht passend. Ort und Zeit stimmen nicht."
+          - text: "Die Meldung ist damit belegt, weil das Foto nicht bearbeitet ist."
             correct: false
-            info: Das Foto stammt aus anderer Zeit und von anderem Ort.
-          - text: In Flussdorf ist damit garantiert nichts überflutet worden.
+            info: "Das Foto stammt aus anderer Zeit und von anderem Ort."
+          - text: "In Flussdorf ist heute nichts überflutet, weil das Foto alt ist."
             correct: false
-            info: Das falsche Foto sagt nichts darüber, ob heute Wasser auf den Straßen steht.
-          - text: Ein altes Foto ist bei Wetterereignissen immer in Ordnung.
+            info: "Das alte Foto sagt nichts darüber, ob heute Wasser auf den Straßen steht."
+          - text: "Das Foto passt trotzdem, weil Überflutungen überall ähnlich sind."
             correct: false
-            info: Gerade beim Wetter kommt es auf den Tag an.
+            info: "Ein ähnliches Bild zeigt nicht, was heute in Flussdorf ist."
         explanation: Ein Bild belegt nur, was es wirklich zeigt und wann.
-      - type: vue-component
-        id: meldung-knapp
-        component: QuellenCheck
-        props:
-          themen: { data: quellenthemen }
-          quellentypen: { data: quellentypen }
-          meldungen: { data: meldungen }
-          checkfragen: { data: checkfragen }
-          bisKapitel: 4
-          aktiv: "wer,wann,wozu,belege"
-          typen: beitrag
-          urteil: true
-          knapp: true
-        examples:
-          accepted:
-            - {
-                seed: 1,
-                answer:
-                  {
-                    "wer": { "wert": "fach", "stelle": "autor" },
-                    "wann": { "wert": "passt", "stelle": "datum" },
-                    "wozu": { "wert": "verkaufen", "stelle": "rand" },
-                    "belege": { "wert": "keine", "stelle": "beleg" },
-                    "urteil": "nicht",
-                  },
-              }
-          rejected:
-            - { seed: 1, answer: {} }

@@ -54,6 +54,13 @@ blocks:
       - type: multiple-choice
         id: praesens
         text: "Lea hat eine Zusammenfassung zum Bienentext geschrieben. Welche Sätze muss sie ändern?"
+        material:
+          - type: table
+            caption: Zwei Sätze aus dem Originaltext
+            header: [Original]
+            rows:
+              - ["„Liegt das Futter nah, tanzt sie einen Rundtanz.“"]
+              - ["„Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“"]
         options:
           - text: "„Der Text erklärte, wie Bienen einander Futter melden.“"
             correct: true
@@ -120,7 +127,6 @@ blocks:
             source: /zusammenfassen/kernaussagen/#regel
           - text: "Ich sage, dass manche Schulen später beginnen und dass noch untersucht wird, ob das hilft."
             source: /zusammenfassen/eigene-worte/#regel
-          - { text: "Ich schreibe im Präsens, in eigenen Worten und ohne meine Meinung.", kind: form }
         solution: |
           In dem Sachtext „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)
           geht es darum, warum viele Jugendliche morgens schwer aus dem Bett kommen. Ein Grund ist die innere Uhr: Im

@@ -23,13 +23,13 @@ blocks:
           - text: "Der Dienst weiß, dass in deiner Familie ein Baby da ist"
             correct: false
             info: "Er kennt nur deine Suchbegriffe."
-          - text: "Das Profil vermutet ein Interesse und liegt hier daneben"
+          - text: "Der Dienst vermutet ein Interesse und liegt hier daneben"
             correct: true
             info: "Vermutungen aus Spuren können falsch sein."
           - text: "Werbung hat mit deiner Suche gar nichts zu tun"
             correct: false
             info: "Suchbegriffe sind ein Signal."
-          - text: "Vermutungen eines Nutzerprofils stimmen immer"
+          - text: "Was der Dienst vermutet, ist damit auch bewiesen"
             correct: false
             info: "Dieses Beispiel zeigt das Gegenteil."
         explanation: "Ein Profil besteht aus Vermutungen, nicht aus Wissen."
@@ -60,7 +60,7 @@ blocks:
         id: signal-schluss
         text: "Welches Signal entsteht dabei?"
         pairs:
-          - { left: "Du schaust ein Video dreimal hintereinander", right: "Verweildauer" }
+          - { left: "Du schaust ein langes Video bis zum Ende", right: "Verweildauer" }
           - { left: "Du schickst jemandem ein Rezept", right: "Teilen" }
           - { left: "Du öffnest die App jeden Morgen im Bus", right: "Ort und Uhrzeit" }
           - { left: "Du tippst „Gitarre Anfänger“ ein", right: "Suchbegriff" }

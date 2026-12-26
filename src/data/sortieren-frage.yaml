@@ -3,7 +3,7 @@
   auftrag: "Deine Frage: Warum sind Jugendliche morgens müde?"
   faecher:
     - { id: ja, name: beantwortet die Frage }
-    - { id: nein, name: passt nicht }
+    - { id: nein, name: beantwortet sie nicht }
   karten:
     - {
         id: spaet,
@@ -54,7 +54,7 @@
   auftrag: "Deine Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?"
   faecher:
     - { id: ja, name: beantwortet die Frage }
-    - { id: nein, name: passt nicht }
+    - { id: nein, name: beantwortet sie nicht }
   karten:
     - {
         id: menge,

@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2 }
+failedChecks: { checks-pass: 3 }
 ---
 
 # Increment: ueberarbeitung
@@ -129,10 +129,11 @@ Muster des Leitfadens und vorhandene Komponenten, unverändert. Neu ist nur der 
 - [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
 - [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
+- [x] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+      Creator: Orchestrator: Weiter bis Fertig ohne Zwischenstopp.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
@@ -169,12 +170,16 @@ Muster des Leitfadens und vorhandene Komponenten, unverändert. Neu ist nur der 
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit: Überarbeitung gebaut, Pull Request #4 mit Vorschau. Recherche und Plan bestätigt. Zusammenführen und
+Veröffentlichen macht die Orchestrator-Session.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine. Nach dem Ja zu Recherche und Plan kam nur ein Hinweis zu Quellen der Schlaf-Fakten (Orchestrator-Session).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- „Text für diese App“ bleibt als Urheber der eigenen Übungstexte stehen (Prüferfund, nicht geändert).
+- Der Schreibfahrplan bleibt auf der Exzerpt-Seite und ist jetzt an die Exzerpt-Aufgabe gebunden.
+- Die letzten Korrekturen nach der Abschlussprüfung hat kein zweiter Prüfer gelesen.
+- Nicht mit echten Lernenden erprobt.

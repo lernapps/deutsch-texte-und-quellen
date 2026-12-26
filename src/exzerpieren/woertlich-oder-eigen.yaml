@@ -34,9 +34,9 @@ blocks:
           - text: "Alle drei, denn sie stehen im selben Exzerpt."
             correct: false
             info: "Auf ein Blatt kommt auch, was dir selbst einfällt."
-          - text: "Nur die letzte, denn sie klingt nach dir selbst."
+          - text: "Keine Zeile, denn nach zwei Wochen gilt ein Blatt nicht mehr."
             correct: false
-            info: "Gefragt war der Wortlaut des Textes, und auch das Klingen verrät ihn nicht."
+            info: "Ein Blatt verfällt nicht. Es fehlen nur die Zeichen."
           - text: "Am Blatt allein kann man das nicht sehen."
             correct: true
             info: "Nirgends steht, was abgeschrieben, umformuliert oder selbst gedacht ist."
@@ -92,6 +92,22 @@ blocks:
             correct: false
             info: "Die Zeile steht dabei."
         explanation: "Frage und Quelle stehen oben, darunter die Stellen mit Zeile."
+      - type: table
+        caption: "Der Text in den Zeilen 7 bis 18, zum Vergleichen für die nächste Aufgabe"
+        header: [Zeile, Text]
+        rows:
+          - ["7", "Im Jugendalter geht sie am spätesten: Viele"]
+          - ["8", "werden erst spät am Abend müde. Der Wecker"]
+          - ["9", "klingelt aber weiterhin früh, weil die Schule"]
+          - ["10", "früh beginnt."]
+          - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
+          - ["12", "Eine Gruppe von Fachleuten aus der"]
+          - ["13", "Schlafmedizin empfiehlt für das Alter von 13"]
+          - ["14", "bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."]
+          - ["15", "Wer an Schultagen zu wenig schläft, holt den"]
+          - ["16", "Schlaf oft am Wochenende nach."]
+          - ["17", "Dann liegen die Schlafzeiten an freien Tagen"]
+          - ["18", "ganz anders als an Schultagen. Fachleute"]
       - type: vue-component
         id: notizen-sortieren
         component: Sortieren
@@ -99,7 +115,7 @@ blocks:
           runden: { data: sortieren-notiz }
           anzahl: 6
           texte:
-            karte: "Was für ein Eintrag ist das?"
+            karte: "Auf diesen Zetteln fehlen die Zeichen. Vergleiche mit dem Text: Was ist es?"
             falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jeden Eintrag zu."
             grenzfall: Grenzfall
@@ -149,9 +165,7 @@ blocks:
         explanation: "Vergleiche jeden Eintrag mit dem Text."
       - type: text
         text: |
-          Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher. Wer schreibt, klärt zuerst den **Anlass** (warum?), den
-          **Adressaten** (für wen?) und die **Schreibform** (was für ein Text?) und geht dann vier Schritte: Ziel, Plan,
-          Schreiben, Überarbeiten. Das heißt Schreibfahrplan.
+          Gleich schreibst du Aylin ein Exzerpt. Ordne vorher die Arbeitsschritte: Was tust du wann?
       - type: vue-component
         id: fahrplan-exzerpt
         component: Schreibfahrplan
@@ -211,11 +225,11 @@ blocks:
               - ["23", "Manche Schulen beginnen deshalb später."]
               - ["24", "Ob das hilft, wird in Studien untersucht."]
         points:
-          - text: Oben stehen eine Frage nach dem späteren Unterrichtsbeginn und die Quelle mit Titel und Jahr.
+          - text: Oben stehen eine Frage zum späteren Unterrichtsbeginn und die Quelle; an jeder Stelle sieht man, ob sie wörtlich, sinngemäß oder mein Gedanke ist.
             source: /exzerpieren/woertlich-oder-eigen/#regel
           - text: "Dafür spricht: Die innere Uhr macht Jugendliche erst spät müde, die Schule beginnt trotzdem früh (Z. 7–10)."
             source: /exzerpieren/frage-und-stellen/#regel
-          - text: "Dafür spricht: Jugendliche brauchen viel Schlaf, und wer an Schultagen zu wenig bekommt, holt ihn oft am Wochenende nach (Z. 11–16)."
+          - text: "Dafür spricht: Jugendliche brauchen viel Schlaf (Z. 11–14). Dazu passt auch, dass viele ihn am Wochenende nachholen."
             source: /exzerpieren/frage-und-stellen/#regel
           - text: "Offen ist: Ob ein späterer Beginn hilft, wird erst untersucht (Z. 24). Aylin darf nicht sagen, es sei bewiesen."
             source: /exzerpieren/frage-und-stellen/#regel
@@ -228,7 +242,7 @@ blocks:
 
           Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
 
-          Die innere Uhr geht im Jugendalter am spätesten (vgl. Z. 7).
+          Von der inneren Uhr her wird man als Jugendlicher erst spät müde (vgl. Z. 7 f.).
 
           „Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“ (Z. 8–10).
 
