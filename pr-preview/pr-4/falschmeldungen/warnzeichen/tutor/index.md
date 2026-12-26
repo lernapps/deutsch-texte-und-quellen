@@ -43,7 +43,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Warum ein lauter Ton allein nichts beweist.
 
-In deine Quellenliste kommt nur, was du selbst gesucht hast. Im Klassenchat ist es umgekehrt: Meldungen kommen
+In deine Quellenliste kommt, was du selbst ausgesucht und benutzt hast. Im Klassenchat ist es umgekehrt: Meldungen kommen
 zu dir, und oft steht darunter „Sofort teilen!“. Leitest du Falsches weiter, glauben es andere, weil es von dir
 kommt.
 
@@ -64,6 +64,9 @@ was, wann), zu unterhalten (ein Witz), zu verkaufen (Preis, Kaufknopf) oder zu �
 Namen ist keiner. Schau auch an den **Rand**: Ein Kaufknopf neben der Meldung verrät, wer daran verdient.
 
 **Merke: Nicht der Ton entscheidet, sondern Wer, Wann, Wozu und Belege.**
+
+„Schlecht“ ist eine Antwort, wenn sie nicht zur ersten Zeile der Tabelle passt, etwa ein Name ohne Fachbezug,
+ein altes Datum, ein anderer Zweck als informieren oder nur „Fachleute sagen“.
 
 Aus den vier Antworten wird dein Urteil über eine Quelle:
 - Urteil | Wann

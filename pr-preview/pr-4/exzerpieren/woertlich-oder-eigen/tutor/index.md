@@ -84,7 +84,9 @@ Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
 
 - Aufgabe `eintraege-pruefen` (unten)
 
-Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrplan, den du vom Schreiben kennst.
+Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher. Wer schreibt, klärt zuerst den **Anlass** (warum?), den
+**Adressaten** (für wen?) und die **Schreibform** (was für ein Text?) und geht dann vier Schritte: Ziel, Plan,
+Schreiben, Überarbeiten. Das heißt Schreibfahrplan.
 
 - Aufgabe `fahrplan-exzerpt` (unten)
 
@@ -226,8 +228,9 @@ Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrp
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Oben stehen eine Frage nach dem späteren Unterrichtsbeginn und die Quelle mit Titel und Jahr. Quelle: [/exzerpieren/woertlich-oder-eigen/#regel](../../../exzerpieren/woertlich-oder-eigen/#regel)
   - P2 (Inhalt) Dafür spricht: Die innere Uhr macht Jugendliche erst spät müde, die Schule beginnt trotzdem früh (Z. 7–10). Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
-  - P3 (Inhalt) Dafür spricht: Jugendliche brauchen viel Schlaf, und an Schultagen bekommen viele zu wenig (Z. 11–16). Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
+  - P3 (Inhalt) Dafür spricht: Jugendliche brauchen viel Schlaf, und wer an Schultagen zu wenig bekommt, holt ihn oft am Wochenende nach (Z. 11–16). Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
   - P4 (Inhalt) Offen ist: Ob ein späterer Beginn hilft, wird erst untersucht (Z. 24). Aylin darf nicht sagen, es sei bewiesen. Quelle: [/exzerpieren/frage-und-stellen/#regel](../../../exzerpieren/frage-und-stellen/#regel)
-- Musterantwort: Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen? Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026. Die innere Uhr geht im Jugendalter am spätesten (vgl. Z. 7). „Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“ (Z. 8–10). Jugendliche brauchen viel Schlaf, kommen an Schultagen aber oft zu kurz (vgl. Z. 11–16). „Ob das hilft, wird in Studien untersucht“ (Z. 24). Mein Gedanke: Aylin sollte vorschlagen, es zu erproben, und nicht versprechen, dass es wirkt.
+  - P5 (Form) Wörtliches steht in „…“, Sinngemäßes hat „vgl.“, mein Gedanke ist als solcher gekennzeichnet, jede Stelle hat eine Zeile.
+- Musterantwort: Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen? Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026. Die innere Uhr geht im Jugendalter am spätesten (vgl. Z. 7). „Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“ (Z. 8–10). Jugendliche brauchen viel Schlaf; wer an Schultagen zu wenig bekommt, holt ihn oft am Wochenende nach (vgl. Z. 11–16). „Ob das hilft, wird in Studien untersucht“ (Z. 24). Mein Gedanke: Aylin sollte vorschlagen, es zu erproben, und nicht versprechen, dass es wirkt.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#exzerpt-schreiben](../?via=tutor#exzerpt-schreiben)

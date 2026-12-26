@@ -59,7 +59,7 @@ teuer“, „eine Frechheit“), ist er eine **Meinung**: Man kann sie teilen od
 
 Eine Nachricht kann alles zugleich enthalten. Deshalb teilst du sie in ihre Behauptungen und urteilst über
 jede für sich. Trenne dabei: „verlässlich“ sagst du über eine **Quelle**, „falsch“ oder „unbestätigt“ über
-eine **Behauptung**. Auch eine wenig verlässliche Quelle kann recht haben.
+eine **Behauptung**. Auch eine Quelle, die nicht verlässlich ist, kann recht haben.
 
 **Merke: Urteile über jede Behauptung einzeln und nur so sicher, wie deine Belege sind.**
 
@@ -147,10 +147,10 @@ eine **Behauptung**. Auch eine wenig verlässliche Quelle kann recht haben.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Behauptung ist falsch, weil das Konto nicht verlässlich ist – Eine schwache Quelle kann recht haben.
-  - ✓ Die Quelle ist wenig verlässlich, die Behauptung stimmt trotzdem – Die Schulseite belegt die Behauptung, nicht die Quelle.
+  - ✓ Die Quelle ist nicht verlässlich, die Behauptung stimmt trotzdem – Die Schulseite belegt die Behauptung, nicht die Quelle.
   - ✗ Die Quelle ist verlässlich, weil die Behauptung stimmt – Ein Treffer macht ein Konto nicht verlässlich.
   - ✗ Es ist eine Meinung, weil das Konto sonst Witze macht – Ob eine Stunde ausfällt, lässt sich prüfen.
-- Lösung: Die Quelle ist wenig verlässlich, die Behauptung stimmt trotzdem
+- Lösung: Die Quelle ist nicht verlässlich, die Behauptung stimmt trotzdem
 - Erklärung: Urteile über die Quelle und über die Behauptung sind zwei Dinge.
 - Link: [../?via=tutor#urteil-zuordnen](../?via=tutor#urteil-zuordnen)
 

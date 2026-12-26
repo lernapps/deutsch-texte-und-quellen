@@ -49,6 +49,6 @@ erst am Ende.
 
 Kurztest: Du willst eine Zahl von einer Internetseite ins Referat übernehmen. Was notierst du sofort?
 - Die Adresse der Seite, denn darin steht alles: Urheber und Titel fehlen oft in der Adresse.
-- Urheber, Titel, Adresse und den Tag, an dem du sie liest ✓: Seiten ändern sich, darum auch der Tag.
+- Wer sie gemacht hat, Titel, Adresse und den Tag, an dem du liest ✓: Seiten ändern sich, darum auch der Tag.
 - Den Namen der Suchmaschine und die Suchwörter: Die führen nicht sicher zur selben Seite.
 - Titel und Zahl, den Rest suchst du am Schluss: Später findest du die Seite oft nicht wieder.

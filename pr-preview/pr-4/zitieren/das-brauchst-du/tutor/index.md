@@ -49,10 +49,10 @@ Stelle aus dem Text und der Zeile stützen.
 
 Aussage: Die Sammlerin zeigt den anderen den Weg durch Bewegung. Beleg in eigenen Worten: Sie bewegt sich tanzend vor den übrigen Bienen (vgl. Z. 4 f.).
 
-**Merke: Zwei Abkürzungen**
+**Merke: Zur Erinnerung**
 
 **Z. 4 f.** heißt: Zeile 4 und die folgende. **vgl.** (vergleiche) steht davor, wenn du die Stelle nicht wörtlich
-übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du gleich liest.
+übernimmst. Die Zeilen gehören hier zum Text „Wie Bienen den Weg beschreiben“, den du aus den letzten Seiten kennst.
 
 Kurztest: Du behauptest über einen Text: „Die Biene nutzt für ferne Ziele einen anderen Tanz.“ Welcher Beleg macht das nachprüfbar?
 - Das steht so im Bienentext, ich habe ihn gelesen: So muss man den ganzen Text durchsuchen.

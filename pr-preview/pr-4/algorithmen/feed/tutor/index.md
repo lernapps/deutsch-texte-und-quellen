@@ -54,8 +54,8 @@ sehen und deine Freundin ganz andere? Wenn du das weißt, merkst du, was dir ein
 
 - **Algorithmus**: Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
 
-Mira hat der App also doch etwas verraten, nämlich beim Zuschauen. Ein Algorithmus zählt solche **Signale**
-und wählt danach aus. Echte Plattformen nutzen viele Signale und sagen nicht, wie sie rechnen. Damit du es
+Mira hat der App also doch etwas verraten, nämlich beim Zuschauen. Ein Algorithmus zählt solche **Signale**,
+messbare Spuren deines Verhaltens, und wählt danach aus. Echte Plattformen nutzen viele Signale und sagen nicht, wie sie rechnen. Damit du es
 nachvollziehen kannst, hat der Feed in dieser App eine offene Regel mit drei Reaktionen.
 
 Jede Reaktion gibt oder nimmt einem Thema Punkte. Die Punkte aller Themen zusammen sind das Ganze: Hat ein
@@ -114,7 +114,7 @@ Die Regel dieses Feeds (Start 2 Punkte je Thema, nie unter 1):
   - ✗ Das Thema Tiere verschwindet, weil du nichts bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
   - ✗ Alle Themen bekommen gleich viele Punkte dazu. – Punkte gibt es nur für das Thema, auf das du reagierst.
 - Lösung: Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.
-- Erklärung: Auch Verweildauer ist ein Signal.
+- Erklärung: Auch wie lange du zuschaust, zählt.
 - Link: [../?via=tutor#was-ohne-like](../?via=tutor#was-ohne-like)
 
 ### Aufgabe punkte-rechnen
