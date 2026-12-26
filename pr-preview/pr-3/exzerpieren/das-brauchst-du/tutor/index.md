@@ -43,8 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Exzerpieren.
 
-**Markieren und gliedern** kennst du schon: Du hebst nur das Wichtige hervor und gibst jedem Absatz einen
-Kerngedanken. Beim Exzerpieren schreibst du das Wichtige jetzt heraus.
+Gleich liest du für eine eigene Frage in einem Sachtext, etwa: Warum bin ich morgens so müde? Damit du nicht den
+ganzen Text abschreibst, brauchst du **Markieren und gliedern**: nur das Wichtige hervorheben und jedem Absatz
+einen Kerngedanken geben.
 
 Kurztest: Ein Absatz beginnt mit einem Beispiel und endet mit dem Satz, für den das Beispiel steht. Was markierst du?
 - Den ersten Satz, denn er eröffnet den Absatz: Die Stelle im Absatz sagt nicht, was wichtig ist.

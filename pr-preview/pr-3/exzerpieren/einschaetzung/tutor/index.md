@@ -56,7 +56,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Zitieren“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du“
 - „Belegen mit Zitat“
 - „Zitate anpassen“
 - „Fehler im Zitat finden“
@@ -88,5 +88,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe passt-zur-frage der Seite „Erst die Frage, dann die Stellen“
 - A2: Aufgabe frage-markieren der Seite „Erst die Frage, dann die Stellen“
-- A3: Aufgabe notizen-sortieren der Seite „Wörtlich, sinngemäß oder dein Gedanke“
+- A3: Aufgabe was-gehoert-oben der Seite „Wörtlich, sinngemäß oder dein Gedanke“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe eintraege-pruefen der Seite „Wörtlich, sinngemäß oder dein Gedanke“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -43,11 +43,12 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Blick in den Feed.
 
-Zu **Privatsphäre im Netz** weißt du schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
-nicht automatisch der beste.
+Du kannst jetzt prüfen, ob eine Meldung stimmt. Offen ist, warum gerade sie bei dir landet. Zwei Dinge helfen dir
+dabei: Von **Privatsphäre im Netz** weißt du, dass gespeichert werden kann, was du tust. Und beim
+**Recherchieren** hast du gelernt, dass der erste Treffer nicht automatisch der beste ist.
 
 Kurztest: Zwei Personen suchen dasselbe Wort und sehen oben verschiedene Treffer. Was erklärt das am besten?
 - Eine der beiden hat sich beim Suchen vertippt: Es wurde dasselbe Wort gesucht.
-- Die Reihenfolge wird nach Regeln und Signalen berechnet ✓: Zum Beispiel Ort oder frühere Suchen.
+- Die Reihenfolge wird nach Regeln und deinen Spuren berechnet ✓: Zum Beispiel dein Ort oder frühere Suchen.
 - Eine Suchmaschine würfelt die Reihenfolge jedes Mal: Sie folgt Regeln, die du nicht kennst.
 - Die Treffer oben sind für jede Person die wahrsten: Die Position prüft keinen Inhalt.

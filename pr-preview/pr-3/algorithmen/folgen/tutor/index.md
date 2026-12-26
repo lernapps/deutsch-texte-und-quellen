@@ -43,31 +43,32 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Was der Feed mit dir macht und was du selbst tun kannst.
 
-Mal ehrlich: Manchmal will man nur kurz schauen, und eine halbe Stunde ist weg. Danach kannst du Vor- und
-Nachteile abwägen und eine eigene Strategie nennen.
+Du weißt, wie ein Feed auswählt und woher dein Profil kommt. Ist das nun schlecht? Du willst nur kurz schauen,
+und eine halbe Stunde ist weg. Oder du findest genau das Lied, das du gesucht hast. Um darüber zu reden, ohne zu
+übertreiben, musst du beide Seiten kennen.
 
-### Zwei Seiten
-
-Was für und was gegen Personalisierung spricht:
-- Das kann helfen | Das kann schaden
-- passende Treffer schneller finden | immer mehr vom Gleichen
-- neue Dinge entdecken, die zu dir passen | man bleibt länger als geplant
-- weniger Unpassendes | andere Sichtweisen kommen seltener vor
-
-**Merke: Das kannst du tun**
-
-Selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine Zeitgrenze setzen.
-
-- **Personalisierung**: Der Feed wird auf eine Person zugeschnitten: Aus ihren Reaktionen wird ausgewählt, was sie als Nächstes sieht.
-
-**Merke: „Filterblase“**
-
-Der Begriff meint: Man sieht nur noch, was zur eigenen Meinung passt. Ob das in großem Umfang so ist, ist
-in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Meinungen.
-
-### Üben
+### Lenas Referat
 
 - Aufgabe `vor-nachteil` (unten)
+
+### Nützlich und eng zugleich
+
+- **Personalisierung**: Die Auswahl wird auf eine Person zugeschnitten: Aus ihren Reaktionen folgt, was sie als Nächstes sieht.
+
+Lenas Feed ist personalisiert. Das hat einen Nutzen: Man findet schneller, was passt, und entdeckt auch Neues,
+das zu einem passt. Dieselbe Auswahl hat einen Preis: Es kommt immer mehr vom Gleichen, man bleibt leicht
+länger als geplant, und andere Sichtweisen tauchen seltener auf.
+
+Manche sagen, jeder stecke in einer **Filterblase** und sehe nur noch, was zur eigenen Meinung passt. Ob das
+in großem Umfang so ist, ist in der Forschung **umstritten**, denn viele begegnen auch online anderen
+Meinungen. Aus deinem eigenen Feed kannst du deshalb nichts über alle folgern.
+
+Ändern kannst du etwas: selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine
+Zeitgrenze setzen.
+
+**Merke: Der Feed zeigt eine Auswahl, nicht alles, was es gibt.**
+
+### Abwägen und antworten
 
 - Aufgabe `gegensteuern` (unten)
 
@@ -118,22 +119,29 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
 
 ### Aufgabe erklaeren-und-abwaegen
 
-- Aufgabe: Mara gibt oft Tiervideos ein Like, Jonas hört Musikvideos bis zum Ende. Erkläre in vier bis sechs Sätzen, warum ihre Feeds verschieden aussehen. Nenne einen Vorteil, einen Nachteil und was du selbst tun kannst.
+- Aufgabe: Dein Bruder Milo zeigt dir sein Handy: „Alle tragen jetzt Flitz-Sneaker, ich sehe nichts anderes mehr! Die müssen super sein.“ Er hat dir aufgeschrieben, was er gemacht hat. Schreib ihm vier bis sechs Sätze zurück: Erkläre ihm, warum er das sieht und was das beweist und was nicht.
+- Material:
+  - Milos letzte Woche (ausgedacht):
+  - - Was | Eintrag
+  - - Gesucht | „Flitz Sneaker Preis“
+  - - Angesehen | 12 Sneaker-Videos bis zum Ende, 3 davon gelikt
+  - - Übersprungen | fast alle anderen Videos
+  - - Heute ganz oben | „Flitz: der Schuh, den jetzt alle wollen“ · gesponsert
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ich erkläre, dass Reaktionen Signale sind, aus denen der Feed Themen auswählt. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
-  - P2 (Inhalt) Ich nenne je einen Vorteil und einen Nachteil. Quelle: [/algorithmen/folgen/#regel](../../../algorithmen/folgen/#regel)
-  - P3 (Inhalt) Ich sage, was ich selbst tun kann. Quelle: [/algorithmen/folgen/#regel](../../../algorithmen/folgen/#regel)
-  - P4 (Form) Ich behaupte nicht, dass etwas bewiesen ist, was umstritten ist.
-- Musterantwort: Ein Feed nutzt Signale wie Likes und wie lange man etwas ansieht. Mara gibt Tieren Likes, deshalb bekommt sie mehr Tierbeiträge; Jonas mag Musik und sieht mehr davon. Das kann praktisch sein, weil man Passendes findet, es kann aber dazu führen, dass man länger bleibt und anderes selten sieht. Ich kann gezielt andere Quellen aufsuchen und mir eine Zeitgrenze setzen.
+  - P1 (Inhalt) Ich erkläre, dass seine Suche, sein Zuschauen und seine Likes Signale sind, nach denen mehr Sneaker kommen. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
+  - P2 (Inhalt) Ich sage, dass sein Feed nicht zeigt, was alle tragen, sondern was zu seinen Reaktionen passt. Quelle: [/algorithmen/folgen/#regel](../../../algorithmen/folgen/#regel)
+  - P3 (Inhalt) Ich weise darauf hin, dass der Beitrag ganz oben bezahlte Werbung ist („gesponsert“). Quelle: [/algorithmen/profil-und-werbung/#regel](../../../algorithmen/profil-und-werbung/#regel)
+  - P4 (Inhalt) Ich schlage einen Schritt vor, mit dem er mehr erfährt, etwa selbst einen Test oder eine andere Quelle suchen. Quelle: [/algorithmen/folgen/#regel](../../../algorithmen/folgen/#regel)
+- Musterantwort: Milo, du hast nach Flitz gesucht, zwölf Videos ganz angesehen und drei gelikt. Das sind lauter Signale, darum kommt immer mehr davon. Dein Feed zeigt dir nicht, was alle tragen, sondern was zu dir passt. Und das oberste Video ist Werbung, da steht „gesponsert“. Wenn du wissen willst, ob der Schuh gut ist, such selbst einen Vergleichstest.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#erklaeren-und-abwaegen](../?via=tutor#erklaeren-und-abwaegen)
 
 ### Aufgabe alles-zusammen
 
-- Aufgabe: Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed solche Beiträge öfter zeigen kann. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse lernapps.net/deutsch-texte-und-quellen.
+- Aufgabe: Zum Schluss alles zusammen. Im Klassenchat steht ein Satz aus einem Video: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben, und eine schreibt: „Solche Videos sehe ich dauernd, da muss was dran sein.“ Antworte in fünf bis sieben Sätzen: Stimmt der Satz, was steht dazu wörtlich im Text, woher stammt der Text, und warum sieht sie solche Videos so oft? Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse lernapps.net/deutsch-texte-und-quellen, Abruf heute.
 - Material:
-  - Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026):
+  - Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026, nach Paruthi u. a. 2016 und Ghotbi u. a. 2024):
   - - Zeile | Text
   - - 11 | Dabei brauchen Jugendliche viel Schlaf.
   - - 12 | Eine Gruppe von Fachleuten aus der
@@ -141,17 +149,12 @@ in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Mei
   - - 14 | bis 18 Jahren 8 bis 10 Stunden in 24 Stunden.
   - - 15 | Wer an Schultagen zu wenig schläft, holt den
   - - 16 | Schlaf oft am Wochenende nach.
-  - - 17 | Dann liegen die Schlafzeiten an freien Tagen
-  - - 18 | ganz anders als an Schultagen. Fachleute
-  - - 19 | nennen das „sozialen Jetlag“: Der Körper lebt
-  - - 20 | gewissermaßen in zwei Zeitzonen. Bei
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Meine Frage passt zur Behauptung, und jede Stelle hat eine Zeile. Quelle: [/exzerpieren/woertlich-oder-eigen/#regel](../../../exzerpieren/woertlich-oder-eigen/#regel)
-  - P2 (Inhalt) Mein Zitat steht im Wortlaut, in Anführungszeichen und mit Zeile. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
-  - P3 (Inhalt) Die Quellenangabe nennt, was man zum Finden braucht. Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
-  - P4 (Inhalt) Mein Urteil passt zu den Belegen. Quelle: [/falschmeldungen/falsch-meinung-unbestaetigt/#regel](../../../falschmeldungen/falsch-meinung-unbestaetigt/#regel)
-  - P5 (Inhalt) Ich erkläre, dass Reaktionen auf solche Beiträge ihnen Punkte geben. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
-- Musterantwort: Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis 10 Stunden (vgl. Z. 12–14). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“ (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: Tag, an dem du liest). Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche Beiträge ansieht oder likt, gibt dem Thema Punkte.
+  - P1 (Inhalt) Die Behauptung ist falsch: Fachleute empfehlen für 13 bis 18 Jahre 8 bis 10 Stunden. Drei „Stimmt!“ sind kein Beleg. Quelle: [/falschmeldungen/falsch-meinung-unbestaetigt/#regel](../../../falschmeldungen/falsch-meinung-unbestaetigt/#regel)
+  - P2 (Inhalt) Ich zitiere die Empfehlung aus den Zeilen 12 bis 14 wörtlich, in Anführungszeichen und mit Zeile. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
+  - P3 (Inhalt) Meine Angabe lautet: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: heutiges Datum). Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
+  - P4 (Inhalt) Ich erkläre, dass Ansehen und Liken Signale sind, nach denen ein Feed mehr solche Videos zeigt. Quelle: [/algorithmen/feed/#regel](../../../algorithmen/feed/#regel)
+- Musterantwort: Das stimmt nicht. „Eine Gruppe von Fachleuten aus der Schlafmedizin empfiehlt für das Alter von 13 bis 18 Jahren 8 bis 10 Stunden in 24 Stunden“ (Z. 12–14). Fünf Stunden liegen weit darunter, und dass drei „Stimmt!“ schreiben, beweist nichts. Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen (Abruf: 14.12.2026). Wer solche Beiträge ansieht oder likt, gibt dem Feed Signale und bekommt mehr davon gezeigt. (Beim Abruf steht bei dir das heutige Datum.)
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#alles-zusammen](../?via=tutor#alles-zusammen)

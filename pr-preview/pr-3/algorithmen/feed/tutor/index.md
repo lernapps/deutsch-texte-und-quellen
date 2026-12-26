@@ -43,22 +43,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Deine Reaktionen verändern, was als Nächstes kommt.
 
-Zwei Freunde öffnen dieselbe App und sehen ganz Verschiedenes. Warum? Danach kannst du erklären, wie aus
-Reaktionen ein Feed wird.
+Was du im Netz tust, kann gespeichert werden. Warum also bekommst du gerade diese Meldungen und Videos zu
+sehen und deine Freundin ganz andere? Wenn du das weißt, merkst du, was dir ein Feed **nicht** zeigt.
 
-### Die Regel dieses Feeds
+### Nie ein Like, trotzdem Tiere
+
+- Aufgabe `ohne-like-raetsel` (unten)
+
+### Aus Reaktionen wird Auswahl
 
 - **Algorithmus**: Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
 
-Je mehr Punkte ein Thema hat, desto größer ist sein Anteil an den nächsten 10 Beiträgen. Dabei wird gerundet.
+Mira hat der App also doch etwas verraten, nämlich beim Zuschauen. Ein Algorithmus zählt solche **Signale**,
+messbare Spuren deines Verhaltens, und wählt danach aus. Echte Plattformen nutzen viele Signale und sagen nicht, wie sie rechnen. Damit du es
+nachvollziehen kannst, hat der Feed in dieser App eine offene Regel mit drei Reaktionen.
 
-Punkte je Thema (Start 2, nie unter 1):
+Jede Reaktion gibt oder nimmt einem Thema Punkte. Die Punkte aller Themen zusammen sind das Ganze: Hat ein
+Thema die Hälfte der Punkte, bekommt es die Hälfte der nächsten 10 Beiträge. Dabei wird gerundet.
+
+**Merke: Auch was du nur ansiehst oder wegwischst, verändert, was als Nächstes kommt.**
+
+Die Regel dieses Feeds (Start 2 Punkte je Thema, nie unter 1):
 - Reaktion | Punkte
 - Like | +3
 - bis zum Ende ansehen | +1
 - überspringen | −1
 
-### Üben
+### Den Feed nachrechnen und steuern
 
 - Aufgabe `ablauf-ordnen` (unten)
 
@@ -71,6 +82,19 @@ Punkte je Thema (Start 2, nie unter 1):
 - Aufgabe `feed-steuern` (unten)
 
 - Aufgabe `vorhersage-vergleich` (unten)
+
+### Aufgabe ohne-like-raetsel
+
+- Aufgabe: Mira hat in ihrer Video-App noch nie ein Like gegeben. Nach einer Woche sieht sie fast nur Tiervideos. Was ist am wahrscheinlichsten passiert?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die App zeigt in dieser Woche allen Leuten Tiervideos. – Dann sähen ihre Freunde dasselbe. Meist tun sie das nicht.
+  - ✗ Die App wählt jeden Abend ein Thema durch Zufall aus. – Zufall würde nicht eine Woche lang fast nur Tiere ergeben.
+  - ✗ Die App fragt ihre Freunde, was Mira wohl mag. – Dafür müsste Mira nichts tun. Ihr eigenes Verhalten liegt näher.
+  - ✓ Die App hat gemerkt, welche Videos sie lange ansieht. – Auch wie lange man zuschaut, lässt sich messen.
+- Lösung: Die App hat gemerkt, welche Videos sie lange ansieht.
+- Erklärung: Ein Feed liest mehr als Likes.
+- Link: [../?via=tutor#ohne-like-raetsel](../?via=tutor#ohne-like-raetsel)
 
 ### Aufgabe ablauf-ordnen
 
@@ -87,10 +111,10 @@ Punkte je Thema (Start 2, nie unter 1):
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Thema Tiere bekommt trotzdem Punkte und kommt öfter. – Ansehen zählt. Man muss nicht liken, um beeinflusst zu werden.
   - ✗ Nichts, weil ohne Likes gar nichts gezählt wird. – Die Regel zählt auch das Ansehen.
-  - ✗ Das Thema Tiere verschwindet, weil du nichts bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
+  - ✗ Das Thema Tiere verschwindet, weil du nichts davon bewertest. – Überspringen senkt Punkte, Ansehen erhöht sie.
   - ✗ Alle Themen bekommen gleich viele Punkte dazu. – Punkte gibt es nur für das Thema, auf das du reagierst.
 - Lösung: Das Thema Tiere bekommt trotzdem Punkte und kommt öfter.
-- Erklärung: Auch Verweildauer ist ein Signal.
+- Erklärung: Auch wie lange du zuschaust, zählt.
 - Link: [../?via=tutor#was-ohne-like](../?via=tutor#was-ohne-like)
 
 ### Aufgabe punkte-rechnen
@@ -179,19 +203,17 @@ Punkte je Thema (Start 2, nie unter 1):
   - Nr. 52: Spiel diese Person nach: Mara liebt Tiere und gibt ihnen Likes. Sport sieht sie bis zum Ende an. Kochen und Musik überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Kochen: Pfannkuchen in drei Zutaten. - Tiere: So erkennst du eine Honigbiene. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. - Sport: Trickschuss vom Dach in den Korb. - Sport: Die besten Dehnübungen vor dem Lauf. - Musik: Schulband probt im Keller. Welches Thema kommt danach am häufigsten? → Lösung: - Pfannkuchen in drei Zutaten.: überspringen - So erkennst du eine Honigbiene.: Like - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: Like - Trickschuss vom Dach in den Korb.: ansehen - Die besten Dehnübungen vor dem Lauf.: ansehen - Schulband probt im Keller.: überspringen - Welches Thema kommt danach am häufigsten? Tiere
   - Nr. 53: Spiel diese Person nach: Tim gibt Sport Likes. Kochen sieht er bis zum Ende an. Tiere und Musik überspringt er. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Tiere: So erkennst du eine Honigbiene. - Sport: Die besten Dehnübungen vor dem Lauf. - Kochen: Pfannkuchen in drei Zutaten. - Tiere: Junge Biber bauen ihren ersten Damm. - Musik: Schulband probt im Keller. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. Welches Thema kommt danach am häufigsten? → Lösung: - So erkennst du eine Honigbiene.: überspringen - Die besten Dehnübungen vor dem Lauf.: Like - Pfannkuchen in drei Zutaten.: ansehen - Junge Biber bauen ihren ersten Damm.: überspringen - Schulband probt im Keller.: überspringen - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: überspringen - Welches Thema kommt danach am häufigsten? Sport
   - Nr. 54: Spiel diese Person nach: Leyla gibt Kochen Likes. Musik sieht sie bis zum Ende an, Sport ebenfalls. Tiere überspringt sie. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Kochen: Pfannkuchen in drei Zutaten. - Sport: Trickschuss vom Dach in den Korb. - Tiere: Junge Biber bauen ihren ersten Damm. - Sport: Die besten Dehnübungen vor dem Lauf. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: So erkennst du eine Honigbiene. Welches Thema kommt danach am häufigsten? → Lösung: - Pfannkuchen in drei Zutaten.: Like - Trickschuss vom Dach in den Korb.: ansehen - Junge Biber bauen ihren ersten Damm.: überspringen - Die besten Dehnübungen vor dem Lauf.: ansehen - Gitarre lernen: die ersten drei Griffe.: ansehen - So erkennst du eine Honigbiene.: überspringen - Welches Thema kommt danach am häufigsten? Kochen
-  - Nr. 55: Spiel diese Person nach: Tim gibt Sport Likes. Kochen sieht er bis zum Ende an. Tiere und Musik überspringt er. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Musik: Schulband probt im Keller. - Musik: Gitarre lernen: die ersten drei Griffe. - Kochen: Pfannkuchen in drei Zutaten. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. - Sport: Die besten Dehnübungen vor dem Lauf. - Kochen: Nudelsoße aus dem Vorrat. Welches Thema kommt danach am häufigsten? → Lösung: - Schulband probt im Keller.: überspringen - Gitarre lernen: die ersten drei Griffe.: überspringen - Pfannkuchen in drei Zutaten.: ansehen - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: überspringen - Die besten Dehnübungen vor dem Lauf.: Like - Nudelsoße aus dem Vorrat.: ansehen - Welches Thema kommt danach am häufigsten? Sport
-  - Nr. 56: Spiel diese Person nach: Jonas gibt Musik Likes. Tiere sieht er bis zum Ende an. Sport und Kochen überspringt er. Regel: Like +3, ansehen +1, überspringen −1. Jedes Thema startet mit 2 Punkten und hat nie weniger als 1. - Tiere: Ein Lama trägt eine Sonnenbrille und spielt Gitarre. - Musik: Schulband probt im Keller. - Musik: Gitarre lernen: die ersten drei Griffe. - Tiere: Junge Biber bauen ihren ersten Damm. - Kochen: Pfannkuchen in drei Zutaten. - Sport: Die besten Dehnübungen vor dem Lauf. Welches Thema kommt danach am häufigsten? → Lösung: - Ein Lama trägt eine Sonnenbrille und spielt Gitarre.: ansehen - Schulband probt im Keller.: Like - Gitarre lernen: die ersten drei Griffe.: Like - Junge Biber bauen ihren ersten Damm.: ansehen - Pfannkuchen in drei Zutaten.: überspringen - Die besten Dehnübungen vor dem Lauf.: überspringen - Welches Thema kommt danach am häufigsten? Musik
-- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 54 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe vorhersage-vergleich
 
-- Aufgabe: Mara gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Jonas sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.
+- Aufgabe: Nora gibt einem Kochvideo ein Like und überspringt danach drei Kochvideos. Paul sieht vier Kochvideos bis zum Ende, ohne Like. Bei wem hat Kochen mehr Punkte? Beide starten mit 2.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Bei Mara, denn ein Like zählt am meisten – 2 + 3 − 3 ergibt 2.
-  - ✓ Bei Jonas, mit 6 gegen 2 Punkte – Viermal Ansehen summiert sich, das Überspringen frisst das Like auf.
-  - ✗ Bei beiden gleich viele Punkte – Rechne Schritt für Schritt.
-  - ✗ Bei beiden bleibt nur 1 Punkt – Keiner fällt so tief.
-- Lösung: Bei Jonas, mit 6 gegen 2 Punkte
+  - ✗ Bei Nora, denn ein Like zählt am meisten – 2 + 3 − 3 ergibt 2.
+  - ✓ Bei Paul, denn viermal Ansehen zählt mehr – Paul hat 6 Punkte, Nora 2: Das Überspringen frisst ihr Like auf.
+  - ✗ Bei beiden gleich, denn beide reagieren viermal – Es zählt, wie man reagiert, nicht nur wie oft.
+  - ✗ Bei keinem, denn Kochen verliert bei beiden – Ansehen gibt Punkte dazu.
+- Lösung: Bei Paul, denn viermal Ansehen zählt mehr
 - Erklärung: Viele kleine Signale können ein großes übertreffen.
 - Link: [../?via=tutor#vorhersage-vergleich](../?via=tutor#vorhersage-vergleich)

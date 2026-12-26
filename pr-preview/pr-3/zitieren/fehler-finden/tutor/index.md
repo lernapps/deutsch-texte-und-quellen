@@ -41,32 +41,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Fehler im Zitat finden“
 
-Fremde und eigene Zitate am Original prüfen und einen Absatz mit Zitaten schreiben.
+Fremde und eigene Zitate am Original prüfen und den Absatz eines Mitschülers gegenlesen.
 
-Danach kannst du Fehler in Zitaten finden, auch in deinen eigenen. Deine Mitschülerin gibt dir ihr
-Bienenreferat zum Gegenlesen. Ein Zitat klingt gut. Stimmt es auch?
+Du weißt, wie ein Zitat aussieht und was du daran ändern darfst. Beim Schreiben rutschen trotzdem Fehler hinein,
+vor allem, wenn man aus dem Kopf zitiert. Bevor du ein Referat abgibst oder das einer Mitschülerin gegenliest,
+willst du sie finden.
 
-### So prüfst du
+### Klingt richtig
 
-Vier Fragen an jedes Zitat:
-- Frage | Typischer Fehler
-- Stimmt jedes Wort? | ein Wort ist ausgetauscht
-- Fehlt etwas? | ein Wort fehlt ohne […]
-- Sind die Anführungszeichen da? | es sieht aus wie eigener Text
-- Stimmt die Zeile? | die Stelle ist nicht zu finden
+- Aufgabe `klingt-richtig` (unten)
 
-### Ein Absatz mit Zitaten
+### Wort für Wort, dann der Sinn
 
-**Beispiel: So ist es richtig**
+Jana hat vermutlich aus dem Gedächtnis geschrieben. Das Gedächtnis merkt sich den Sinn ungefähr und setzt
+passende Wörter ein. Deshalb vergleichst du jedes Zitat mit dem Original: Stimmt jedes Wort? Fehlt eines, ohne
+dass […] dasteht? Stehen die Anführungszeichen da? Stimmt die Zeile?
 
-Bienen sind auch für den Obstbau wichtig. Der Text erklärt das so: „Beim Sammeln tragen sie Pollen von
-Blüte zu Blüte“ (Z. 24 f.). Fehlt das, leidet die Ernte, denn „[o]hne Bestäubung wachsen an den Bäumen
-weniger Früchte“ (Z. 26 f.).
+Danach kommt eine zweite Prüfung. Auch ein Zitat, das Wort für Wort stimmt, kann am falschen Platz stehen: Ein
+Satz aus dem Absatz über den Schwänzeltanz belegt nichts über den Rundtanz. Lies, wovon die Stelle im Text
+spricht, und dann, was dein Satz behauptet.
 
-Jedes Zitat wird eingeführt und erklärt. Das [o] zeigt: Im Original steht ein großes „O“, hier geht der
-eigene Satz weiter.
+**Merke: Erst Wort für Wort, dann: Belegt die Stelle, was ich sage?**
 
-### Üben
+### Gegenlesen
 
 - Aufgabe `fehler-zuordnen` (unten)
 
@@ -77,6 +74,19 @@ eigene Satz weiter.
 - Aufgabe `mias-absatz` (unten)
 
 - Aufgabe `absatz-schreiben` (unten)
+
+### Aufgabe klingt-richtig
+
+- Aufgabe: Jana schreibt: „Er zeigt: Es gibt in der Nähe etwas zu trinken“ (Z. 7 f.). Was findest du beim Vergleichen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Zeilenangabe ist falsch. – Die Stelle steht in Zeile 7 und 8.
+  - ✓ Ein Wort ist ausgetauscht. – Im Text steht „holen“, nicht „trinken“.
+  - ✗ Alles stimmt, wie es dasteht. – Lies das letzte Wort im Text nach.
+  - ✗ Die Anführungszeichen fehlen hier. – Sie stehen vor und nach den Wörtern.
+- Lösung: Ein Wort ist ausgetauscht.
+- Erklärung: Ein Zitat kann gut klingen und trotzdem nicht so im Text stehen.
+- Link: [../?via=tutor#klingt-richtig](../?via=tutor#klingt-richtig)
 
 ### Aufgabe fehler-zuordnen
 
@@ -92,7 +102,7 @@ eigene Satz weiter.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ohne Anführungszeichen und mit „vgl.“ vor der Zeile – Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an.
-  - ✗ Mit Anführungszeichen, aber ohne Zeilenangabe – Der Wortlaut stimmt trotzdem nicht.
+  - ✗ Mit Anführungszeichen, aber ohne jede Zeilenangabe dahinter – Der Wortlaut stimmt trotzdem nicht.
   - ✗ Mit halben Anführungszeichen um dieselben Wörter – Halbe Zeichen stehen für ein Zitat im Zitat.
   - ✗ Mit […] am Anfang und am Ende des Satzes – […] kennzeichnet Auslassungen aus einem echten Zitat.
 - Lösung: Ohne Anführungszeichen und mit „vgl.“ vor der Zeile
@@ -166,8 +176,15 @@ eigene Satz weiter.
 
 ### Aufgabe absatz-schreiben
 
-- Aufgabe: Schreib drei bis fünf Sätze für das Bienenreferat: Wie teilt eine Sammlerin den anderen mit, wo Futter ist? Nutze zwei wörtliche Zitate aus dem Text, eines davon angepasst.
+- Aufgabe: Ben schreibt am Bienenreferat und schickt dir einen Absatz: „Schau mal drüber, bevor ich abgebe!“ Schreib ihm zurück: Welche Sätze kann er so lassen, welche nicht, warum, und wie es richtig heißt.
 - Material:
+  - > (1) Für nahes Futter hat die Biene eine eigene Tanzform, dann „tanzt sie einen Rundtanz“ (Z. 6 f.).
+  - >
+  - > (2) Dieser Rundtanz zeigt auch den Weg, denn er „steht für die Richtung zum Ziel“ (Z. 11 f.).
+  - >
+  - > (3) Außerdem gilt: „Je weiter das Ziel ist, desto länger wackelt sie“ (Z. 15 f.).
+  - >
+  - > – ausgedachter Absatz eines Mitschülers, Übungsmaterial dieser App, 2026
   - Ausschnitt aus „Wie Bienen den Weg beschreiben“ (Text für diese App, 2026):
   - - Zeile | Text
   - - 6 | Liegt das Futter nah, tanzt sie einen
@@ -183,10 +200,10 @@ eigene Satz weiter.
   - - 16 | das Wackeln und desto öfter wackelt sie.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Jedes Zitat steht im Wortlaut und in Anführungszeichen. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
-  - P2 (Inhalt) Änderungen sind mit […] oder eckigen Klammern gekennzeichnet, der Sinn bleibt gleich. Quelle: [/zitieren/anpassen/#regel](../../../zitieren/anpassen/#regel)
-  - P3 (Inhalt) Hinter jedem Zitat steht die Zeilenangabe. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
-  - P4 (Form) Jedes Zitat ist mit eigenen Worten eingeführt oder erklärt.
-- Musterantwort: Die Sammlerin tanzt, und die Art des Tanzes verrät die Entfernung. „Liegt das Futter nah, tanzt sie einen Rundtanz“ (Z. 6 f.). Bei fernen Zielen zeigt der gerade Lauf die Richtung: Er „steht für die Richtung zum Ziel, bezogen auf die Sonne“ (Z. 11 f.). Dabei gilt: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.). So wissen die anderen, wohin und wie weit sie fliegen müssen.
+  - P1 (Inhalt) Satz 1 kann so bleiben: Wortlaut und Zeilen stimmen, und die Stelle spricht vom Rundtanz. Quelle: [/zitieren/belegen/#regel](../../../zitieren/belegen/#regel)
+  - P2 (Inhalt) Satz 2 ist richtig abgeschrieben, aber falsch zugeordnet: Die Stelle spricht vom geraden Lauf beim Schwänzeltanz, nicht vom Rundtanz. Quelle: [/zitieren/fehler-finden/#regel](../../../zitieren/fehler-finden/#regel)
+  - P3 (Inhalt) Satz 3 gibt den Wortlaut falsch wieder: Im Text steht „desto länger dauert das Wackeln“. Quelle: [/zitieren/fehler-finden/#regel](../../../zitieren/fehler-finden/#regel)
+  - P4 (Inhalt) Ich habe zu Satz 2 und 3 eine Fassung vorgeschlagen, die zum Text passt, mit Zeile. Quelle: [/zitieren/anpassen/#regel](../../../zitieren/anpassen/#regel)
+- Musterantwort: Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür nicht. Schreib also: Beim Schwänzeltanz gilt: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel“ (Z. 11 f.). Satz 3 steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#absatz-schreiben](../?via=tutor#absatz-schreiben)

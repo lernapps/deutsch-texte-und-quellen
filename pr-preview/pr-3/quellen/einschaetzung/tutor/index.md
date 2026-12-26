@@ -56,7 +56,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Zitieren“
 
 - Selbsteinschätzung des Kapitels
-- „Das brauchst du hier“
+- „Das brauchst du“
 - „Belegen mit Zitat“
 - „Zitate anpassen“
 - „Fehler im Zitat finden“

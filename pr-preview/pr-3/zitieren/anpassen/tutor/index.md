@@ -43,69 +43,58 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Ein Zitat kürzen, ergänzen und ein Zitat im Zitat richtig kennzeichnen.
 
-Danach kannst du ein Zitat so anpassen, dass es in deinen Satz passt und trotzdem ehrlich bleibt. Im Original
-steht: „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“
-Du brauchst nur den Preis und das Jahr. Darfst du den Rest einfach streichen?
+Du kannst wörtlich zitieren. Oft passt der Satz aus dem Text aber nicht in deinen: Er ist zu lang, oder im
+Zitat steht ein „er“, und niemand weiß, wer das ist. Darfst du am Zitat etwas ändern?
 
-### So passt du an
-
-Drei Änderungen, die man sehen muss:
-- Du willst | Du schreibst
-- Wörter weglassen | […] an der Stelle
-- etwas ergänzen | [deine Wörter] in eckigen Klammern
-- ein Zitat im Zitat zeigen | innen ‚…‘, außen „…“
-
-Der Sinn muss gleich bleiben: Lässt du „nicht“ oder einen wichtigen Teil weg, sagt das Zitat etwas anderes
-als der Text.
-
-### Richtig und falsch
-
-**Beispiel: So ist es richtig**
-
-Original: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“
-Angepasst: „Ohne Bestäubung wachsen […] weniger Früchte“ (Z. 26 f.).
-Mit Ergänzung: „Ohne Bestäubung wachsen an den Bäumen [der Obstbauern] weniger Früchte“ (Z. 26 f.).
-
-**Beispiel: Zitat im Zitat und Auslassung**
-
-„Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
-Und ja, du darfst kürzen, mit […]: „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22).
-
-**Merke: So nicht**
-
-„Ohne Bestäubung wachsen an den Bäumen Früchte“ (Z. 26 f.). Das Wort „weniger“ fehlt ohne Kennzeichnung,
-und der Satz sagt nun etwas anderes.
-
-### Üben
-
-- Aufgabe `zeichen-zuordnen` (unten)
+### Gekürzt, aber ehrlich?
 
 - Aufgabe `sinn-aendern` (unten)
+
+### Sichtbar ändern, Sinn behalten
+
+Tom hat jede Lücke ordentlich markiert. Trotzdem sagt sein Zitat etwas anderes als der Text, weil die
+Bedingung „Ohne Bestäubung“ fehlt. Ein Zitat anzupassen ist erlaubt, wenn **zwei** Dinge stimmen: Man sieht,
+was du geändert hast, und der Satz sagt noch dasselbe.
+
+Sichtbar machst du es so: Wo du Wörter **weglässt**, steht […]. Was du **ergänzt**, setzt du in eckige
+Klammern, etwa „er [Frisch]“. Runde Klammern gehören zum Text und zeigen deine Änderung nicht. Steht im
+zitierten Satz selbst ein **Zitat**, bekommt es halbe Anführungszeichen ‚…‘, außen bleiben die doppelten „…“.
+
+**Merke: Jede Änderung muss man sehen, und der Sinn muss bleiben.**
+
+**Beispiel: Am Bienentext**
+
+„Für seine Arbeit erhielt er […] gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis“ (Z. 20–22).
+„Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
+
+### Kürzen und ergänzen
+
+- Aufgabe `zeichen-zuordnen` (unten)
 
 - Aufgabe `sinn-waehlen` (unten)
 
 - Aufgabe `zitat-anpassen` (unten)
 
+### Aufgabe sinn-aendern
+
+- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Die Klammer […] heißt: Hier hat Tom Wörter weggelassen. Sagt sein Zitat noch dasselbe?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nein, denn die Bedingung fehlt jetzt – Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger.
+  - ✗ Ja, denn die Lücke ist gekennzeichnet – Kennzeichnen reicht nicht, der Sinn muss gleich bleiben.
+  - ✗ Ja, denn alle übrigen Wörter stimmen – Die Wörter stimmen, aber zusammen sagen sie nun etwas anderes.
+  - ✗ Nein, denn man darf nichts weglassen – Kürzen ist erlaubt, wenn der Sinn bleibt.
+- Lösung: Nein, denn die Bedingung fehlt jetzt
+- Erklärung: Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern.
+- Link: [../?via=tutor#sinn-aendern](../?via=tutor#sinn-aendern)
+
 ### Aufgabe zeichen-zuordnen
 
 - Aufgabe: Welches Zeichen brauchst du? Ordne jedem Vorhaben das passende zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Du lässt mitten im Zitat drei Wörter weg – […]; Du erklärst, wer mit „er“ gemeint ist – [Frisch] direkt nach „er“; Im zitierten Satz stehen selbst Anführungszeichen – ‚…‘ innen
+- Lösung: Du lässt mitten im Zitat drei Wörter weg – […]; Du erklärst, wer mit „er“ gemeint ist – [eigenes Wort]; Im zitierten Satz stehen selbst Anführungszeichen – ‚…‘
 - Erklärung: Runde Klammern gehören zum Text. Eigene Ergänzungen stehen in eckigen Klammern.
 - Link: [../?via=tutor#zeichen-zuordnen](../?via=tutor#zeichen-zuordnen)
-
-### Aufgabe sinn-aendern
-
-- Aufgabe: Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Sinn ist verändert, denn die Bedingung fehlt – Ohne „Ohne Bestäubung“ klingt es, als wüchse immer weniger.
-  - ✗ Alles ist gut, denn jede Lücke ist gekennzeichnet – Kennzeichnen reicht nicht, der Sinn muss gleich bleiben.
-  - ✗ Nur die eckigen Klammern müssten rund sein – Eigene Änderungen stehen in eckigen Klammern.
-  - ✗ Ein Zitat darf man überhaupt nicht kürzen – Kürzen ist erlaubt, wenn der Sinn bleibt.
-- Lösung: Der Sinn ist verändert, denn die Bedingung fehlt
-- Erklärung: Auch eine gekennzeichnete Kürzung darf den Sinn nicht ändern.
-- Link: [../?via=tutor#sinn-aendern](../?via=tutor#sinn-aendern)
 
 ### Aufgabe sinn-waehlen
 
@@ -115,7 +104,7 @@ und der Satz sagt nun etwas anderes.
   - ✗ „Läuft die Biene auf der Wabe […], heißt das: Fliegt in Richtung der Sonne“ – Die Bedingung „senkrecht nach oben“ fehlt. Jetzt gilt es für jeden Lauf.
   - ✓ „Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“ – Nur „auf der Wabe“ fehlt, gekennzeichnet, der Sinn bleibt.
   - ✗ „Läuft die Biene senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“ – Die Auslassung ist nicht gekennzeichnet.
-  - ✗ „Läuft die Biene nach oben, [fliegt sie] in Richtung der Sonne“ – Wörter wurden ersetzt und fehlen ohne […]. Außerdem fliegt nicht diese Biene.
+  - ✗ „Läuft die Biene auf der Wabe senkrecht nach oben, [fliegt sie] in Richtung der Sonne“ – [fliegt sie] ersetzt Wörter und ändert den Sinn: Der Lauf sagt den anderen, wohin sie fliegen sollen.
 - Lösung: „Läuft die Biene […] senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“
 - Erklärung: Eine Kürzung ist nur in Ordnung, wenn man das Gleiche versteht wie beim Original.
 - Link: [../?via=tutor#sinn-waehlen](../?via=tutor#sinn-waehlen)
@@ -134,6 +123,6 @@ und der Satz sagt nun etwas anderes.
   - Nr. 1: Zitiere „Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe.“ ohne die Wörter „auf der senkrechten Wabe“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen […]“ (Z. 4 f.)
   - Nr. 2: Zitiere „Liegt das Futter nah, tanzt sie einen Rundtanz.“ und ergänze nach „sie“ in eckigen Klammern: die Sammlerin. Gib die Zeile an. → Lösung: „Liegt das Futter nah, tanzt sie [die Sammlerin] einen Rundtanz“ (Z. 6 f.)
   - Nr. 3: Zitiere „Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume.“ ohne die Wörter „von Blüte zu Blüte“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Beim Sammeln tragen sie Pollen […] und bestäuben so viele Obstbäume“ (Z. 24 f.)
-  - Nr. 4: Zitiere „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“ ohne die Wörter „gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22)
+  - Nr. 4: Zitiere „Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis.“ ohne die Wörter „1973“. Kennzeichne die Auslassung und gib die Zeile an. → Lösung: „Für seine Arbeit erhielt er […] gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis“ (Z. 20–22)
   - Nr. 5: Zitiere die ganze Stelle mit Zeilenangabe. Sie enthält selbst ein Zitat: Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. → Lösung: „Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20)
   - Nr. 6: Zitiere „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“ und ergänze nach „sie“ in eckigen Klammern: die Biene. Gib die Zeile an. → Lösung: „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie [die Biene]“ (Z. 15 f.)

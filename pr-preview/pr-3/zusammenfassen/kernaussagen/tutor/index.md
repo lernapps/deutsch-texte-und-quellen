@@ -43,20 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Beispiele, Einzelheiten und Meinungen weglassen.
 
-Der Text „Wie Bienen den Weg beschreiben“ (unten in der ersten Markieraufgabe) ist lang, deine Zusammenfassung soll
-kurz sein. Danach kannst du sagen, was bleibt und was
-wegfallen darf.
+Der Basissatz sagt, wovon ein Text handelt. Danach kommt, was er darüber sagt, und zwar kurz: Du hast vielleicht
+zwei Minuten, um einer Mitschülerin vor der Stunde den Text zu erklären. Alles kannst du nicht sagen. Was muss
+mit?
+
+### Kurz ist nicht gleich gut
+
+- Aufgabe `fassung-vergleich` (unten)
 
 ### Die Weglassfrage
 
-Was bleibt, was fällt weg:
-- Art | Gehört hinein?
-- Kernaussage | ja: ohne sie versteht man den Text nicht
-- Beispiel | meist nein: es zeigt nur eine Aussage
-- Einzelheit | nein: Zahlen, Namen und genaue Beschreibungen, die der Kern nicht braucht
-- eigene Wertung | nein: sie steht nicht im Text
+Fassung B ist auch kurz und enthält nur Richtiges. Trotzdem weiß man danach nicht, was der Tanz bedeutet. Sie
+hat das Falsche behalten. Darum stellst du bei jedem Satz die **Weglassfrage**: Versteht man den Text noch,
+wenn dieser Satz fehlt?
 
-### Üben
+Versteht man ihn dann nicht mehr, ist der Satz eine **Kernaussage** und bleibt. Versteht man ihn noch, war es
+meist ein **Beispiel**, das eine Aussage nur zeigt, oder eine **Einzelheit** wie ein Name, eine Zahl oder eine
+genaue Beschreibung. Deine eigene **Wertung** („zum Glück“, „beeindruckend“) steht gar nicht im Text und
+gehört deshalb nie hinein.
+
+**Merke: Behalte, ohne was man den Text nicht versteht.**
+
+### Streichen und behalten
 
 - Aufgabe `weglassen` (unten)
 
@@ -64,17 +72,28 @@ Was bleibt, was fällt weg:
 
 - Aufgabe `kern-markieren` (unten)
 
-- Aufgabe `fassung-vergleich` (unten)
+### Aufgabe fassung-vergleich
+
+- Aufgabe: Zwei Leute haben den Text über die Bienen kurz zusammengefasst. Was fehlt Fassung B?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ noch mehr Namen, Jahreszahlen und Preise – B hat schon zu viele Einzelheiten.
+  - ✓ eine Aussage, was der Tanz bedeutet – Ohne sie weiß man nicht, wozu die Bienen tanzen.
+  - ✗ eine eigene Meinung zum Tanz – Meinung gehört nicht hinein.
+  - ✗ eine wörtliche Stelle aus dem Text – Eine Zusammenfassung steht in eigenen Worten.
+- Lösung: eine Aussage, was der Tanz bedeutet
+- Erklärung: Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes.
+- Link: [../?via=tutor#fassung-vergleich](../?via=tutor#fassung-vergleich)
 
 ### Aufgabe weglassen
 
-- Aufgabe: Vier Stellen aus dem Bienentext. Welche kannst du streichen, und man versteht den Code trotzdem?
+- Aufgabe: Vier Stellen aus einem Text darüber, wie Bienen mit Tänzen den Weg zu Futter zeigen. Welche kannst du streichen, und man versteht die Tänze trotzdem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne.“ – Das ist die Regel für die Richtung.
   - ✓ „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“ – Das ist ein Beispiel für den Satz davor.
   - ✗ „Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie.“ – Das ist die Regel für die Entfernung.
-  - ✗ „Liegt das Futter nah, tanzt sie einen Rundtanz. […] Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ – Das sagt, wann welcher Tanz kommt, also gehört es hinein.
+  - ✗ „Liegt das Futter nah, tanzt sie einen Rundtanz.“ und „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“ – Das sagt, wann welcher Tanz kommt, also gehört es hinein.
 - Lösung: „Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne.“
 - Erklärung: Beispiele zeigen eine Regel nur. Die Regel bleibt.
 - Link: [../?via=tutor#weglassen](../?via=tutor#weglassen)
@@ -152,16 +171,3 @@ Was bleibt, was fällt weg:
 - Aufgaben nach Nummer, mit Lösung:
   - Nr. 1: Dritter Absatz: Was verrät der Tanz über das Ziel? Markiere die zwei Angaben einzeln. Honigbienen sammeln Nektar und Pollen. Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie einen Rundtanz. Er zeigt: Es gibt in der Nähe etwas zu holen. Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne. Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie. Entschlüsselt hat diesen Code der Forscher Karl von Frisch. Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis. Auch für Obstbauern sind Bienen wichtig. Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume. Ohne Bestäubung wachsen an den Bäumen weniger Früchte. → Lösung: - Z. 11–12: „Die Richtung des geraden Laufs steht für die Richtung zum Ziel,“ - Z. 15–16: „Je weiter das Ziel ist, desto länger dauert das Wackeln“
   - Nr. 2: Wann tanzt die Biene welchen Tanz? Markiere zwei Stellen einzeln, je eine für jeden Tanz. Honigbienen sammeln Nektar und Pollen. Hat eine Sammlerin eine gute Futterstelle gefunden, sagt sie es den anderen im Stock. Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe. Liegt das Futter nah, tanzt sie einen Rundtanz. Er zeigt: Es gibt in der Nähe etwas zu holen. Bei weiteren Zielen tanzt sie den Schwänzeltanz. Dabei läuft sie ein gerades Stück und wackelt mit dem Hinterleib. Die Richtung des geraden Laufs steht für die Richtung zum Ziel, bezogen auf die Sonne. Läuft die Biene auf der Wabe senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne. Je weiter das Ziel ist, desto länger dauert das Wackeln und desto öfter wackelt sie. Entschlüsselt hat diesen Code der Forscher Karl von Frisch. Er nannte seine Beobachtung der Tänze später „die wohl folgenreichste Beobachtung meines Lebens“. Für seine Arbeit erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis. Auch für Obstbauern sind Bienen wichtig. Beim Sammeln tragen sie Pollen von Blüte zu Blüte und bestäuben so viele Obstbäume. Ohne Bestäubung wachsen an den Bäumen weniger Früchte. → Lösung: - Z. 6–7: „Liegt das Futter nah, tanzt sie einen Rundtanz.“ - Z. 8–9: „Bei weiteren Zielen tanzt sie den Schwänzeltanz.“
-
-### Aufgabe fassung-vergleich
-
-- Aufgabe: Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ noch mehr Namen und Jahreszahlen – B hat schon zu viele Einzelheiten.
-  - ✓ die Kernaussage, was der Tanz bedeutet – Ohne sie weiß man nicht, wozu die Bienen tanzen.
-  - ✗ eine eigene Meinung zum Tanz – Meinung gehört nicht hinein.
-  - ✗ eine wörtliche Stelle aus dem Text – Eine Zusammenfassung steht in eigenen Worten.
-- Lösung: die Kernaussage, was der Tanz bedeutet
-- Erklärung: Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes.
-- Link: [../?via=tutor#fassung-vergleich](../?via=tutor#fassung-vergleich)
