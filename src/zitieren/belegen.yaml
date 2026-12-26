@@ -11,55 +11,66 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du schreibst für das Bienenreferat: „Bienen können sehr genau mitteilen, wo Futter ist.“ Deine Mitschülerin
-      fragt: „Woher weißt du das?“ Ein **wörtliches Zitat** antwortet darauf. Mit der Zeilenangabe
-      findet jede Person die Stelle im Original.
+      In der Zusammenfassung sprichst du mit eigenen Worten. Manchmal reicht das nicht: Du sagst im Referat „Bienen
+      können sehr genau mitteilen, wo Futter ist“, und jemand fragt: „Woher weißt du das? Steht das wirklich so da?“
+      Dann brauchst du die Stelle selbst.
+  - type: section
+    id: fund
+    title: Zwei Belege
+    blocks:
+      - type: single-choice
+        id: zwei-belege
+        text: "Deine Mitschülerin will nachprüfen, was du sagst. Was kann sie nur mit Beleg B tun?"
+        material:
+          - type: table
+            caption: Zwei Sätze aus dem Referat (ausgedacht)
+            header: [Beleg, Satz im Referat]
+            rows:
+              - ["A", "Im Bienentext steht auch irgendwo, dass die Biene tanzt."]
+              - ["B", "„Sie tanzt vor den anderen auf der senkrechten Wabe“ (Z. 4 f.)."]
+        options:
+          - text: "Sicher wissen, dass Bienen wirklich so tanzen."
+            correct: false
+            info: "Ein Zitat zeigt, was im Text steht. Ob der Text recht hat, ist eine zweite Frage."
+          - text: "Erkennen, was du selbst vom Tanz der Bienen hältst."
+            correct: false
+            info: "Keiner der beiden Sätze sagt deine Meinung."
+          - text: "Die Stelle aufschlagen und Wort für Wort vergleichen."
+            correct: true
+            info: "B nennt die Zeilen und die genauen Wörter."
+          - text: "Den ganzen Text weglassen und trotzdem mitreden."
+            correct: false
+            info: "Zum Nachprüfen braucht sie den Text."
+        explanation: "Wörter in Anführungszeichen mit Zeile kann jede Person im Original finden."
   - type: section
     id: regel
-    title: So zitierst du
+    title: Das Zitat ist ein Versprechen
     blocks:
       - type: definition
         term: Zitat
         explanation: |
-          Ein Zitat gibt Wörter **genau so** wieder, wie sie im Original stehen. Es steht in Anführungszeichen „…“,
-          und eine Zeilenangabe zeigt, wo es herkommt.
-          **Z.** heißt Zeile, **f.** heißt „und die folgende Zeile“.
+          Wörter **genau so**, wie sie im Original stehen, in Anführungszeichen „…“ und mit Zeilenangabe.
+      - type: text
+        text: |
+          Beleg B geht, weil er zwei Dinge verspricht: Genau diese Wörter stehen im Text, und zwar dort. Deshalb darfst
+          du im Zitat nichts stillschweigend ändern, auch kein kleines Wort. Der Punkt deines Satzes kommt erst nach der
+          Klammer, denn dort endet dein Satz. Sagst du eine Stelle mit **eigenen Worten**, versprichst du keinen
+          Wortlaut: Dann stehen keine Anführungszeichen, und du schreibst **vgl.** (vergleiche) davor: (vgl. Z. 7).
+
+          Such zum Zitieren die Stelle, die wirklich zeigt, was dein Satz behauptet. Dass sie vom selben Thema handelt,
+          genügt nicht.
+
+          **Merke: Anführungszeichen heißen: genau diese Wörter.**
       - type: table
-        caption: Die Form der Zeilenangabe in dieser App
+        caption: So sieht die Zeilenangabe in dieser App aus (Schulen nutzen leicht abweichende Formen)
         header: [Das Zitat steht, Du schreibst]
         rows:
           - [in Zeile 7, (Z. 7)]
           - [in Zeile 7 und 8, (Z. 7 f.)]
           - [von Zeile 7 bis 10, (Z. 7–10)]
-      - type: note
-        title: Eigene Worte und andere Formen
-        blocks:
-          - type: text
-            text: |
-              Gibst du eine Stelle mit **eigenen Worten** wieder, stehen keine Anführungszeichen. Dann schreibst du
-              „vgl.“ (vergleiche) davor: (vgl. Z. 7). Schulen nutzen leicht abweichende Formen. Wichtig ist, dass die
-              Angabe vollständig ist und du überall dieselbe Form nutzt.
-  - type: section
-    id: beispiel
-    title: Richtig und falsch
-    blocks:
-      - type: example
-        title: So ist es richtig
-        blocks:
-          - type: text
-            text: |
-              Bienen nützen auch beim Obstanbau: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte“
-              (Z. 26 f.). Der Schlusspunkt kommt erst **nach** der Klammer, weil dein Satz dort endet.
-      - type: note
-        title: So nicht
-        blocks:
-          - type: text
-            text: |
-              „Ohne Bestäubung wachsen an den Bäumen keine Früchte“ (Z. 24). Die Anführungszeichen versprechen den Wortlaut,
-              aber die Wörter sind verändert. Außerdem stimmt die Zeilenangabe nicht.
   - type: section
     id: uebung
-    title: Üben
+    title: Stellen wählen und einbauen
     blocks:
       - type: matching
         id: zeilenform

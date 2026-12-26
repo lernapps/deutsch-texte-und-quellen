@@ -8,41 +8,61 @@ scope: |
 blocks:
   - type: text
     text: |
-      Jemand hat keine Zeit, deinen Text zu lesen, und fragt: „Worum geht es?“ Danach kannst du das in einem Satz
-      beantworten, mit allem, was man zum Finden braucht.
+      Im Exzerpt hast du gesammelt, was **deine** Frage beantwortet. Manchmal will aber jemand wissen, was im **ganzen**
+      Text steht: Deine Freundin fragt, ob sich ein Artikel lohnt, oder dein Vater, was du da für Bio liest. Dann
+      fasst du zusammen, und der erste Satz entscheidet, ob man dir folgen kann.
+  - type: section
+    id: fund
+    title: Zweimal „Worum geht es?“
+    blocks:
+      - type: single-choice
+        id: zwei-antworten
+        text: "Lina fragt zwei Leute nach demselben Text. Mit welcher Antwort kann sie mehr anfangen, und warum?"
+        material:
+          - type: table
+            caption: Zwei Antworten (ausgedacht)
+            header: [Person, Antwort]
+            rows:
+              - ["Ole", "Da geht es um eine Kastanie vor dem Rathaus."]
+              - [
+                  "Ayse",
+                  "Im Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es darum, wie Bäume Städte kühlen.",
+                ]
+        options:
+          - text: "Mit Oles, denn er nennt etwas ganz Genaues."
+            correct: false
+            info: "Die Kastanie ist nur ein Beispiel. Wovon der Text handelt, erfährt Lina nicht."
+          - text: "Mit Ayses, denn sie nennt Text und Thema im Ganzen."
+            correct: true
+            info: "Lina kann den Text finden und weiß, was sie erwartet."
+          - text: "Mit beiden, denn beide haben den Text gelesen."
+            correct: false
+            info: "Gelesen haben heißt noch nicht, dass die Antwort hilft."
+          - text: "Mit Oles, denn er ist kürzer und leicht zu merken."
+            correct: false
+            info: "Kurz hilft nur, wenn das Wichtige drin ist."
+        explanation: "Wer nicht gelesen hat, braucht zuerst das Ganze, nicht eine Einzelheit."
   - type: section
     id: regel
-    title: Fünf Angaben
+    title: Der erste Satz
     blocks:
-      - type: table
-        caption: Die fünf Angaben am Beispiel
-        header: [Angabe, Beispiel]
-        rows:
-          - [Textsorte, Sachtext]
-          - [Titel, Schatten für die Stadt]
-          - [Verfasser, Jana Berg]
-          - [Jahr, "2023"]
-          - [Thema, wie Bäume Städte kühlen]
       - type: definition
         term: Basissatz
         explanation: |
           Der erste Satz einer Zusammenfassung. Er nennt **Textsorte, Titel, Verfasser, Jahr** und das **Thema**.
-      - type: example
-        title: So sieht er aus
-        blocks:
-          - type: text
-            text: |
-              In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume
-              Städte kühlen.
-      - type: note
-        title: So nicht
-        blocks:
-          - type: text
-            text: |
-              … geht es um eine Kastanie vor dem Rathaus. Das ist ein Beispiel aus dem Text, nicht sein Thema. „um Bäume“ ist dagegen zu weit.
+      - type: text
+        text: |
+          Ayses Satz ist ein Basissatz. Jede Angabe darin beantwortet Linas nächste Frage. Die **Textsorte** (Sachtext,
+          Bericht, Artikel) sagt, was für eine Art Text sie erwartet. Mit **Titel, Verfasser und Jahr** findet sie ihn
+          und kann einschätzen, wie alt er ist. Das **Thema** sagt, wovon er handelt.
+
+          Am schwierigsten ist das Thema. „Um eine Kastanie“ ist zu eng, denn das ist eine Einzelheit. „Um Bäume“ ist zu
+          weit, denn das passt auf hundert Texte. „Wie Bäume Städte kühlen“ deckt den ganzen Text ab und nichts anderes.
+
+          **Merke: Das Thema ist so genau wie möglich und umfasst trotzdem den ganzen Text.**
   - type: section
     id: uebung
-    title: Üben
+    title: Basissätze prüfen und bauen
     blocks:
       - type: matching
         id: angaben-finden

@@ -9,51 +9,59 @@ scope: |
 blocks:
   - type: text
     text: |
-      „Das habe ich aus dem Internet.“ Damit kann niemand etwas anfangen. Danach kannst du eine Quelle so angeben,
-      dass jede Person genau dieselbe Stelle findet.
+      Ein Zitat hat eine Zeile. Die nützt aber nur, wenn man weiß, **in welchem Text** diese Zeile steht. Du kennst
+      das aus dem Alltag: Jemand sagt „Das habe ich irgendwo gelesen“, und nachsehen kann es niemand.
+  - type: section
+    id: fund
+    title: Zwei Zettel in der Bücherei
+    blocks:
+      - type: single-choice
+        id: zwei-zettel-buch
+        text: "Du gehst mit je einem der Zettel in die Bücherei. Was kann dir nur Zettel 2 sagen?"
+        material:
+          - type: table
+            caption: Zwei Zettel (ausgedachtes Buch)
+            header: [Zettel, Darauf steht]
+            rows:
+              - ["1", "Kühlschrankbuch, Seite 34"]
+              - ["2", "Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34."]
+        options:
+          - text: "Ob das Buch gut und verlässlich geschrieben ist."
+            correct: false
+            info: "Das sagt keine Angabe. Sie hilft dir nur, die Stelle zu finden."
+          - text: "Was auf Seite 34 über Kühlschränke steht."
+            correct: false
+            info: "Dafür musst du das Buch aufschlagen, egal mit welchem Zettel."
+          - text: "Ob das Buch gerade jemand ausgeliehen hat."
+            correct: false
+            info: "Das steht im Katalog der Bücherei, nicht in einer Angabe."
+          - text: "Welches Buch und welche Ausgabe gemeint ist."
+            correct: true
+            info: "Name, voller Titel, Verlag und Jahr machen das Buch eindeutig."
+        explanation: "Eine Quellenangabe führt eine fremde Person genau zu deiner Stelle."
   - type: section
     id: regel
-    title: Die Form
+    title: Jeder Teil beantwortet eine Frage
     blocks:
+      - type: text
+        text: |
+          Zettel 2 findet man, weil jeder Teil eine Frage beantwortet: **Wer** hat es gemacht? **Wie** heißt es? **Wo
+          und wann** ist es erschienen? **Wo darin** steht deine Stelle? Wer den Inhalt gemacht hat, ein Mensch oder
+          zum Beispiel ein Verein, heißt **Urheber**.
+
+          Eine Internetseite hat keinen Verlag und meist keine Seitenzahl. Dafür hat sie eine Adresse. Und weil sich
+          Seiten ändern, schreibst du dazu, an welchem Tag du sie angesehen hast: den **Abruf**.
+
+          **Merke: Mit deiner Angabe muss eine fremde Person genau diese Stelle finden.**
       - type: table
-        caption: Zwei Formen in dieser App
+        caption: Die Reihenfolge in dieser App (Schulen nutzen leicht abweichende Formen)
         header: [Quelle, Angabe]
         rows:
           - [Buch, "Name, Vorname: Titel. Ort: Verlag Jahr, S. x."]
           - [Internetseite, "Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ)."]
-      - type: note
-        title: Zwei Wörter
-        blocks:
-          - type: text
-            text: |
-              **Urheber** ist, wer den Inhalt gemacht hat: eine Person oder ein Verein. **Abruf** ist der Tag, an dem du
-              die Internetseite angesehen hast, denn Seiten ändern sich.
-      - type: note
-        title: Andere Formen
-        blocks:
-          - type: text
-            text: |
-              Schulen nutzen leicht abweichende Formen, etwa mit dem Jahr in Klammern. Wichtig ist: Alles Nötige steht
-              drin, und du machst es überall gleich.
-  - type: section
-    id: beispiel
-    title: Beispiel
-    blocks:
-      - type: example
-        title: Ein Buch
-        blocks:
-          - type: text
-            text: |
-              Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34.
-      - type: note
-        title: So nicht
-        blocks:
-          - type: text
-            text: |
-              „Kühlschrankbuch, Seite 34“: Wer, wo, wann fehlen. So findet niemand das Buch.
   - type: section
     id: uebung
-    title: Üben
+    title: Angaben prüfen und bauen
     blocks:
       - type: matching
         id: teile-zuordnen
@@ -95,9 +103,9 @@ blocks:
           - text: "Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz."
             correct: false
             info: "Der Abruf fehlt."
-          - text: "Imkerverein Flussdorf: So tanzen Bienen. Internet (Abruf: 12.03.2026)."
+          - text: "Imkerverein Flussdorf: So tanzen Bienen. Gefunden im Internet über eine Suchmaschine (Abruf: 12.03.2026)."
             correct: false
-            info: "Die Adresse fehlt: „Internet“ findet niemand."
+            info: "Die Adresse fehlt: „Gefunden im Internet“ führt niemanden zur Seite."
         explanation: "Vergleiche Teil für Teil mit der Form."
       - type: vue-component
         id: angabe-bauen

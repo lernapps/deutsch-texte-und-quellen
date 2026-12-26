@@ -9,28 +9,47 @@ scope: |
 blocks:
   - type: text
     text: |
-      Ein Foto von einer überfluteten Straße wird geteilt: „Heute in Flussdorf!“ Danach kannst du prüfen, ob das Foto
-      wirklich von heute und von dort stammt.
+      Die vier Fragen schauen auf die Meldung selbst. Namen und Nachweise kann aber auch erfinden, wer täuschen will,
+      und ein Foto sieht immer nach Beweis aus. Was tust du, wenn alle in deiner Gruppe ein Bild weiterschicken?
+  - type: section
+    id: fund
+    title: Vierzigmal geteilt
+    blocks:
+      - type: single-choice
+        id: vierzigmal
+        text: "Ein echtes Foto einer überfluteten Straße kommt mit „Heute in Flussdorf!“ und wurde vierzigmal weitergeleitet. Was weißt du jetzt sicher über Flussdorf heute?"
+        options:
+          - text: "Die Straße ist überflutet, denn so viele können nicht irren."
+            correct: false
+            info: "Weiterleiten heißt nicht nachgesehen."
+          - text: "Noch nichts, denn alle Kopien stammen von derselben Nachricht."
+            correct: true
+            info: "Vierzig Weiterleitungen sind eine einzige Behauptung."
+          - text: "Die Meldung ist falsch, denn so etwas wird immer erfunden."
+            correct: false
+            info: "Auch das ist noch nicht gezeigt. Es kann stimmen."
+          - text: "Das Foto ist von heute, denn sonst wäre es nicht geteilt."
+            correct: false
+            info: "Alte Fotos werden genauso geteilt."
+        explanation: "Wie oft etwas geteilt wird, sagt nichts darüber, ob es stimmt."
   - type: section
     id: regel
-    title: Zwei Schritte
+    title: Verlass die Meldung
     blocks:
-      - type: table
-        caption: So gehst du vor
-        header: [Schritt, So geht es]
-        rows:
-          - [Querlesen, "die Meldung verlassen und bei anderen Stellen suchen, die nicht voneinander abschreiben"]
-          - [Bild prüfen, "Woher stammt es? Wann wurde es gemacht? Zeigt es, was die Meldung behauptet?"]
-      - type: note
-        title: Vorsicht
-        blocks:
-          - type: text
-            text: |
-              Viele Beiträge, die **dasselbe weiterleiten**, sind keine zweite Quelle. Ein echtes Foto kann
-              jahrealt sein oder aus einem anderen Land stammen.
+      - type: text
+        text: |
+          Wenn vierzig Kopien nichts beweisen, hilft nur, woanders nachzusehen. Das heißt **querlesen**: Du verlässt die
+          Meldung und suchst bei Stellen, die nicht voneinander abschreiben, etwa die Stadt, eine Zeitung mit eigener
+          Reporterin oder jemand, der es selbst sieht.
+
+          Beim Bild fragst du extra: Woher stammt es? Wann wurde es aufgenommen? Zeigt es das, was die Meldung
+          behauptet? Ein **echtes** Foto kann jahrealt sein oder aus einer anderen Stadt kommen. Dann belegt es die
+          Meldung nicht, auch wenn an ihr etwas dran sein kann.
+
+          **Merke: Frag, wer es selbst gesehen oder geprüft hat.**
   - type: section
     id: uebung
-    title: Üben
+    title: Nachprüfen
     blocks:
       - type: ordering
         id: bild-schritte

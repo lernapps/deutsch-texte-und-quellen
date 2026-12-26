@@ -8,29 +8,48 @@ scope: |
 blocks:
   - type: text
     text: |
-      Nicht alles, was man nicht glaubt, ist falsch. Danach kannst du sagen, ob etwas falsch ist, eine Meinung oder
-      noch offen.
+      Du hast nachgesehen. Manchmal findest du einen klaren Gegenbeweis, manchmal gar nichts, und manchmal steht in der
+      Nachricht nur, was jemand gut oder schlecht findet. Was schreibst du dann zurück, ohne selbst etwas zu behaupten,
+      das du nicht weißt?
+  - type: section
+    id: fund
+    title: Nichts gefunden
+    blocks:
+      - type: single-choice
+        id: unbestaetigt-falsch
+        text: "Im Chat steht: „Das Freibad bleibt diesen Sommer zu.“ Du findest dazu nirgends etwas, weder dafür noch dagegen. Was schreibst du zurück?"
+        options:
+          - text: "Das ist unbestätigt, ich frage beim Freibad nach"
+            correct: true
+            info: "Ohne Beleg ist die Sache offen."
+          - text: "Das ist falsch, denn ich habe nichts gefunden"
+            correct: false
+            info: "„Falsch“ braucht einen Beleg, der dagegen spricht."
+          - text: "Das stimmt wohl, denn niemand widerspricht"
+            correct: false
+            info: "Fehlender Widerspruch ist kein Beleg."
+          - text: "Das ist eine Meinung, da kann man nichts prüfen"
+            correct: false
+            info: "Ob ein Bad öffnet, lässt sich prüfen."
+        explanation: "Unbestätigt heißt nicht falsch."
   - type: section
     id: regel
-    title: Drei Urteile
+    title: Jede Behauptung einzeln
     blocks:
-      - type: table
-        caption: Was bedeutet das Urteil?
-        header: [Urteil, Bedeutet]
-        rows:
-          - [falsch, "Zuverlässige Belege zeigen, dass es nicht stimmt."]
-          - [Meinung, "Jemand bewertet; das kann man nicht messen."]
-          - [unbestätigt, "Es gibt noch keine guten Belege, dafür oder dagegen."]
-      - type: note
-        title: Quelle und Behauptung
-        blocks:
-          - type: text
-            text: |
-              „Verlässlich“ oder „nicht verlässlich“ sagst du über eine **Quelle**. „Falsch“, „Meinung“ oder
-              „unbestätigt“ sagst du über eine **Behauptung**. Eine wenig verlässliche Quelle kann trotzdem recht haben.
+      - type: text
+        text: |
+          Nichts zu finden heißt nur: Du weißt es noch nicht. Dann ist die Behauptung **unbestätigt**. **Falsch** ist sie
+          erst, wenn zuverlässige Belege zeigen, dass sie nicht stimmt. Sagt ein Satz, wie jemand etwas findet („zu
+          teuer“, „eine Frechheit“), ist er eine **Meinung**: Man kann sie teilen oder nicht, aber nicht messen.
+
+          Eine Nachricht kann alles zugleich enthalten. Deshalb teilst du sie in ihre Behauptungen und urteilst über
+          jede für sich. Trenne dabei: „verlässlich“ sagst du über eine **Quelle**, „falsch“ oder „unbestätigt“ über
+          eine **Behauptung**. Auch eine wenig verlässliche Quelle kann recht haben.
+
+          **Merke: Urteile über jede Behauptung einzeln und nur so sicher, wie deine Belege sind.**
   - type: section
     id: uebung
-    title: Üben
+    title: Urteilen
     blocks:
       - type: vue-component
         id: urteile-sortieren
@@ -60,23 +79,6 @@ blocks:
           rejected:
             - { seed: 1, answer: {} }
       - type: single-choice
-        id: unbestaetigt-falsch
-        text: "Im Chat steht: „Das Freibad bleibt diesen Sommer zu.“ Du findest dazu nirgends etwas, weder dafür noch dagegen. Was schreibst du zurück?"
-        options:
-          - text: "Das ist unbestätigt, ich frage beim Freibad nach"
-            correct: true
-            info: "Ohne Beleg ist die Sache offen."
-          - text: "Das ist falsch, denn ich habe nichts gefunden"
-            correct: false
-            info: "„Falsch“ braucht einen Beleg, der dagegen spricht."
-          - text: "Das stimmt wohl, denn niemand widerspricht"
-            correct: false
-            info: "Fehlender Widerspruch ist kein Beleg."
-          - text: "Das ist eine Meinung, da kann man nichts prüfen"
-            correct: false
-            info: "Ob ein Bad öffnet, lässt sich prüfen."
-        explanation: "Unbestätigt heißt nicht falsch."
-      - type: single-choice
         id: urteil-zuordnen
         text: "Ein Konto ohne Namen, das sonst Witze postet, schreibt: „Morgen fällt die erste Stunde aus.“ Auf der Schulseite steht dasselbe. Was stimmt?"
         options:
@@ -96,23 +98,33 @@ blocks:
       - type: open-task
         id: urteil-schreiben
         task: |
-          Prüf die Meldung. Schreib in drei bis fünf Sätzen dein Urteil und was du als Nächstes tun würdest.
+          Dein Onkel hat in den Familienchat eine Nachricht weitergeleitet. Du hast auf der Seite der Bücherei
+          nachgesehen. Antworte ihm freundlich in vier bis sechs Sätzen.
         material:
           - type: quote
             text: |
-              „UNFASSBAR!!! Ab morgen gibt es an unserer Schule keine Hausaufgaben mehr! Sofort weiterleiten, bevor es
-              gelöscht wird!“ (ohne Absender, ohne Datum)
-            origin: { author: ausgedachte Chatnachricht, work: "Übungsmaterial dieser App", year: 2026 }
+              „SKANDAL!!! Ab Januar kostet die Stadtbücherei für alle 20 Euro im Monat! Eine Frechheit. Und bald macht
+              sie ganz zu. Sofort weiterleiten!“
+            origin: { author: ausgedachte Chatnachricht, work: Übungsmaterial dieser App, year: 2026 }
             source: ausgedacht für diese App
             licence: CC-BY-4.0
+          - type: table
+            caption: "Seite der Stadtbücherei Flussdorf, 1. Dezember 2026 (ausgedacht)"
+            header: [Aushang]
+            rows:
+              - ["Ab 1. Januar 2027 zahlen Erwachsene 20 Euro im Jahr."]
+              - ["Für Kinder und Jugendliche bleibt die Ausleihe kostenlos."]
         points:
-          - text: Ich nenne, was auffällt (Ton, Aufforderung zum Teilen, kein Absender, kein Datum).
-            source: /falschmeldungen/warnzeichen/#regel
-          - text: Ich sage, ob die Meldung falsch oder unbestätigt ist, und begründe das.
+          - text: "Der Preis in der Nachricht ist falsch: Es sind 20 Euro im Jahr, nicht im Monat, und nur für Erwachsene."
             source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
-          - text: Ich nenne eine Stelle, bei der ich nachsehen kann.
+          - text: "„Eine Frechheit“ ist eine Meinung. Die darf man haben, aber man kann sie nicht prüfen."
+            source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
+          - text: "Dass die Bücherei bald schließt, ist unbestätigt: Der Aushang sagt nichts dazu."
+            source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
+          - text: "Ich bitte darum, nicht weiterzuleiten, und schlage vor, wegen der Schließung bei der Bücherei nachzufragen."
             source: /falschmeldungen/querlesen-und-bild/#regel
         solution: |
-          Die Meldung ist unbestätigt: Sie hat keinen Absender und kein Datum, und sie drängt zum Weiterleiten. Das
-          macht mich misstrauisch, beweist aber noch nicht, dass sie falsch ist. Ich frage im Schulbüro nach und schaue
-          auf die Schulseite, bevor ich sie weitergebe.
+          Hallo Onkel, ich habe nachgeschaut: Die Bücherei nimmt ab Januar 20 Euro im Jahr, nicht im Monat, und das nur
+          von Erwachsenen. Ob man das frech findet, ist Geschmackssache. Dass sie bald zumacht, habe ich nirgends
+          bestätigt gefunden, auf dem Aushang steht davon nichts. Ich frage bei der Bücherei nach. Bitte leite die
+          Nachricht solange nicht weiter.

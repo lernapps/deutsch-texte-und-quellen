@@ -9,31 +9,56 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du suchst einmal nach Turnschuhen, und am Abend sind überall Turnschuhe. Danach kannst du sagen, woher das kommt,
-      und Anzeigen von echten Treffern unterscheiden.
+      Der Feed rechnet mit dem, was du in **einer** App tust. Dienste merken sich noch mehr. Du kennst das vielleicht:
+      Einmal nach Turnschuhen gesucht, und am Abend sind überall Turnschuhe. Was weiß der Dienst wirklich über dich,
+      und was davon ist bezahlt?
+  - type: section
+    id: fund
+    title: Plötzlich Kinderwagen
+    blocks:
+      - type: single-choice
+        id: vermutung-sicher
+        text: "Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?"
+        options:
+          - text: "Der Dienst weiß, dass in deiner Familie ein Baby da ist"
+            correct: false
+            info: "Er kennt nur deine Suchbegriffe."
+          - text: "Das Profil vermutet ein Interesse und liegt hier daneben"
+            correct: true
+            info: "Vermutungen aus Spuren können falsch sein."
+          - text: "Werbung hat mit deiner Suche gar nichts zu tun"
+            correct: false
+            info: "Suchbegriffe sind ein Signal."
+          - text: "Vermutungen eines Nutzerprofils stimmen immer"
+            correct: false
+            info: "Dieses Beispiel zeigt das Gegenteil."
+        explanation: "Ein Profil besteht aus Vermutungen, nicht aus Wissen."
   - type: section
     id: regel
-    title: Signale und Anzeigen
+    title: Vermutungen und bezahlte Plätze
     blocks:
       - type: definition
         term: Nutzerprofil
         explanation: |
           Eine Sammlung von Vermutungen über eine Person, zum Beispiel „mag Tiere“, berechnet aus ihren Spuren.
-      - type: table
-        caption: Mögliche Signale
-        header: [Signal, Was der Dienst daraus schließen kann]
-        rows:
-          - [Suchbegriffe, Interessen und Fragen]
-          - [wie lange du bei etwas bleibst, was dich fesselt]
-          - [was du likst oder teilst, was dir gefällt]
-          - [Ort und Uhrzeit, wo du bist und wann du Zeit hast]
+      - type: text
+        text: |
+          Der Dienst hat nur deine Suche gesehen, nicht den Grund dafür. Aus Spuren rät er: Die **Suchbegriffe** zeigen,
+          was du wissen willst, die **Verweildauer** (wie lange du bleibst), was dich fesselt, **Liken** oder **Teilen**,
+          was dir gefällt, und **Ort und Uhrzeit**, wo du bist und wann du Zeit hast. So entsteht dein Profil.
+
+          Firmen bezahlen dafür, dass ihre Werbung bei passenden Profilen erscheint. Sie muss gekennzeichnet sein, oft
+          nur klein mit „Anzeige“ oder „gesponsert“, und sieht sonst aus wie ein normaler Treffer. Ein Treffer ohne
+          diese Wörter ist trotzdem nicht automatisch neutral.
+
+          **Merke: Ein Profil ist eine Vermutung, eine Anzeige ist ein bezahlter Platz.**
   - type: section
     id: uebung
-    title: Üben
+    title: Spuren und Anzeigen erkennen
     blocks:
       - type: matching
         id: signal-schluss
-        text: "Welches Signal aus der Tabelle entsteht?"
+        text: "Welches Signal entsteht dabei?"
         pairs:
           - { left: "Du schaust ein Video dreimal hintereinander", right: "Verweildauer" }
           - { left: "Du schickst jemandem ein Rezept", right: "Teilen" }
@@ -58,23 +83,6 @@ blocks:
             correct: false
             info: Das ist ein Signal, aber gegen das Thema.
         explanation: Nur was eine digitale Spur hinterlässt, kann ein Dienst nutzen.
-      - type: single-choice
-        id: vermutung-sicher
-        text: "Du suchst eine Woche nach Babykleidung, als Geschenk. Danach siehst du Werbung für Kinderwagen. Was zeigt das?"
-        options:
-          - text: "Der Dienst weiß, dass in deiner Familie ein Baby da ist"
-            correct: false
-            info: "Er kennt nur deine Suchbegriffe."
-          - text: "Das Profil vermutet ein Interesse und liegt hier daneben"
-            correct: true
-            info: "Vermutungen aus Spuren können falsch sein."
-          - text: "Werbung hat mit deiner Suche gar nichts zu tun"
-            correct: false
-            info: "Suchbegriffe sind ein Signal."
-          - text: "Vermutungen eines Nutzerprofils stimmen immer"
-            correct: false
-            info: "Dieses Beispiel zeigt das Gegenteil."
-        explanation: "Ein Profil besteht aus Vermutungen, nicht aus Wissen."
       - type: vue-component
         id: treffer-sortieren
         component: Sortieren

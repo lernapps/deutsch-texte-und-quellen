@@ -9,37 +9,54 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du hast Stellen ausgewählt. Wenn du in zwei Wochen dein Referat schreibst: Weißt du dann noch, welcher Satz aus
-      dem Text stammt und welcher dein eigener Einfall war? Danach kannst du ein Exzerpt führen, das du später noch
-      verstehst.
+      Du weißt jetzt, welche Stellen du brauchst. Dein Referat schreibst du aber erst in zwei Wochen. Dann musst du noch
+      erkennen, was der Text gesagt hat und was dir selbst eingefallen ist. Sonst gibst du fremde Sätze als deine aus
+      oder legst dem Text etwas in den Mund.
+  - type: section
+    id: fund
+    title: Ein altes Blatt
+    blocks:
+      - type: single-choice
+        id: altes-blatt
+        text: "Dieses Blatt findest du zwei Wochen später in deiner Mappe. Welche Zeile darfst du als Wortlaut des Textes ins Referat übernehmen?"
+        material:
+          - type: table
+            caption: Dein Blatt
+            header: [Notiert]
+            rows:
+              - ["Jugendliche brauchen viel Schlaf."]
+              - ["Die innere Uhr geht spät."]
+              - ["Abends ist das Handy schuld."]
+        options:
+          - text: "Die ersten beiden, denn sie klingen sachlich."
+            correct: false
+            info: "Sachlich klingen kann auch ein eigener Satz."
+          - text: "Alle drei, denn sie stehen im selben Exzerpt."
+            correct: false
+            info: "Auf ein Blatt kommt auch, was dir selbst einfällt."
+          - text: "Nur die letzte, denn sie klingt nach dir selbst."
+            correct: false
+            info: "Gefragt war der Wortlaut des Textes, und auch das Klingen verrät ihn nicht."
+          - text: "Am Blatt allein kann man das nicht sehen."
+            correct: true
+            info: "Nirgends steht, was abgeschrieben, umformuliert oder selbst gedacht ist."
+        explanation: "Ein Blatt ohne Zeichen verrät nicht, von wem die Wörter stammen."
   - type: section
     id: regel
-    title: So führst du ein Exzerpt
+    title: Von wem stammt was?
     blocks:
-      - type: table
-        caption: Drei Arten von Einträgen
-        header: [Eintrag, So sieht er aus]
-        rows:
-          - [wörtlich, "„…“ (Z. 8 f.)"]
-          - [sinngemäß, "deine Worte (vgl. Z. 8 f.), ohne Anführungszeichen"]
-          - [dein Gedanke, "Mein Gedanke: …"]
-      - type: note
-        title: Zwei Abkürzungen
-        blocks:
-          - type: text
-            text: |
-              **Z. 7 f.** heißt: Zeile 7 und die folgende. **vgl.** (vergleiche) zeigt: nicht wörtlich übernommen.
-      - type: note
-        title: Oben auf das Blatt
-        blocks:
-          - type: text
-            text: |
-              Deine **Frage**, die **Quelle** (Titel, Verfasser, Jahr) und das Datum. Ohne Quelle weißt du später
-              nicht mehr, woher etwas stammt.
-  - type: section
-    id: beispiel
-    title: Beispiel
-    blocks:
+      - type: text
+        text: |
+          Auf dem alten Blatt sehen alle Zeilen gleich aus. Deshalb bekommt jede Art von Eintrag ihr eigenes Zeichen.
+          Schreibst du **wörtlich** ab, setzt du Anführungszeichen „…“ und die Zeile dazu: (Z. 7). Sagst du es
+          **sinngemäß**, also mit eigenen Worten, lässt du die Anführungszeichen weg und schreibst (vgl. Z. 7 f.).
+          **vgl.** heißt „vergleiche“, **Z. 7 f.** heißt „Zeile 7 und die folgende“. Was **dir selbst** einfällt,
+          beginnst du mit „Mein Gedanke:“.
+
+          Ganz oben stehen deine **Frage** und die **Quelle** (Titel, Verfasser, Jahr). Ohne sie weißt du später nicht,
+          worauf die Zeilen antworten und wo sie stehen.
+
+          **Merke: Am Blatt muss man sehen, von wem jedes Wort stammt.**
       - type: example
         title: Ein kurzes Exzerpt
         blocks:
@@ -52,7 +69,7 @@ blocks:
               Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
   - type: section
     id: uebung
-    title: Üben
+    title: Prüfen, planen, selbst exzerpieren
     blocks:
       - type: single-choice
         id: was-gehoert-oben
@@ -126,14 +143,9 @@ blocks:
             correct: true
             info: "Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen."
         explanation: "Vergleiche jeden Eintrag mit dem Text."
-      - type: table
-        caption: Den Schreibfahrplan kennst du vom Schreiben, er hat vier Stationen
-        header: [Station, Die Frage dort]
-        rows:
-          - [1 Ziel und Adressat, "Für wen schreibe ich, und wozu?"]
-          - [2 Plan, "Was suche ich, und in welcher Reihenfolge gehe ich vor?"]
-          - [3 Schreiben, "Was schreibe ich auf?"]
-          - [4 Überarbeiten, "Erfüllt mein Exzerpt die Checkliste (Frage, Quelle, Zeilen, Zeichen)?"]
+      - type: text
+        text: |
+          Gleich legst du selbst ein Exzerpt an. Plane den Weg vorher mit dem Schreibfahrplan, den du vom Schreiben kennst.
       - type: vue-component
         id: fahrplan-exzerpt
         component: Schreibfahrplan
@@ -165,13 +177,19 @@ blocks:
       - type: open-task
         id: exzerpt-schreiben
         task: |
-          Schreib ein kurzes Exzerpt zur Frage **„Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu
-          wenig?“** Mindestens ein wörtlicher, ein sinngemäßer Eintrag und ein eigener Gedanke.
+          Deine Klassensprecherin Aylin will in der Schulkonferenz vorschlagen, dass der Unterricht später beginnt. Sie
+          hat den Text nicht gelesen und bittet dich: „Schreib mir raus, was dafür spricht und was noch offen ist.“ Leg
+          für sie ein Exzerpt an: oben Frage und Quelle, darunter höchstens vier Stellen und einen eigenen Gedanken.
         material:
           - type: table
-            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)"
+            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026, nach Paruthi u. a. 2016 und Ghotbi u. a. 2024)"
             header: [Zeile, Text]
             rows:
+              - ["6", "Diese Uhr verschiebt sich im Lauf des Lebens."]
+              - ["7", "Im Jugendalter geht sie am spätesten: Viele"]
+              - ["8", "werden erst spät am Abend müde. Der Wecker"]
+              - ["9", "klingelt aber weiterhin früh, weil die Schule"]
+              - ["10", "früh beginnt."]
               - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
               - ["12", "Eine Gruppe von Fachleuten aus der"]
               - ["13", "Schlafmedizin empfiehlt für das Alter von 13"]
@@ -182,16 +200,24 @@ blocks:
               - ["18", "ganz anders als an Schultagen. Fachleute"]
               - ["19", "nennen das „sozialen Jetlag“: Der Körper lebt"]
               - ["20", "gewissermaßen in zwei Zeitzonen. Bei"]
+              - ["21", "Jugendlichen ist dieser Unterschied besonders"]
+              - ["22", "ausgeprägt."]
+              - ["23", "Manche Schulen beginnen deshalb später."]
+              - ["24", "Ob das hilft, wird in Studien untersucht."]
         points:
-          - text: Oben stehen meine Frage und die Quelle.
+          - text: Oben stehen eine Frage nach dem späteren Unterrichtsbeginn und die Quelle mit Titel und Jahr.
             source: /exzerpieren/woertlich-oder-eigen/#regel
-          - text: Nur Stellen, die die Frage beantworten, stehen darin.
+          - text: "Dafür spricht: Die innere Uhr macht Jugendliche erst spät müde, die Schule beginnt trotzdem früh (Z. 7–10)."
             source: /exzerpieren/frage-und-stellen/#regel
-          - text: Wörtliches steht in Anführungszeichen, Eigenes ist davon getrennt, jede Stelle hat eine Zeile.
-            source: /exzerpieren/woertlich-oder-eigen/#regel
+          - text: "Dafür spricht: Jugendliche brauchen viel Schlaf, und an Schultagen bekommen viele zu wenig (Z. 11–16)."
+            source: /exzerpieren/frage-und-stellen/#regel
+          - text: "Offen ist: Ob ein späterer Beginn hilft, wird erst untersucht (Z. 24). Aylin darf nicht sagen, es sei bewiesen."
+            source: /exzerpieren/frage-und-stellen/#regel
         solution: |
-          Frage: Wie viel Schlaf brauchen Jugendliche, und was passiert bei zu wenig?
+          Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen?
           Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
-          „8 bis 10 Stunden in 24 Stunden“ (Z. 14) gilt als Empfehlung für 13- bis 18-Jährige.
-          Wer in der Schulwoche zu kurz schläft, holt das oft am Wochenende auf (vgl. Z. 15 f.).
-          Mein Gedanke: Deshalb schlafe ich am Samstag so lange.
+          „Im Jugendalter geht sie am spätesten“ (Z. 7), gemeint ist die innere Uhr.
+          „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.).
+          Jugendliche brauchen viel Schlaf, kommen an Schultagen aber oft zu kurz (vgl. Z. 11–16).
+          „Ob das hilft, wird in Studien untersucht“ (Z. 24).
+          Mein Gedanke: Aylin sollte vorschlagen, es zu erproben, und nicht versprechen, dass es wirkt.

@@ -9,11 +9,32 @@ scope: |
 blocks:
   - type: text
     text: |
-      Zwei Freunde öffnen dieselbe App und sehen ganz Verschiedenes. Warum? Danach kannst du erklären, wie aus
-      Reaktionen ein Feed wird.
+      Bisher hast du geprüft, ob eine Meldung stimmt. Aber warum bekommst du gerade diese Meldungen und Videos zu
+      sehen und deine Freundin ganz andere? Wenn du das weißt, merkst du, was dir ein Feed **nicht** zeigt.
+  - type: section
+    id: fund
+    title: Nie ein Like, trotzdem Tiere
+    blocks:
+      - type: single-choice
+        id: ohne-like-raetsel
+        text: "Mira hat in ihrer Video-App noch nie ein Like gegeben. Nach einer Woche sieht sie fast nur Tiervideos. Was ist am wahrscheinlichsten passiert?"
+        options:
+          - text: "Die App zeigt in dieser Woche allen Leuten Tiervideos."
+            correct: false
+            info: "Dann sähen ihre Freunde dasselbe. Meist tun sie das nicht."
+          - text: "Die App wählt jeden Abend ein Thema durch Zufall aus."
+            correct: false
+            info: "Zufall würde nicht eine Woche lang fast nur Tiere ergeben."
+          - text: "Die App fragt ihre Freunde, was Mira wohl mag."
+            correct: false
+            info: "Dafür müsste Mira nichts tun. Ihr eigenes Verhalten liegt näher."
+          - text: "Die App hat gemerkt, welche Videos sie lange ansieht."
+            correct: true
+            info: "Auch wie lange man zuschaut, lässt sich messen."
+        explanation: "Ein Feed liest mehr als Likes."
   - type: section
     id: regel
-    title: Die Regel dieses Feeds
+    title: Aus Reaktionen wird Auswahl
     blocks:
       - type: definition
         term: Algorithmus
@@ -21,9 +42,16 @@ blocks:
           Eine Folge fester Regeln, nach denen ein Computer etwas berechnet, etwa welche Beiträge oben stehen.
       - type: text
         text: |
-          Je mehr Punkte ein Thema hat, desto größer ist sein Anteil an den nächsten 10 Beiträgen. Dabei wird gerundet.
+          Mira hat der App also doch etwas verraten, nämlich beim Zuschauen. Ein Algorithmus zählt solche **Signale**
+          und wählt danach aus. Echte Plattformen nutzen viele Signale und sagen nicht, wie sie rechnen. Damit du es
+          nachvollziehen kannst, hat der Feed in dieser App eine offene Regel mit drei Reaktionen.
+
+          Jede Reaktion gibt oder nimmt einem Thema Punkte. Die Punkte aller Themen zusammen sind das Ganze: Hat ein
+          Thema die Hälfte der Punkte, bekommt es die Hälfte der nächsten 10 Beiträge. Dabei wird gerundet.
+
+          **Merke: Auch was du nur ansiehst oder wegwischst, verändert, was als Nächstes kommt.**
       - type: table
-        caption: Punkte je Thema (Start 2, nie unter 1)
+        caption: Die Regel dieses Feeds (Start 2 Punkte je Thema, nie unter 1)
         header: [Reaktion, Punkte]
         rows:
           - [Like, "+3"]
@@ -31,7 +59,7 @@ blocks:
           - [überspringen, "−1"]
   - type: section
     id: uebung
-    title: Üben
+    title: Den Feed nachrechnen und steuern
     blocks:
       - type: ordering
         id: ablauf-ordnen

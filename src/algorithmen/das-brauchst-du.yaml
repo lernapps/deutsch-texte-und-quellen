@@ -7,8 +7,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Zu **Privatsphäre im Netz** weißt du schon: Was du im Netz tust, kann gespeichert werden. Und beim **Recherchieren** ist der erste Treffer
-      nicht automatisch der beste.
+      Du kannst jetzt prüfen, ob eine Meldung stimmt. Offen ist, warum gerade sie bei dir landet. Zwei Dinge helfen dir
+      dabei: Von **Privatsphäre im Netz** weißt du, dass gespeichert werden kann, was du tust. Und beim
+      **Recherchieren** hast du gelernt, dass der erste Treffer nicht automatisch der beste ist.
   - type: self-test
     question: "Zwei Personen suchen dasselbe Wort und sehen oben verschiedene Treffer. Was erklärt das am besten?"
     options:

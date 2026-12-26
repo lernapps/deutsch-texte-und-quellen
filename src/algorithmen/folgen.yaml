@@ -9,39 +9,12 @@ scope: |
 blocks:
   - type: text
     text: |
-      Mal ehrlich: Manchmal will man nur kurz schauen, und eine halbe Stunde ist weg. Danach kannst du Vor- und
-      Nachteile abwägen und eine eigene Strategie nennen.
+      Du weißt, wie ein Feed auswählt und woher dein Profil kommt. Ist das nun schlecht? Du willst nur kurz schauen,
+      und eine halbe Stunde ist weg. Oder du findest genau das Lied, das du gesucht hast. Um darüber zu reden, ohne zu
+      übertreiben, musst du beide Seiten kennen.
   - type: section
-    id: regel
-    title: Zwei Seiten
-    blocks:
-      - type: table
-        caption: Was für und was gegen Personalisierung spricht
-        header: [Das kann helfen, Das kann schaden]
-        rows:
-          - [passende Treffer schneller finden, immer mehr vom Gleichen]
-          - ["neue Dinge entdecken, die zu dir passen", man bleibt länger als geplant]
-          - [weniger Unpassendes, andere Sichtweisen kommen seltener vor]
-      - type: note
-        title: Das kannst du tun
-        blocks:
-          - type: text
-            text: |
-              Selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine Zeitgrenze setzen.
-      - type: definition
-        term: Personalisierung
-        explanation: |
-          Der Feed wird auf eine Person zugeschnitten: Aus ihren Reaktionen wird ausgewählt, was sie als Nächstes sieht.
-      - type: note
-        title: „Filterblase“
-        blocks:
-          - type: text
-            text: |
-              Der Begriff meint: Man sieht nur noch, was zur eigenen Meinung passt. Ob das in großem Umfang so ist, ist
-              in der Forschung **umstritten**. Viele Menschen begegnen auch online anderen Meinungen.
-  - type: section
-    id: uebung
-    title: Üben
+    id: fund
+    title: Lenas Referat
     blocks:
       - type: single-choice
         id: vor-nachteil
@@ -60,6 +33,32 @@ blocks:
             correct: false
             info: "Damit verstärkt sie das, was schon kommt."
         explanation: "Was der Feed auswählt, ist nicht alles, was es gibt."
+  - type: section
+    id: regel
+    title: Nützlich und eng zugleich
+    blocks:
+      - type: definition
+        term: Personalisierung
+        explanation: |
+          Die Auswahl wird auf eine Person zugeschnitten: Aus ihren Reaktionen folgt, was sie als Nächstes sieht.
+      - type: text
+        text: |
+          Lenas Feed ist personalisiert. Das hat einen Nutzen: Man findet schneller, was passt, und entdeckt auch Neues,
+          das zu einem passt. Dieselbe Auswahl hat einen Preis: Es kommt immer mehr vom Gleichen, man bleibt leicht
+          länger als geplant, und andere Sichtweisen tauchen seltener auf.
+
+          Manche sagen, jeder stecke in einer **Filterblase** und sehe nur noch, was zur eigenen Meinung passt. Ob das
+          in großem Umfang so ist, ist in der Forschung **umstritten**, denn viele begegnen auch online anderen
+          Meinungen. Aus deinem eigenen Feed kannst du deshalb nichts über alle folgern.
+
+          Ändern kannst du etwas: selbst eine andere, verlässliche Quelle aufsuchen, die Einstellungen ansehen, dir eine
+          Zeitgrenze setzen.
+
+          **Merke: Der Feed zeigt eine Auswahl, nicht alles, was es gibt.**
+  - type: section
+    id: uebung
+    title: Abwägen und antworten
+    blocks:
       - type: single-choice
         id: gegensteuern
         text: Welcher Schritt erweitert dein Bild am ehesten, wenn dein Feed immer dasselbe zeigt?
@@ -97,32 +96,42 @@ blocks:
       - type: open-task
         id: erklaeren-und-abwaegen
         task: |
-          Mara gibt oft Tiervideos ein Like, Jonas hört Musikvideos bis zum Ende. Erkläre in vier bis sechs Sätzen, warum
-          ihre Feeds verschieden aussehen. Nenne einen Vorteil, einen Nachteil und was du selbst tun kannst.
+          Dein Bruder Milo zeigt dir sein Handy: „Alle tragen jetzt Flitz-Sneaker, ich sehe nichts anderes mehr! Die
+          müssen super sein.“ Er hat dir aufgeschrieben, was er gemacht hat. Schreib ihm vier bis sechs Sätze zurück.
+        material:
+          - type: table
+            caption: "Milos letzte Woche (ausgedacht)"
+            header: [Was, Eintrag]
+            rows:
+              - [Gesucht, "„Flitz Sneaker Preis“"]
+              - [Angesehen, "12 Sneaker-Videos bis zum Ende, 3 davon gelikt"]
+              - [Übersprungen, "fast alle anderen Videos"]
+              - [Heute ganz oben, "„Flitz: der Schuh, den jetzt alle wollen“ · gesponsert"]
         points:
-          - text: Ich erkläre, dass Reaktionen Signale sind, aus denen der Feed Themen auswählt.
+          - text: "Ich erkläre, dass seine Suche, sein Zuschauen und seine Likes Signale sind, nach denen mehr Sneaker kommen."
             source: /algorithmen/feed/#regel
-          - text: Ich nenne je einen Vorteil und einen Nachteil.
+          - text: "Ich sage, dass sein Feed nicht zeigt, was alle tragen, sondern was zu seinen Reaktionen passt."
             source: /algorithmen/folgen/#regel
-          - text: Ich sage, was ich selbst tun kann.
+          - text: "Ich weise darauf hin, dass der Beitrag ganz oben bezahlte Werbung ist („gesponsert“)."
+            source: /algorithmen/profil-und-werbung/#regel
+          - text: "Ich schlage einen Schritt vor, mit dem er mehr erfährt, etwa selbst einen Test oder eine andere Quelle suchen."
             source: /algorithmen/folgen/#regel
-          - { text: "Ich behaupte nicht, dass etwas bewiesen ist, was umstritten ist.", kind: form }
         solution: |
-          Ein Feed nutzt Signale wie Likes und wie lange man etwas ansieht. Mara gibt Tieren Likes, deshalb bekommt sie
-          mehr Tierbeiträge; Jonas mag Musik und sieht mehr davon. Das kann praktisch sein, weil man Passendes findet,
-          es kann aber dazu führen, dass man länger bleibt und anderes selten sieht. Ich kann gezielt andere Quellen
-          aufsuchen und mir eine Zeitgrenze setzen.
+          Milo, du hast nach Flitz gesucht, zwölf Videos ganz angesehen und drei gelikt. Das sind lauter Signale, darum
+          kommt immer mehr davon. Dein Feed zeigt dir nicht, was alle tragen, sondern was zu dir passt. Und das oberste
+          Video ist Werbung, da steht „gesponsert“. Wenn du wissen willst, ob der Schuh gut ist, such selbst einen
+          Vergleichstest.
       - type: open-task
         id: alles-zusammen
         task: |
-          Zum Schluss alles zusammen. In einem Beitrag steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist
-          bewiesen!“ Prüfe das mit dem Text „Warum Jugendliche morgens müde sind“: Notiere eine Frage, zwei Stellen mit
-          Zeile, ein wörtliches Zitat, die Quellenangabe und dein Urteil in zwei Sätzen. Sag auch, warum dir ein Feed
-          solche Beiträge öfter zeigen kann. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“,
-          Adresse lernapps.net/deutsch-texte-und-quellen.
+          Zum Schluss alles zusammen. Im Klassenchat steht: „Jugendliche brauchen nur 5 Stunden Schlaf, das ist
+          bewiesen!“ Drei haben „Stimmt!“ darunter geschrieben. Antworte in fünf bis sieben Sätzen: dein Urteil mit
+          Begründung, ein wörtliches Zitat mit Zeile, die Quellenangabe und warum manche solche Beiträge immer wieder
+          sehen. Den Text gibst du wie eine Internetseite an: Urheber „Text für diese App“, Adresse
+          lernapps.net/deutsch-texte-und-quellen.
         material:
           - type: table
-            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)"
+            caption: "Ausschnitt aus „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026, nach Paruthi u. a. 2016 und Ghotbi u. a. 2024)"
             header: [Zeile, Text]
             rows:
               - ["11", "Dabei brauchen Jugendliche viel Schlaf."]
@@ -131,24 +140,18 @@ blocks:
               - ["14", "bis 18 Jahren 8 bis 10 Stunden in 24 Stunden."]
               - ["15", "Wer an Schultagen zu wenig schläft, holt den"]
               - ["16", "Schlaf oft am Wochenende nach."]
-              - ["17", "Dann liegen die Schlafzeiten an freien Tagen"]
-              - ["18", "ganz anders als an Schultagen. Fachleute"]
-              - ["19", "nennen das „sozialen Jetlag“: Der Körper lebt"]
-              - ["20", "gewissermaßen in zwei Zeitzonen. Bei"]
         points:
-          - text: Meine Frage passt zur Behauptung, und jede Stelle hat eine Zeile.
-            source: /exzerpieren/woertlich-oder-eigen/#regel
-          - text: Mein Zitat steht im Wortlaut, in Anführungszeichen und mit Zeile.
-            source: /zitieren/belegen/#regel
-          - text: Die Quellenangabe nennt, was man zum Finden braucht.
-            source: /quellen/angabe-bauen/#regel
-          - text: Mein Urteil passt zu den Belegen.
+          - text: "Die Behauptung ist falsch: Fachleute empfehlen für 13 bis 18 Jahre 8 bis 10 Stunden. Drei „Stimmt!“ sind kein Beleg."
             source: /falschmeldungen/falsch-meinung-unbestaetigt/#regel
-          - text: Ich erkläre, dass Reaktionen auf solche Beiträge ihnen Punkte geben.
+          - text: "Mein Zitat gibt den Wortlaut wieder, in Anführungszeichen und mit Zeile."
+            source: /zitieren/belegen/#regel
+          - text: "Meine Quellenangabe nennt Urheber, Titel, Adresse und den Tag des Abrufs."
+            source: /quellen/angabe-bauen/#regel
+          - text: "Ich erkläre, dass Ansehen und Liken solcher Beiträge dem Thema Punkte gibt, sodass mehr davon kommt."
             source: /algorithmen/feed/#regel
         solution: |
-          Frage: Wie viele Stunden Schlaf empfehlen Fachleute Jugendlichen? Eine Gruppe von Fachleuten empfiehlt 8 bis
-          10 Stunden (vgl. Z. 12–14). „Wer an Schultagen zu wenig schläft, holt den Schlaf oft am Wochenende nach“
-          (Z. 15 f.). Quelle: Text für diese App: Warum Jugendliche morgens müde sind. lernapps.net/deutsch-texte-und-quellen
-          (Abruf: Tag, an dem du liest). Die Behauptung ist falsch, denn die Empfehlung liegt deutlich höher. Wer solche
-          Beiträge ansieht oder likt, gibt dem Thema Punkte.
+          Das stimmt nicht. „Eine Gruppe von Fachleuten aus der Schlafmedizin empfiehlt für das Alter von 13 bis 18
+          Jahren 8 bis 10 Stunden in 24 Stunden“ (Z. 12–14). Fünf Stunden liegen weit darunter, und dass drei „Stimmt!“
+          schreiben, beweist nichts. Quelle: Text für diese App: Warum Jugendliche morgens müde sind.
+          lernapps.net/deutsch-texte-und-quellen (Abruf: an dem Tag, an dem du liest). Wer solche Beiträge ansieht oder
+          likt, gibt dem Thema Punkte und bekommt mehr davon gezeigt.

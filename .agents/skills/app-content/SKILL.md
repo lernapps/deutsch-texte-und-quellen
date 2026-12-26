@@ -28,7 +28,14 @@ Stand: 6 Kapitel, 22 Seiten, je Kapitel eine Selbsteinschätzung.
 - falschmeldungen: warnzeichen, querlesen-und-bild, falsch-meinung-unbestaetigt
 - algorithmen: feed, profil-und-werbung, folgen (endet mit der Abschlussaufgabe `alles-zusammen` über alle Kapitel)
 
-Kapitel: zuerst `das-brauchst-du.yaml` (recap, kurz, höchstens 2 Aufgaben), dann 2–3 Seiten. Seite: Ziel („Danach kannst du …“), Regel, Beispiel und Gegenbeispiel, Übungen von leicht nach schwer (mindestens eine Frage oder `generated` als Pflicht), letzte Seite des Kapitels mit `open-task` (Punkte und Musterlösung). Anrede „du“, einfache Sprache.
+Kapitel: zuerst `das-brauchst-du.yaml` (recap, kurz, höchstens 2 Aufgaben; erster Absatz knüpft an das vorige Kapitel an und sagt, wozu), dann 2–3 Seiten. Anrede „du“, einfache Sprache.
+
+Aufbau jeder Lernseite:
+1. Textblock: knüpft an die vorige Seite an, sagt an einer Lage aus dem Leben, wozu (nie „Danach kannst du …“ oder „Hier lernst du …“).
+2. `section` `fund`: eine Frage, an der man selbst etwas bemerkt, meist mit Material, vor jeder Definition.
+3. `section` `regel`: eine Erklärung im Fließtext, die genau den Fund erklärt. Höchstens ein fetter „Merke:“-Satz. Definition nur für ein neues Fachwort, Tabelle nur als Nachschlageform, keine Box, die den Text wiederholt.
+4. `section` `uebung`: begründen und anwenden, leicht nach schwer.
+5. Letzte Seite des Kapitels: `open-task` mit Adressat und gedrucktem Material, die Transfer oder Urteil verlangt; 3–4 Punkte nennen den Inhalt, der an diesem Material stehen muss (mit `source`), die Musterlösung erfüllt genau diese.
 
 ## Terminology
 
@@ -51,7 +58,7 @@ Keine Bilder; die Komponenten zeigen Texte, Karten und Balken. Kein Häkchen als
 - Bienen: R. Menzel, „100 Jahre Schwänzeltanz“, Biologie in unserer Zeit 1/2024 (CC BY-SA 4.0); nobelprize.org, Frisch 1973.
 - Schlaf: Paruthi u. a., J Clin Sleep Med 2016 (13–18 Jahre: 8–10 Stunden); Ghotbi u. a., Bundesgesundheitsblatt 2024.
 - Filterblase: bpb, „Mythos Filterblase“.
-- Sachtexte in `src/texts/` sind eigene Texte (CC BY 4.0). Meldungen, Personen, Plattformen sind erfunden.
+- Sachtexte in `src/texts/` sind eigene Texte (CC BY 4.0). Material mit Sachfakten nennt seine Quelle; Ausgedachtes (Meldungen, Personen, Aushänge, Produkte, Plattformen) ist als solches bezeichnet.
 
 ## Adding a chapter or round
 
@@ -64,4 +71,7 @@ Ordner `src/<kapitel>/` mit `chapter.yaml` und Seiten, in `chapters` von `src/ap
 - Zuordnungen haben eine Angabe mehr als Lagen. Richtig/Falsch mit Signalwörtern („sicher“, „immer“) vermeiden: lieber ein Schülersatz mit Fehler als Auswahlfrage.
 - Markieraufgaben: `share` so wählen, dass knapp und ganzer Satz gelten; bei zwei Stellen „einzeln markieren“ sagen.
 - Reihenfolgen nur dort, wo genau eine sinnvoll ist.
+- Zuordnungs-Etiketten neutral und gleich gebaut; die Begründung steht in der Rückmeldung.
+- Einzelwahl: immer vier Optionen (Test), die richtige nicht durch Länge erkennbar.
+- Die offene Aufgabe nutzt Material, an dem vorher nicht geübt wurde, oder verlangt ein Urteil, das die Seite erklärt hat.
 - Zitierwerkstatt: `kern` umfasst die Bedingung, die die Aussage braucht; Satzzeichen zählen; [o]hne gilt, (…) nicht.

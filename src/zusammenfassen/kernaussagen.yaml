@@ -8,24 +8,49 @@ scope: |
 blocks:
   - type: text
     text: |
-      Der Text „Wie Bienen den Weg beschreiben“ (unten in der ersten Markieraufgabe) ist lang, deine Zusammenfassung soll
-      kurz sein. Danach kannst du sagen, was bleibt und was
-      wegfallen darf.
+      Der Basissatz sagt, wovon ein Text handelt. Danach kommt, was er darüber sagt, und zwar kurz: Du hast vielleicht
+      zwei Minuten, um einer Mitschülerin vor der Stunde den Text zu erklären. Alles kannst du nicht sagen. Was muss
+      mit?
+  - type: section
+    id: fund
+    title: Kurz ist nicht gleich gut
+    blocks:
+      - type: single-choice
+        id: fassung-vergleich
+        text: "Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?"
+        options:
+          - text: "noch mehr Namen und Jahreszahlen"
+            correct: false
+            info: "B hat schon zu viele Einzelheiten."
+          - text: "die Kernaussage, was der Tanz bedeutet"
+            correct: true
+            info: "Ohne sie weiß man nicht, wozu die Bienen tanzen."
+          - text: "eine eigene Meinung zum Tanz"
+            correct: false
+            info: "Meinung gehört nicht hinein."
+          - text: "eine wörtliche Stelle aus dem Text"
+            correct: false
+            info: "Eine Zusammenfassung steht in eigenen Worten."
+        explanation: "Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes."
   - type: section
     id: regel
     title: Die Weglassfrage
     blocks:
-      - type: table
-        caption: Was bleibt, was fällt weg
-        header: [Art, Gehört hinein?]
-        rows:
-          - [Kernaussage, "ja: ohne sie versteht man den Text nicht"]
-          - [Beispiel, "meist nein: es zeigt nur eine Aussage"]
-          - [Einzelheit, "nein: Zahlen, Namen und genaue Beschreibungen, die der Kern nicht braucht"]
-          - [eigene Wertung, "nein: sie steht nicht im Text"]
+      - type: text
+        text: |
+          Fassung B ist auch kurz und enthält nur Richtiges. Trotzdem weiß man danach nicht, was der Tanz bedeutet. Sie
+          hat das Falsche behalten. Darum stellst du bei jedem Satz die **Weglassfrage**: Versteht man den Text noch,
+          wenn dieser Satz fehlt?
+
+          Versteht man ihn dann nicht mehr, ist der Satz eine **Kernaussage** und bleibt. Versteht man ihn noch, war es
+          meist ein **Beispiel**, das eine Aussage nur zeigt, oder eine **Einzelheit** wie ein Name, eine Zahl oder eine
+          genaue Beschreibung. Deine eigene **Wertung** („zum Glück“, „beeindruckend“) steht gar nicht im Text und
+          gehört deshalb nie hinein.
+
+          **Merke: Behalte, ohne was man den Text nicht versteht.**
   - type: section
     id: uebung
-    title: Üben
+    title: Streichen und behalten
     blocks:
       - type: single-choice
         id: weglassen
@@ -93,20 +118,3 @@ blocks:
           rejected:
             - seed: 1
               answer: [{ quote: "Honigbienen sammeln Nektar und Pollen." }]
-      - type: single-choice
-        id: fassung-vergleich
-        text: "Fassung A: „Bienen zeigen durch Tänze, wo Futter liegt. Art, Richtung und Dauer des Tanzes geben Entfernung und Richtung an.“ Fassung B: „Karl von Frisch erhielt 1973 den Nobelpreis. Bienen wackeln beim Tanzen mit dem Hinterleib.“ Was fehlt B?"
-        options:
-          - text: "noch mehr Namen und Jahreszahlen"
-            correct: false
-            info: "B hat schon zu viele Einzelheiten."
-          - text: "die Kernaussage, was der Tanz bedeutet"
-            correct: true
-            info: "Ohne sie weiß man nicht, wozu die Bienen tanzen."
-          - text: "eine eigene Meinung zum Tanz"
-            correct: false
-            info: "Meinung gehört nicht hinein."
-          - text: "eine wörtliche Stelle aus dem Text"
-            correct: false
-            info: "Eine Zusammenfassung steht in eigenen Worten."
-        explanation: "Eine Zusammenfassung braucht zuerst den Kern, dann vielleicht Einzelnes."
