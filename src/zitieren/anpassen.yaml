@@ -80,9 +80,9 @@ blocks:
           - text: "„Läuft die Biene senkrecht nach oben, heißt das: Fliegt in Richtung der Sonne“"
             correct: false
             info: "Die Auslassung ist nicht gekennzeichnet."
-          - text: "„Läuft die Biene nach oben, [fliegt sie] in Richtung der Sonne“"
+          - text: "„Läuft die Biene auf der Wabe senkrecht nach oben, [fliegt sie] in Richtung der Sonne“"
             correct: false
-            info: "Wörter wurden ersetzt und fehlen ohne […]. Außerdem fliegt nicht diese Biene."
+            info: "[fliegt sie] ersetzt Wörter und ändert den Sinn: Der Lauf sagt den anderen, wohin sie fliegen sollen."
         explanation: "Eine Kürzung ist nur in Ordnung, wenn man das Gleiche versteht wie beim Original."
       - type: vue-component
         component: Zitierwerkstatt

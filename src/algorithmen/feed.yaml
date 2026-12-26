@@ -80,7 +80,7 @@ blocks:
           - text: Nichts, weil ohne Likes gar nichts gezählt wird.
             correct: false
             info: Die Regel zählt auch das Ansehen.
-          - text: Das Thema Tiere verschwindet, weil du nichts bewertest.
+          - text: Das Thema Tiere verschwindet, weil du nichts davon bewertest.
             correct: false
             info: Überspringen senkt Punkte, Ansehen erhöht sie.
           - text: Alle Themen bekommen gleich viele Punkte dazu.

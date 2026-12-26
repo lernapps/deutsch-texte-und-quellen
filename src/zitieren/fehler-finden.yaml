@@ -79,7 +79,7 @@ blocks:
           - text: "Ohne Anführungszeichen und mit „vgl.“ vor der Zeile"
             correct: true
             info: "Eigene Worte sind kein Zitat, die Stelle gibt man mit „vgl.“ an."
-          - text: "Mit Anführungszeichen, aber ohne Zeilenangabe"
+          - text: "Mit Anführungszeichen, aber ohne jede Zeilenangabe dahinter"
             correct: false
             info: "Der Wortlaut stimmt trotzdem nicht."
           - text: "Mit halben Anführungszeichen um dieselben Wörter"

@@ -49,3 +49,12 @@ test("die richtige Antwort verrät sich nicht durch ihre Länge", () => {
   console.log("Richtige Antwort deutlich am längsten:", laengste.map((f) => f.id).join(", "));
   expect(laengste.length).toBeLessThanOrEqual(Math.floor(fragen.length * 0.25));
 });
+
+// Auch knapp am längsten zählt: Wer immer die längste wählt, soll damit nicht besser fahren als beim Raten.
+test("die richtige Antwort ist nicht öfter die längste, als der Zufall erwarten lässt", () => {
+  const laengste = fragen.filter((f) => {
+    const richtig = f.options!.find((o) => o.correct)!.text.length;
+    return f.options!.every((o) => o.correct || richtig > o.text.length);
+  });
+  expect(laengste.length).toBeLessThanOrEqual(Math.floor(fragen.length * 0.25));
+});
