@@ -23,8 +23,8 @@ blocks:
             caption: Zwei Notizzettel zum selben Text
             header: [Tom hat notiert, Mia hat notiert]
             rows:
-              - ["„Manche Schulen beginnen deshalb später.“", "„Im Jugendalter geht sie am spätesten.“"]
-              - ["„Ob das hilft, wird in Studien untersucht.“", "„Der Wecker klingelt aber weiterhin früh.“"]
+              - ["„Manche Schulen beginnen deshalb später.“", "„Im Jugendalter geht sie am spätesten“"]
+              - ["„Ob das hilft, wird in Studien untersucht.“", "„Der Wecker klingelt aber weiterhin früh“"]
         options:
           - text: "Einer von beiden hat den Text nicht zu Ende gelesen."
             correct: false
@@ -69,7 +69,7 @@ blocks:
         text: Drei Leute lesen den Text mit je einer Frage. Welchen Satz schreibt jede Person heraus?
         pairs:
           - { left: "Warum wird man im Jugendalter erst spät müde?", right: "„Im Jugendalter geht sie am spätesten“" }
-          - { left: "Wie nennt man den Unterschied der Schlafzeiten?", right: "Fachleute nennen das „sozialen Jetlag“" }
+          - { left: "Wie nennt man den Unterschied der Schlafzeiten?", right: "Fachleute nennen das ‚sozialen Jetlag‘" }
           - { left: "Was weiß man noch nicht sicher?", right: "„Ob das hilft, wird in Studien untersucht“" }
         distractors: ["„In uns läuft eine innere Uhr“"]
         explanation: Zu jeder Frage passt nur der Satz, der sie beantwortet, nicht jeder Satz zum Thema.

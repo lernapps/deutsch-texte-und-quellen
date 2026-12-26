@@ -50,23 +50,23 @@ blocks:
     id: uebung
     title: Umformen, ordnen, zusammenfassen
     blocks:
-      - type: single-choice
+      - type: multiple-choice
         id: praesens
-        text: "Lea hat ihre Zusammenfassung so begonnen: „Der Text erklärte, wie Bienen tanzten. Ich fand das spannend.“ Was muss sie ändern?"
+        text: "Lea hat eine Zusammenfassung zum Bienentext geschrieben. Welche Sätze muss sie ändern?"
         options:
-          - text: "Präsens verwenden und die eigene Meinung streichen"
+          - text: "„Der Text erklärte, wie Bienen einander Futter melden.“"
             correct: true
-            info: "Beides gehört nicht in eine Zusammenfassung: Vergangenheit und Wertung."
-          - text: "Nur die Meinung streichen, die Zeitform stimmt"
+            info: "Er steht im Präteritum. Den Text kann man jetzt lesen, also „erklärt“."
+          - text: "„Liegt das Futter nah, tanzt sie einen Rundtanz.“"
+            correct: true
+            info: "Der Satz ist wörtlich aus dem Text abgeschrieben."
+          - text: "„Zum Glück haben Bienen dafür so kluge Tänze.“"
+            correct: true
+            info: "„Zum Glück“ und „klug“ sind Leas Wertung."
+          - text: "„Bei fernen Zielen zeigt der Tanz auch die Richtung.“"
             correct: false
-            info: "„erklärte“ und „tanzten“ stehen in der Vergangenheit."
-          - text: "Nur das Präsens verwenden, die Meinung bleibt"
-            correct: false
-            info: "„Ich fand das spannend“ ist eine Wertung."
-          - text: "Wörtliche Sätze aus dem Text ergänzen"
-            correct: false
-            info: "Eine Zusammenfassung steht in eigenen Worten."
-        explanation: "Eine Zusammenfassung steht im Präsens und ohne eigene Meinung."
+            info: "Eigene Worte, Präsens, keine Wertung."
+        explanation: "Eine Zusammenfassung steht im Präsens, in eigenen Worten und ohne Meinung."
       - type: vue-component
         id: saetze-ordnen
         component: Ordnen
@@ -111,7 +111,7 @@ blocks:
             source: eigener Text nach Paruthi u. a. 2016 und Ghotbi u. a. 2024
             licence: CC-BY-4.0
         points:
-          - text: "Mein erster Satz nennt Sachtext, Titel, Jahr und als Thema, warum Jugendliche morgens müde sind."
+          - text: "Mein erster Satz nennt Sachtext, Titel, Verfasser („Text für diese App“), Jahr und als Thema, warum Jugendliche morgens müde sind."
             source: /zusammenfassen/basissatz/#regel
           - text: "Ich nenne den Grund: Die innere Uhr macht erst spät müde, die Schule beginnt trotzdem früh."
             source: /zusammenfassen/kernaussagen/#regel
@@ -120,7 +120,7 @@ blocks:
           - text: "Ich sage, dass manche Schulen später beginnen und dass noch untersucht wird, ob das hilft."
             source: /zusammenfassen/eigene-worte/#regel
         solution: |
-          In dem Sachtext „Warum Jugendliche morgens müde sind“ aus dem Jahr 2026, für den kein Verfasser genannt ist,
+          In dem Sachtext „Warum Jugendliche morgens müde sind“ (Text für diese App, 2026)
           geht es darum, warum viele Jugendliche morgens schwer aus dem Bett kommen. Ein Grund ist die innere Uhr: Im
           Jugendalter werden viele erst spät müde, die Schule fängt aber früh an. Weil Jugendliche viel Schlaf brauchen,
           fehlt ihnen dann an Schultagen oft etwas, und am Wochenende schlafen sie zu ganz anderen Zeiten. Manche Schulen

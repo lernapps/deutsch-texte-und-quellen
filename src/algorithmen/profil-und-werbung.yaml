@@ -90,7 +90,7 @@ blocks:
           runden: { data: sortieren-treffer }
           anzahl: 6
           texte:
-            karte: "Anzeige oder kein Werbeplatz?"
+            karte: "Ist der Treffer als Werbung gekennzeichnet?"
             falsch: "Bei „{karte}“ stimmt „{gewaehlt}“ nicht. {hinweis}"
             unbeantwortet: "Ordne jeden Treffer zu."
             grenzfall: Grenzfall

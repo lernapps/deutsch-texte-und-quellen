@@ -63,9 +63,13 @@ blocks:
           - type: text
             text: |
               **Frage:** Warum sind Jugendliche morgens müde?
+
               **Quelle:** „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
+
               „Im Jugendalter geht sie am spätesten“ (Z. 7).
+
               Die innere Uhr lässt Jugendliche also erst spät müde werden (vgl. Z. 7 f.).
+
               Mein Gedanke: Das passt zu meinem Morgen vor der ersten Stunde.
   - type: section
     id: uebung
@@ -87,7 +91,7 @@ blocks:
           - text: "die Zeile wiederfinden, wenn du den Text noch hast"
             correct: false
             info: "Die Zeile steht dabei."
-        explanation: "Frage, Quelle und Datum stehen oben, darunter die Stellen mit Zeile."
+        explanation: "Frage und Quelle stehen oben, darunter die Stellen mit Zeile."
       - type: vue-component
         id: notizen-sortieren
         component: Sortieren
@@ -141,7 +145,7 @@ blocks:
             info: "Richtig: Wortlaut, Zeichen und Zeile stimmen."
           - text: "Der Körper lebt gewissermaßen in zwei Zeitzonen (vgl. Z. 19 f.)"
             correct: true
-            info: "Falsch: Fast wörtlich übernommen, das braucht Anführungszeichen."
+            info: "Falsch: Wörtlich übernommen, das braucht Anführungszeichen."
         explanation: "Vergleiche jeden Eintrag mit dem Text."
       - type: text
         text: |
@@ -215,9 +219,15 @@ blocks:
             source: /exzerpieren/frage-und-stellen/#regel
         solution: |
           Frage: Was spricht für einen späteren Unterrichtsbeginn, und was ist noch offen?
+
           Quelle: „Warum Jugendliche morgens müde sind“, Text für diese App, 2026.
-          „Im Jugendalter geht sie am spätesten“ (Z. 7), gemeint ist die innere Uhr.
-          „Der Wecker klingelt aber weiterhin früh“ (Z. 8 f.).
+
+          Die innere Uhr geht im Jugendalter am spätesten (vgl. Z. 7).
+
+          „Der Wecker klingelt aber weiterhin früh, weil die Schule früh beginnt“ (Z. 8–10).
+
           Jugendliche brauchen viel Schlaf, kommen an Schultagen aber oft zu kurz (vgl. Z. 11–16).
+
           „Ob das hilft, wird in Studien untersucht“ (Z. 24).
+
           Mein Gedanke: Aylin sollte vorschlagen, es zu erproben, und nicht versprechen, dass es wirkt.

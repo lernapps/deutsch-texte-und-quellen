@@ -17,7 +17,7 @@ blocks:
     blocks:
       - type: single-choice
         id: sinn-aendern
-        text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] an den Bäumen [wachsen] weniger Früchte“. Was stimmt?"
+        text: "Im Text steht: „Ohne Bestäubung wachsen an den Bäumen weniger Früchte.“ Tom zitiert: „[…] wachsen an den Bäumen weniger Früchte“. Was stimmt?"
         options:
           - text: "Der Sinn ist verändert, denn die Bedingung fehlt"
             correct: true
@@ -52,7 +52,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              „Für seine Arbeit erhielt er 1973 […] den Nobelpreis“ (Z. 20–22).
+              „Für seine Arbeit erhielt er […] gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis“ (Z. 20–22).
               „Er nannte seine Beobachtung der Tänze später ‚die wohl folgenreichste Beobachtung meines Lebens‘“ (Z. 18–20).
   - type: section
     id: uebung

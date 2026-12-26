@@ -154,7 +154,9 @@ blocks:
           - type: quote
             text: |
               (1) Für nahes Futter hat die Biene eine eigene Tanzform, dann „tanzt sie einen Rundtanz“ (Z. 6 f.).
+
               (2) Dieser Rundtanz zeigt auch den Weg, denn er „steht für die Richtung zum Ziel“ (Z. 11 f.).
+
               (3) Außerdem gilt: „Je weiter das Ziel ist, desto länger wackelt sie“ (Z. 15 f.).
             origin: { author: ausgedachter Absatz eines Mitschülers, work: Übungsmaterial dieser App, year: 2026 }
             source: ausgedacht für diese App
@@ -184,7 +186,7 @@ blocks:
           - text: "Ich habe zu Satz 2 und 3 eine Fassung vorgeschlagen, die zum Text passt, mit Zeile."
             source: /zitieren/anpassen/#regel
         solution: |
-          Hallo Ben, Satz 1 passt. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der
+          Hallo Ben, Satz 1 kannst du lassen: Wortlaut und Zeilen stimmen, und die Stelle spricht wirklich vom Rundtanz. Satz 2 ist zwar richtig abgeschrieben, aber die Stelle gehört zum Schwänzeltanz. Der
           Rundtanz sagt nur, dass es „in der Nähe etwas zu holen“ gibt (Z. 7 f.), eine Richtung nennt der Text dafür
           nicht. Schreib also: Beim Schwänzeltanz „steht für die Richtung zum Ziel“ (Z. 11 f.) der gerade Lauf. Satz 3
-          steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln […]“ (Z. 15 f.).
+          steht so nicht da. Richtig ist: „Je weiter das Ziel ist, desto länger dauert das Wackeln“ (Z. 15 f.).

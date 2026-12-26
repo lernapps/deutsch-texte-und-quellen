@@ -1,6 +1,6 @@
 - id: tanzen
   zitat: "Dafür nutzt sie etwas Besonderes: Sie tanzt vor den anderen auf der senkrechten Wabe."
-  aussage: "Die Sammlerin teilt den Fundort durch Bewegung mit."
+  aussage: "Die Sammlerin führt ihre Mitteilung vor den anderen Bienen auf."
   kern: "Sie tanzt vor den anderen"
   aehnlich: "richtung,oben,rundtanz"
   art: auslassen
@@ -41,7 +41,7 @@
   aussage: "Die Forschung zum Tanz wurde hoch ausgezeichnet."
   kern: "erhielt er 1973 gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen den Nobelpreis"
   art: auslassen
-  woran: "gemeinsam mit Konrad Lorenz und Nikolaas Tinbergen"
+  woran: "1973"
   alt: "Arbeit"
   neu: "Forschung"
   stumm: "gemeinsam"
