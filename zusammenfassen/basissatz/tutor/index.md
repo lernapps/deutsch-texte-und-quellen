@@ -43,33 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Der erste Satz sagt, worum es im ganzen Text geht.
 
-Jemand hat keine Zeit, deinen Text zu lesen, und fragt: „Worum geht es?“ Danach kannst du das in einem Satz
-beantworten, mit allem, was man zum Finden braucht.
+Im Exzerpt hast du gesammelt, was **deine** Frage beantwortet. Manchmal will aber jemand wissen, was im **ganzen**
+Text steht: Deine Freundin fragt, ob sich ein Artikel lohnt, oder dein Vater, was du da für Bio liest. Dann
+fasst du zusammen, und der erste Satz entscheidet, ob man dir folgen kann.
 
-### Fünf Angaben
+### Zweimal „Worum geht es?“
 
-Die fünf Angaben am Beispiel:
-- Angabe | Beispiel
-- Textsorte | Sachtext
-- Titel | Schatten für die Stadt
-- Verfasser | Jana Berg
-- Jahr | 2023
-- Thema | wie Bäume Städte kühlen
+- Aufgabe `zwei-antworten` (unten)
+
+### Der erste Satz
 
 - **Basissatz**: Der erste Satz einer Zusammenfassung. Er nennt **Textsorte, Titel, Verfasser, Jahr** und das **Thema**.
 
-**Beispiel: So sieht er aus**
+Ayses Satz ist ein Basissatz. Jede Angabe darin beantwortet Linas nächste Frage. Die **Textsorte** (Sachtext,
+Bericht, Artikel) sagt, was für eine Art Text sie erwartet. Mit **Titel, Verfasser und Jahr** findet sie ihn
+und kann einschätzen, wie alt er ist. Das **Thema** sagt, wovon er handelt.
 
-In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume
-Städte kühlen.
+Am schwierigsten ist das Thema. „Um eine Kastanie“ ist zu eng, denn das ist eine Einzelheit. „Um Bäume“ ist zu
+weit, denn das passt auf hundert Texte. „Wie Bäume Städte kühlen“ deckt den ganzen Text ab und nichts anderes.
 
-**Merke: So nicht**
+**Merke: Das Thema ist so genau wie möglich und umfasst trotzdem den ganzen Text.**
 
-… geht es um eine Kastanie vor dem Rathaus. Das ist ein Beispiel aus dem Text, nicht sein Thema. „um Bäume“ ist dagegen zu weit.
-
-### Üben
-
-- Aufgabe `angaben-finden` (unten)
+### Basissätze prüfen und bauen
 
 - Aufgabe `thema-waehlen` (unten)
 
@@ -77,17 +72,22 @@ Städte kühlen.
 
 - Aufgabe `basissatz-bauen` (unten)
 
-### Aufgabe angaben-finden
+### Aufgabe zwei-antworten
 
-- Aufgabe: Welche Angabe ist was? „In dem Bericht ‚Ein Jahr mit Bienen‘ von Noah Lang aus dem Jahr 2020 geht es um die Arbeit einer Imkerin.“
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Bericht – Textsorte; ‚Ein Jahr mit Bienen‘ – Titel; Noah Lang – Verfasser; 2020 – Jahr; die Arbeit einer Imkerin – Thema
-- Erklärung: Zum Basissatz gehören fünf Angaben, auch der Titel.
-- Link: [../?via=tutor#angaben-finden](../?via=tutor#angaben-finden)
+- Aufgabe: Lina fragt zwei Leute nach demselben Text. Mit welcher Antwort kann sie mehr anfangen, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Mit Oles, denn er nennt etwas ganz Genaues. – Die Kastanie ist nur ein Beispiel. Wovon der Text handelt, erfährt Lina nicht.
+  - ✓ Mit Ayses, denn sie nennt Text und Thema im Ganzen. – Lina kann den Text finden und weiß, was sie erwartet.
+  - ✗ Mit beiden, denn beide haben den Text gelesen. – Gelesen haben heißt noch nicht, dass die Antwort hilft.
+  - ✗ Mit Oles, denn er ist kürzer und leicht zu merken. – Kurz hilft nur, wenn das Wichtige drin ist.
+- Lösung: Mit Ayses, denn sie nennt Text und Thema im Ganzen.
+- Erklärung: Wer nicht gelesen hat, braucht zuerst das Ganze, nicht eine Einzelheit.
+- Link: [../?via=tutor#zwei-antworten](../?via=tutor#zwei-antworten)
 
 ### Aufgabe thema-waehlen
 
-- Aufgabe: „Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?
+- Aufgabe: „Leise Straßen“ (Tarik Önal, 2024) erklärt, warum Städte Tempo 30 einführen: weniger Lärm, weniger schwere Unfälle. (Text ausgedacht.) Der Text nennt Messungen an einer Hauptstraße. Welches Thema gehört in den Basissatz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ um Lärmmessungen an einer Hauptstraße – Das ist eine Einzelheit.
@@ -189,5 +189,4 @@ Städte kühlen.
   - Nr. 40: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Zeitungsartikel - Titel: Mehr Platz für Räder - Verfasser: Ali Demir - Jahr: 2022 - Darum geht es im Text: Der Artikel berichtet, dass Radwege in vielen Städten ausgebaut werden, und erklärt, warum. Der Satz - Textsorte: dem Zeitungsartikel · dem Informationstext · dem Sachtext · dem Bericht - Titel: Schatten für die Stadt · Wo unser Wasser herkommt · Mehr Platz für Räder · Ein Jahr mit Bienen - Verfasser: Jana Berg · Noah Lang · Ali Demir · Mia Roth - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um eine neue Ampel an der Schulstraße · um einen Radfahrer mit rotem Helm · um den Verkehr in Städten · um den Ausbau von Radwegen → Lösung: In dem Zeitungsartikel „Mehr Platz für Räder“ von Ali Demir aus dem Jahr 2022 geht es um den Ausbau von Radwegen.
   - Nr. 41: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Sachtext - Titel: Schatten für die Stadt - Verfasser: Jana Berg - Jahr: 2023 - Darum geht es im Text: Der Text erklärt, wie Bäume Straßen kühlen: durch Schatten und Verdunstung. Er nennt ein Beispiel aus einer Stadt. Der Satz - Textsorte: dem Informationstext · dem Sachtext · dem Bericht · dem Zeitungsartikel - Titel: Mehr Platz für Räder · Schatten für die Stadt · Wo unser Wasser herkommt · Ein Jahr mit Bienen - Verfasser: Mia Roth · Jana Berg · Noah Lang · Ali Demir - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um Bäume · um die Frage, wie Bäume Städte kühlen · um die Messung an einem heißen Tag · um eine Kastanie vor dem Rathaus → Lösung: In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume Städte kühlen.
   - Nr. 42: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Sachtext - Titel: Schatten für die Stadt - Verfasser: Jana Berg - Jahr: 2023 - Darum geht es im Text: Der Text erklärt, wie Bäume Straßen kühlen: durch Schatten und Verdunstung. Er nennt ein Beispiel aus einer Stadt. Der Satz - Textsorte: dem Informationstext · dem Bericht · dem Sachtext · dem Zeitungsartikel - Titel: Schatten für die Stadt · Mehr Platz für Räder · Wo unser Wasser herkommt · Ein Jahr mit Bienen - Verfasser: Ali Demir · Mia Roth · Jana Berg · Noah Lang - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um eine Kastanie vor dem Rathaus · um Bäume · um die Frage, wie Bäume Städte kühlen · um die Messung an einem heißen Tag → Lösung: In dem Sachtext „Schatten für die Stadt“ von Jana Berg aus dem Jahr 2023 geht es um die Frage, wie Bäume Städte kühlen.
-  - Nr. 43: Setze den Basissatz zusammen. Die Angaben stehen auf der Textkarte. **Textkarte (erfunden)** - Textsorte: Informationstext - Titel: Wo unser Wasser herkommt - Verfasser: Mia Roth - Jahr: 2021 - Darum geht es im Text: Der Text beschreibt den Weg des Trinkwassers vom Grundwasser bis zum Wasserhahn. Der Satz - Textsorte: dem Sachtext · dem Zeitungsartikel · dem Bericht · dem Informationstext - Titel: Schatten für die Stadt · Mehr Platz für Räder · Ein Jahr mit Bienen · Wo unser Wasser herkommt - Verfasser: Jana Berg · Ali Demir · Noah Lang · Mia Roth - Jahr: 2020 · 2021 · 2022 · 2023 - Thema: um ein Wasserwerk mit blauem Tor · um die Zahl der Rohre im Keller · um den Weg des Trinkwassers · um Wasser → Lösung: In dem Informationstext „Wo unser Wasser herkommt“ von Mia Roth aus dem Jahr 2021 geht es um den Weg des Trinkwassers.
-- Hier stehen die Nummern 1 bis 43 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 42 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.

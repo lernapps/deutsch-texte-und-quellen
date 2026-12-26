@@ -43,8 +43,10 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Prüfen von Meldungen.
 
-**Quellen prüfen** kennst du schon: Wer? Wann? Wozu? Belege? Und bei **Nachricht und Kommentar** weißt du:
-Die Nachricht berichtet, der Kommentar bewertet.
+Bisher hast du mit Texten gearbeitet, die du selbst ausgesucht hast. Meldungen im Chat suchst du dir nicht aus, und
+bevor du sie weiterschickst, willst du wissen, ob sie stimmen. Dafür kennst du schon zwei Dinge: beim **Quellen
+prüfen** die Fragen Wer? Wann? Wozu? Belege? und bei **Nachricht und Kommentar** den Unterschied zwischen
+Berichten und Bewerten.
 
 Kurztest: „Der neue Nachtbus fährt ab Montag. Endlich hat die Stadt einmal etwas richtig gemacht.“ Was trifft zu?
 - Beides ist eine Nachricht, weil es um Tatsachen geht: Der zweite Satz bewertet.

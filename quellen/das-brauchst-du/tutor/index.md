@@ -43,11 +43,12 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Angeben von Quellen.
 
-**Recherchieren** kennst du schon. Ein Tipp von dort brauchst du gleich: Notiere sofort, wo du etwas gefunden
-hast, nicht erst am Ende.
+Beim Zitieren zeigst du die Zeile. Damit jemand auch den richtigen Text aufschlägt, braucht er noch mehr: woher
+der Text stammt. Ein Tipp vom **Recherchieren** hilft dir dabei: Notiere sofort, wo du etwas gefunden hast, nicht
+erst am Ende.
 
 Kurztest: Du willst eine Zahl von einer Internetseite ins Referat übernehmen. Was notierst du sofort?
 - Die Adresse der Seite, denn darin steht alles: Urheber und Titel fehlen oft in der Adresse.
-- Urheber, Titel, Adresse und den Tag, an dem du sie liest ✓: Seiten ändern sich, darum auch der Tag.
+- Wer sie gemacht hat, Titel, Adresse und Tag ✓: Seiten ändern sich, darum auch der Tag.
 - Den Namen der Suchmaschine und die Suchwörter: Die führen nicht sicher zur selben Seite.
 - Titel und Zahl, den Rest suchst du am Schluss: Später findest du die Seite oft nicht wieder.

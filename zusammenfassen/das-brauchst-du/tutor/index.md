@@ -43,8 +43,10 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wiederholung vor dem Zusammenfassen.
 
-Eine **Inhaltsangabe** kennst du schon: im Präsens, ohne wörtliche Rede und ohne Meinung. Und zum **Aufbau von Sachtexten**
-gehören: Überschrift, Absätze, oft Einleitung, Hauptteil, Schluss. Beides brauchst du gleich.
+Ein Exzerpt sammelt Stellen für deine Frage. Jetzt geht es um das Ganze: Jemand hat einen Text nicht gelesen und
+will wissen, was darin steht. Dafür hilft dir, was du schon kennst: die **Inhaltsangabe** (im Präsens, ohne
+wörtliche Rede, ohne Meinung) und der **Aufbau von Sachtexten** (Überschrift, Absätze, oft Einleitung, Hauptteil,
+Schluss).
 
 Kurztest: Welcher Satz gehört in eine Inhaltsangabe?
 - Die Autorin fragt: „Warum heizen sich Städte so auf?“: Wörtliche Rede gehört nicht hinein.

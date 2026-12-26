@@ -48,7 +48,7 @@ Sie folgt dem Aufbau des Textes: Basissatz, Kernaussagen der Reihe nach. Einzeln
 
 ## Zitieren
 
-### Das brauchst du hier
+### Das brauchst du
 
 Wiederholung: Wer etwas über einen Text behauptet, belegt es mit einer Textstelle oder einer Zeilenangabe, damit
 andere die Behauptung am Text prüfen können.

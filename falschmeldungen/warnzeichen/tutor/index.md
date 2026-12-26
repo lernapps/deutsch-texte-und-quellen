@@ -43,52 +43,53 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Warum ein lauter Ton allein nichts beweist.
 
-Im Klassenchat kommt an: **„EILMELDUNG!!! Forscher beweisen: Wer Socken links herum trägt, wird schlauer. Sofort
-teilen!“** Danach kannst du prüfen, was hinter so etwas steckt, und kennst die Falle: Auch Wahres kann laut
-klingen.
+In deine Quellenliste kommt, was du selbst ausgesucht und benutzt hast. Im Klassenchat ist es umgekehrt: Meldungen kommen
+zu dir, und oft steht darunter „Sofort teilen!“. Leitest du Falsches weiter, glauben es andere, weil es von dir
+kommt.
 
-### Warnzeichen und Fragen
+### Zwei Meldungen über einen Fisch
 
-Was auffällt und was du dann tust:
-- Das fällt auf | Frage dazu
-- „EILMELDUNG!!!“, „Sofort teilen!“ | Wozu will jemand, dass ich es schnell weitergebe?
-- „Forscher beweisen“ ohne Namen | Wer genau, und wo steht es nach? (Belege)
-- ein Kaufknopf neben der Meldung | Verdient jemand daran? (Wozu)
-- kein Datum | Ist das noch aktuell? (Wann)
-- ein Datum von vor Jahren | Ändert sich die Antwort mit der Zeit? Dann ist es zu alt. (Wann)
+- Aufgabe `ton-beweis` (unten)
 
-Die vier Zwecke (Wozu):
-- Zweck | Daran erkennst du ihn
-- informieren | nüchterne Angaben: wer, was, wann
-- unterhalten | ein Witz oder eine lustige Übertreibung
-- verkaufen | Preis, Kaufknopf, Werbung für etwas
-- überzeugen | „Alle müssen …“, du sollst etwas denken oder tun
+### Der Ton warnt, vier Fragen entscheiden
 
-Aus den vier Antworten wird das Urteil über eine Quelle:
-- Urteil | Wann
-- verlässlich | alle vier gut: Name mit Fachbezug, Datum passt, Zweck informieren, Quellen genannt
-- nicht verlässlich | drei Antworten sind schlecht. Oder: kein Beleg und dazu kein Name oder ein Verkauf
-- mit Vorsicht | alles dazwischen
+Meldung A schreit, B klingt ruhig, und doch kann man nur A nachprüfen. Großbuchstaben, „UNFASSBAR!“ und
+„Sofort teilen!“ sind **Warnzeichen**: Sie sagen dir, dass du genauer hinsehen sollst, mehr nicht. Ob du
+einer Meldung trauen kannst, klären die vier Fragen.
 
-**Merke: So liest du die Meldung**
+**Wer** steht dahinter, und hat die Person durch Beruf oder Amt mit dem Thema zu tun (**Fachbezug**)? **Wann**
+ist sie entstanden, und ändert sich die Sache seitdem? **Wozu** wurde sie geschrieben: um zu informieren (wer,
+was, wann), zu unterhalten (ein Witz), zu verkaufen (Preis, Kaufknopf) oder zu überzeugen („Alle müssen …“)?
+**Belege:** Steht da, woher das Wissen kommt, etwa als **Nachweis** unter der Meldung? „Forscher beweisen“ ohne
+Namen ist keiner. Schau auch an den **Rand**: Ein Kaufknopf neben der Meldung verrät, wer daran verdient.
 
-**Fachbezug:** Die Person kennt sich mit dem Thema durch Beruf oder Amt aus. **Nachweis:** Hier steht, woher
-die Angabe stammt. **Rand:** was neben der Meldung steht, etwa Werbung oder ein Kaufknopf.
+Aus den vier Antworten wird dein Urteil über die Meldung. Gut ist: ein Name mit Fachbezug, ein Datum, das zum
+Thema passt, der Zweck informieren und genannte Quellen. Sind alle vier gut, ist die Meldung **verlässlich**.
+Sie ist **nicht verlässlich**, wenn drei Antworten nicht gut sind, oder wenn ein Beleg fehlt und dazu kein Name
+dasteht oder jemand verkaufen will. Alles dazwischen heißt **mit Vorsicht**.
 
-**Merke: Ton ist kein Beweis**
+**Merke: Nicht der Ton entscheidet, sondern Wer, Wann, Wozu und Belege.**
 
-Eine Meldung mit „UNFASSBAR!“ kann trotzdem wahr sein, eine ruhige kann falsch sein. Der Ton ist ein
-Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
-
-### Üben
+### Meldungen prüfen
 
 - Aufgabe `zeichen-frage` (unten)
 
 - Aufgabe `zweck-zuordnen` (unten)
 
-- Aufgabe `ton-beweis` (unten)
-
 - Aufgabe `meldung-pruefen` (unten)
+
+### Aufgabe ton-beweis
+
+- Aufgabe: A: „UNFASSBAR: Monsterfisch im Stadtsee!“ Von Mira Sauer, betreut die Gewässer im Angelverein, vor 3 Tagen, Quelle: Fangprotokoll mit Foto. B: „Im Stadtsee wurde ein großer Fisch gefangen.“ Weitergeleitet, ohne Namen und Datum, „Angler sagen das.“ (Beide sind ausgedacht.) Welcher Meldung traust du eher?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ B, weil sie ruhig und sachlich klingt – Der Ton ist kein Beweis.
+  - ✓ A, denn Name, Datum und Beleg sind da – Entschieden wird an Wer, Wann, Wozu und Belegen.
+  - ✗ Beiden gleich, denn sie sagen fast dasselbe – Nur A lässt sich nachprüfen.
+  - ✗ Keiner, weil A übertrieben formuliert ist – Auch zugespitzt kann wahr sein.
+- Lösung: A, denn Name, Datum und Beleg sind da
+- Erklärung: Nicht der Ton entscheidet, sondern Absender, Datum, Zweck und Belege.
+- Link: [../?via=tutor#ton-beweis](../?via=tutor#ton-beweis)
 
 ### Aufgabe zeichen-frage
 
@@ -105,19 +106,6 @@ Signal, genauer hinzusehen. Entschieden wird an **Wer, Wann, Wozu und Belege**.
 - Lösung: „Das Schwimmbad öffnet ab Montag um 7 Uhr.“ – informieren; „Mein Hund hat heute die Hausaufgaben gefressen. Schon wieder!“ – unterhalten; „Nur heute: Kopfhörer für 19 Euro!“ – verkaufen; „Alle müssen jetzt gegen die neue Regel stimmen!“ – überzeugen
 - Erklärung: Der Zweck zeigt, warum jemand etwas schreibt.
 - Link: [../?via=tutor#zweck-zuordnen](../?via=tutor#zweck-zuordnen)
-
-### Aufgabe ton-beweis
-
-- Aufgabe: A: „UNFASSBAR: Monsterfisch im Stadtsee!“ Von Mira Sauer, betreut die Gewässer im Angelverein, vor 3 Tagen, Quelle: Fangprotokoll mit Foto. B: „Im Stadtsee wurde ein großer Fisch gefangen.“ Weitergeleitet, ohne Namen und Datum, „Angler sagen das.“ Welcher Meldung traust du eher?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ B, weil sie ruhig und sachlich klingt – Der Ton ist kein Beweis.
-  - ✓ A, denn Name, Datum und Beleg sind da – Entschieden wird an Wer, Wann, Wozu und Belegen.
-  - ✗ Beiden gleich, denn sie sagen fast dasselbe – Nur A lässt sich nachprüfen.
-  - ✗ Keiner, weil A übertrieben formuliert ist – Auch zugespitzt kann wahr sein.
-- Lösung: A, denn Name, Datum und Beleg sind da
-- Erklärung: Nicht der Ton entscheidet, sondern Absender, Datum, Zweck und Belege.
-- Link: [../?via=tutor#ton-beweis](../?via=tutor#ton-beweis)
 
 ### Aufgabe meldung-pruefen
 

@@ -43,37 +43,30 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Teile einer Angabe in der richtigen Reihenfolge.
 
-„Das habe ich aus dem Internet.“ Damit kann niemand etwas anfangen. Danach kannst du eine Quelle so angeben,
-dass jede Person genau dieselbe Stelle findet.
+Du hast dir gemerkt, woher etwas stammt. Aber was genau musst du aufschreiben, damit auch jemand anders es findet?
+Du kennst das aus dem Alltag: Jemand sagt „Das habe ich irgendwo gelesen“, und nachsehen kann es niemand.
 
-### Die Form
+### Zwei Zettel in der Bücherei
 
-Zwei Formen in dieser App:
+- Aufgabe `zwei-zettel-buch` (unten)
+
+### Jeder Teil beantwortet eine Frage
+
+Zettel 2 findet man, weil jeder Teil eine Frage beantwortet: **Wer** hat es gemacht? **Wie** heißt es? **Wo
+und wann** ist es erschienen? **Wo darin** steht deine Stelle? Wer den Inhalt gemacht hat, ein Mensch oder
+zum Beispiel ein Verein, heißt **Urheber**, bei Büchern und Texten auch **Verfasser**.
+
+Eine Internetseite hat keinen Verlag und meist keine Seitenzahl. Dafür hat sie eine Adresse. Und weil sich
+Seiten ändern, schreibst du dazu, an welchem Tag du sie angesehen hast: den **Abruf**.
+
+**Merke: Mit deiner Angabe muss eine fremde Person genau diese Stelle finden.**
+
+Die Reihenfolge in dieser App (Schulen nutzen leicht abweichende Formen):
 - Quelle | Angabe
 - Buch | Name, Vorname: Titel. Ort: Verlag Jahr, S. x.
 - Internetseite | Urheber: Titel. Adresse (Abruf: TT.MM.JJJJ).
 
-**Merke: Zwei Wörter**
-
-**Urheber** ist, wer den Inhalt gemacht hat: eine Person oder ein Verein. **Abruf** ist der Tag, an dem du
-die Internetseite angesehen hast, denn Seiten ändern sich.
-
-**Merke: Andere Formen**
-
-Schulen nutzen leicht abweichende Formen, etwa mit dem Jahr in Klammern. Wichtig ist: Alles Nötige steht
-drin, und du machst es überall gleich.
-
-### Beispiel
-
-**Beispiel: Ein Buch**
-
-Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 2021, S. 34.
-
-**Merke: So nicht**
-
-„Kühlschrankbuch, Seite 34“: Wer, wo, wann fehlen. So findet niemand das Buch.
-
-### Üben
+### Angaben prüfen und bauen
 
 - Aufgabe `teile-zuordnen` (unten)
 
@@ -82,6 +75,19 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
 - Aufgabe `seite-noetig` (unten)
 
 - Aufgabe `angabe-bauen` (unten)
+
+### Aufgabe zwei-zettel-buch
+
+- Aufgabe: Du gehst mit je einem der Zettel in die Bücherei. Was kann dir nur Zettel 2 sagen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ob das Buch gut und verlässlich geschrieben ist. – Das sagt keine Angabe. Sie hilft dir nur, die Stelle zu finden.
+  - ✗ Was auf Seite 34 über Kühlschränke steht. – Dafür musst du das Buch aufschlagen, egal mit welchem Zettel.
+  - ✗ Ob das Buch gerade jemand ausgeliehen hat. – Das steht im Katalog der Bücherei, nicht in einer Angabe.
+  - ✓ Welches Buch und welche Ausgabe gemeint ist. – Name, voller Titel, Verlag und Jahr machen das Buch eindeutig.
+- Lösung: Welches Buch und welche Ausgabe gemeint ist.
+- Erklärung: Eine Quellenangabe führt eine fremde Person genau zu deiner Stelle.
+- Link: [../?via=tutor#zwei-zettel-buch](../?via=tutor#zwei-zettel-buch)
 
 ### Aufgabe teile-zuordnen
 
@@ -112,7 +118,7 @@ Lind, Mara: Die heimliche Sprache der Kühlschränke. Musterstadt: Wolkenverlag 
   - ✗ So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). – Der Urheber fehlt.
   - ✓ Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). – Urheber, Titel, Adresse und Abruf sind da.
   - ✗ Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz. – Der Abruf fehlt.
-  - ✗ Imkerverein Flussdorf: So tanzen Bienen. Internet (Abruf: 12.03.2026). – Die Adresse fehlt: „Internet“ findet niemand.
+  - ✗ Imkerverein Flussdorf: So tanzen Bienen. Gefunden im Internet über eine Suchmaschine (Abruf: 12.03.2026). – Die Adresse fehlt: „Gefunden im Internet“ führt niemanden zur Seite.
 - Lösung: Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026).
 - Erklärung: Vergleiche Teil für Teil mit der Form.
 - Link: [../?via=tutor#seite-noetig](../?via=tutor#seite-noetig)

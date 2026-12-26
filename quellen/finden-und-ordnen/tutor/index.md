@@ -22,11 +22,11 @@ Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=was-fehlt`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zwei-ausgaben`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/quellen/finden-und-ordnen/?via=tutor#was-fehlt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/quellen/finden-und-ordnen/?via=tutor#zwei-ausgaben`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,18 +43,28 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Fehlende Angaben finden, die Liste ordnen und zwei Formen erkennen.
 
-Dein Bienenreferat braucht am Ende eine Liste aller Quellen. Danach kannst du prüfen, ob sie vollständig und
-ordentlich ist.
+Eine einzelne Angabe kannst du bauen. Ein Referat hat aber mehrere Quellen, und die gehören gesammelt an den
+Schluss. Deine Lehrkraft oder deine Zuhörer sollen dort nachsehen können, woher alles stammt.
 
-### Die Quellenliste
+### Eine Angabe, zwei Ausgaben
 
-Worauf du achtest:
-- Frage | Regel
-- Sortierung? | nach dem Nachnamen oder dem Namen der Einrichtung von A bis Z
-- Vollständig? | jede Angabe nennt alles aus der Form
-- Einheitlich? | alle Angaben in derselben Form
+- Aufgabe `zwei-ausgaben` (unten)
 
-### Üben
+### Die Liste am Schluss
+
+- **Quellenliste**: Die Angaben aller Quellen, die du benutzt hast, am Ende deines Textes.
+
+Jemand will in deiner Liste nachsehen. Dafür muss jede Angabe **vollständig** sein, sonst sucht er ins Leere.
+Die Angaben stehen **von A bis Z** nach dem Nachnamen oder dem Namen der Einrichtung, sonst muss er alles
+durchlesen. Und sie haben **dieselbe Form**, sonst rätselt er, was das Jahr und was die Seite ist. Kleine
+Unterschiede zwischen Schulen sind erlaubt, aber in einer Liste bleibst du bei einer Form.
+
+Manchmal fehlt dir ein Teil. Dann such ihn an der Quelle nach. Findest du Urheber, Titel oder Adresse nicht
+wieder, kannst du die Quelle nicht angeben. Such sie neu oder eine andere, sonst lass die Information weg.
+
+**Merke: Was man nicht wiederfinden kann, ist kein Beleg.**
+
+### Prüfen und ordnen
 
 - Aufgabe `was-fehlt` (unten)
 
@@ -66,22 +76,35 @@ Worauf du achtest:
 
 - Aufgabe `liste-schreiben` (unten)
 
-### Aufgabe was-fehlt
+### Aufgabe zwei-ausgaben
 
-- Aufgabe: „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag, S. 57.“ Was fehlt?
+- Aufgabe: In deiner Liste steht: „Demir, Leyla: Schlaf und Schule. Hafenau: Leuchtturm, S. 12.“ Vom (ausgedachten) Buch gibt es zwei Ausgaben, 2020 und 2023, mit verschiedenen Seitenzahlen. Was passiert jemandem, der nachsehen will?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ das Erscheinungsjahr – Nach dem Verlag steht in der Form das Jahr.
+  - ✗ Er findet das Buch nicht, weil der Name am Anfang steht. – Der Name am Anfang hilft beim Suchen.
+  - ✗ Er muss nichts beachten, denn der Titel bleibt ja gleich. – Gleicher Titel, aber auf Seite 12 kann etwas anderes stehen.
+  - ✓ Er weiß nicht, in welcher Ausgabe Seite 12 gemeint ist. – Ohne Jahr kann er in der falschen Ausgabe suchen.
+  - ✗ Er hält das Buch für eine Seite aus dem Internet. – Ort und Verlag zeigen, dass es ein Buch ist.
+- Lösung: Er weiß nicht, in welcher Ausgabe Seite 12 gemeint ist.
+- Erklärung: Fehlt ein Teil, kann die Angabe in die Irre führen.
+- Link: [../?via=tutor#zwei-ausgaben](../?via=tutor#zwei-ausgaben)
+
+### Aufgabe was-fehlt
+
+- Aufgabe: Ein ausgedachtes Buch: „Berg, Jonas: Wie Bienen reden. Uferverlag 2019, S. 57.“ Was fehlt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ der Ort des Verlags – In der Form steht der Ort vor dem Verlag.
   - ✗ der Name des Autors – Er steht am Anfang.
   - ✗ die Seitenzahl – Sie steht am Ende.
   - ✗ der Titel des Buches – Er steht nach dem Doppelpunkt.
-- Lösung: das Erscheinungsjahr
-- Erklärung: Ohne Jahr weiß man nicht, welche Ausgabe gemeint ist.
+- Lösung: der Ort des Verlags
+- Erklärung: Jeder Teil der Form hilft, genau dieses Buch zu finden.
 - Link: [../?via=tutor#was-fehlt](../?via=tutor#was-fehlt)
 
 ### Aufgabe liste-ordnen
 
-- Aufgabe: Ordne die Angaben der Liste von A bis Z.
+- Aufgabe: Ordne die Angaben der Liste (ausgedacht) von A bis Z.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Berg, Jonas: Wie Bienen reden. …, 2. Berger, Anna: Obst und Bienen. …, 3. Imkerverein Flussdorf: So tanzen Bienen. …, 4. Roth, Mia: Schlaf verstehen. …, 5. Schlafberatung Hafenau: Wann werden Jugendliche müde. …
 - Erklärung: Bei gleichem Anfang entscheidet der nächste Buchstabe. Einrichtungen stehen unter ihrem Namen.
@@ -115,18 +138,19 @@ Worauf du achtest:
 
 ### Aufgabe liste-schreiben
 
-- Aufgabe: Du hast zwei Quellen benutzt: ein Buch (Karte A) und eine Internetseite (Karte B). Schreib die Quellenliste für das Referat.
+- Aufgabe: Sami hält mit dir das Referat und schickt dir abends Notizen: „Mach du die Quellenliste, passt schon alles.“ Schreib die Liste und eine kurze Antwort an Sami: Was kommt nicht hinein, und was soll Sami noch tun?
 - Material:
-  - Zwei Quellen:
-  - - Karte A | Karte B
-  - - Buch: „Wie Bienen reden“ | Seite: „So tanzen Bienen“
-  - - von Jonas Berg | Imkerverein Flussdorf
-  - - Flussdorf, Uferverlag, 2019, Seite 57 | www.imkerverein-flussdorf.example/tanz, gelesen am 12.03.2026
+  - Samis Notizen (ausgedacht):
+  - - Notiz | Darauf steht
+  - - 1 | www.imkerverein-flussdorf.example/tanz. Imkerverein Flussdorf, „So tanzen Bienen“. Am 12.03.2026 angeschaut.
+  - - 2 | „Wie Bienen reden“ von Jonas Berg, 14,90 €, blauer Umschlag. Uferverlag, Flussdorf, 2019. Die Zahl steht auf Seite 57.
+  - - 3 | Ein Video mit Bienentanz auf irgendeinem Videoportal. Kanal und Titel weiß ich nicht mehr.
 - Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Beide Angaben nennen alles aus der Form. Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
-  - P2 (Inhalt) Die Angaben stehen in alphabetischer Reihenfolge. Quelle: [/quellen/finden-und-ordnen/#regel](../../../quellen/finden-und-ordnen/#regel)
-  - P3 (Form) Beide Angaben haben dieselbe Zeichensetzung wie die Form.
-- Musterantwort: Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57. Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026).
+  - P1 (Inhalt) Das Buch steht als „Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57.“, ohne Preis und Umschlag. Quelle: [/quellen/angabe-bauen/#regel](../../../quellen/angabe-bauen/#regel)
+  - P2 (Inhalt) Die Internetseite steht mit Urheber, Titel, Adresse und Abruf 12.03.2026 in der Liste, nach dem Buch (B vor I). Quelle: [/quellen/finden-und-ordnen/#regel](../../../quellen/finden-und-ordnen/#regel)
+  - P3 (Inhalt) Das Video steht nicht in der Liste, weil niemand es mit dieser Notiz wiederfindet. Quelle: [/quellen/finden-und-ordnen/#regel](../../../quellen/finden-und-ordnen/#regel)
+  - P4 (Inhalt) Sami soll das Video neu suchen und Urheber, Titel und Adresse notieren, sonst lassen wir die Information daraus weg. Quelle: [/quellen/finden-und-ordnen/#regel](../../../quellen/finden-und-ordnen/#regel)
+- Musterantwort: Berg, Jonas: Wie Bienen reden. Flussdorf: Uferverlag 2019, S. 57. Imkerverein Flussdorf: So tanzen Bienen. www.imkerverein-flussdorf.example/tanz (Abruf: 12.03.2026). „Hi Sami, das Video habe ich weggelassen, so findet es niemand. Such es bitte noch einmal und schreib Kanal, Titel, Adresse und den Tag auf. Sonst streichen wir, was wir daraus haben.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#liste-schreiben](../?via=tutor#liste-schreiben)
